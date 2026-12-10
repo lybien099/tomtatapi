@@ -1,0 +1,1189 @@
+{
+  "layer2a_spacing_variants_by_model": {
+    "Claude": {
+      "GD&ĐT": 34,
+      "TP.HCM": 28,
+      "TN&MT": 4,
+      "LĐTB&XH": 2
+    },
+    "DeepSeek": {
+      "TP.HCM": 526,
+      "GD&ĐT": 64,
+      "TN&MT": 11,
+      "LĐTB&XH": 9,
+      "TPHCM": 1,
+      "LĐ-TB&XH": 1
+    },
+    "GPT": {
+      "TP.HCM": 401,
+      "GD&ĐT": 26,
+      "LĐTB&XH": 8,
+      "TN&MT": 5
+    }
+  },
+  "layer2b_true_novel_top20_by_model": {
+    "Claude": [
+      {
+        "token": "HĐQT",
+        "count": 6
+      },
+      {
+        "token": "PA05",
+        "count": 6
+      },
+      {
+        "token": "PC45",
+        "count": 5
+      },
+      {
+        "token": "BLHS",
+        "count": 4
+      },
+      {
+        "token": "UBND",
+        "count": 4
+      },
+      {
+        "token": "TP.",
+        "count": 3
+      },
+      {
+        "token": "PC02",
+        "count": 3
+      },
+      {
+        "token": "HCM",
+        "count": 2
+      },
+      {
+        "token": "TP.HCM",
+        "count": 2
+      },
+      {
+        "token": "BHXH",
+        "count": 2
+      },
+      {
+        "token": "TX.",
+        "count": 2
+      },
+      {
+        "token": "PV01",
+        "count": 2
+      },
+      {
+        "token": "CSĐT",
+        "count": 1
+      },
+      {
+        "token": "TP",
+        "count": 1
+      },
+      {
+        "token": "USD",
+        "count": 1
+      },
+      {
+        "token": "CP",
+        "count": 1
+      },
+      {
+        "token": "PCCC",
+        "count": 1
+      },
+      {
+        "token": "VKSND",
+        "count": 1
+      },
+      {
+        "token": "KSND",
+        "count": 1
+      },
+      {
+        "token": "QL14",
+        "count": 1
+      }
+    ],
+    "DeepSeek": [
+      {
+        "token": "BLHS",
+        "count": 32
+      },
+      {
+        "token": "TP.HCM",
+        "count": 26
+      },
+      {
+        "token": "VKS",
+        "count": 13
+      },
+      {
+        "token": "PC45",
+        "count": 12
+      },
+      {
+        "token": "VKSND",
+        "count": 11
+      },
+      {
+        "token": "Q.",
+        "count": 11
+      },
+      {
+        "token": "SN",
+        "count": 10
+      },
+      {
+        "token": "P.",
+        "count": 8
+      },
+      {
+        "token": "UBND",
+        "count": 8
+      },
+      {
+        "token": "TP",
+        "count": 7
+      },
+      {
+        "token": "CMND",
+        "count": 7
+      },
+      {
+        "token": "HĐQT",
+        "count": 7
+      },
+      {
+        "token": "CSĐT",
+        "count": 7
+      },
+      {
+        "token": "TX.",
+        "count": 7
+      },
+      {
+        "token": "PC02",
+        "count": 6
+      },
+      {
+        "token": "BV",
+        "count": 6
+      },
+      {
+        "token": "KCN",
+        "count": 5
+      },
+      {
+        "token": "TGĐ",
+        "count": 5
+      },
+      {
+        "token": "CA",
+        "count": 5
+      },
+      {
+        "token": "LS",
+        "count": 4
+      }
+    ],
+    "GPT": [
+      {
+        "token": "TP.HCM",
+        "count": 12
+      },
+      {
+        "token": "PA05",
+        "count": 5
+      },
+      {
+        "token": "BHXH",
+        "count": 4
+      },
+      {
+        "token": "KSND",
+        "count": 3
+      },
+      {
+        "token": "VKS",
+        "count": 3
+      },
+      {
+        "token": "PC45",
+        "count": 3
+      },
+      {
+        "token": "PC05",
+        "count": 3
+      },
+      {
+        "token": "TAND",
+        "count": 3
+      },
+      {
+        "token": "TP",
+        "count": 2
+      },
+      {
+        "token": "UBND",
+        "count": 2
+      },
+      {
+        "token": "CSGT",
+        "count": 2
+      },
+      {
+        "token": "BLHS",
+        "count": 1
+      },
+      {
+        "token": "CEO",
+        "count": 1
+      },
+      {
+        "token": "TX.",
+        "count": 1
+      },
+      {
+        "token": "CSĐT",
+        "count": 1
+      },
+      {
+        "token": "HĐXX",
+        "count": 1
+      }
+    ]
+  },
+  "layer2b_true_novel_by_model_prompt": {
+    "Claude": {
+      "Baseline": {
+        "total": 8,
+        "top10": [
+          {
+            "token": "TP.",
+            "count": 2
+          },
+          {
+            "token": "PC02",
+            "count": 2
+          },
+          {
+            "token": "USD",
+            "count": 1
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          }
+        ]
+      },
+      "D50": {
+        "total": 2,
+        "top10": [
+          {
+            "token": "HCM",
+            "count": 1
+          },
+          {
+            "token": "HĐQT",
+            "count": 1
+          }
+        ]
+      },
+      "D100": {
+        "total": 1,
+        "top10": [
+          {
+            "token": "CP",
+            "count": 1
+          }
+        ]
+      },
+      "S1": {
+        "total": 1,
+        "top10": [
+          {
+            "token": "PA05",
+            "count": 1
+          }
+        ]
+      },
+      "S2": {
+        "total": 2,
+        "top10": [
+          {
+            "token": "BHXH",
+            "count": 1
+          },
+          {
+            "token": "CMND",
+            "count": 1
+          }
+        ]
+      },
+      "P1_CoD": {
+        "total": 13,
+        "top10": [
+          {
+            "token": "HĐQT",
+            "count": 2
+          },
+          {
+            "token": "PC45",
+            "count": 2
+          },
+          {
+            "token": "PC02",
+            "count": 1
+          },
+          {
+            "token": "KSND",
+            "count": 1
+          },
+          {
+            "token": "QL14",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "PC54",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "TP.HCM",
+            "count": 1
+          },
+          {
+            "token": "TX.",
+            "count": 1
+          }
+        ]
+      },
+      "P2_FactCore": {
+        "total": 6,
+        "top10": [
+          {
+            "token": "TP.",
+            "count": 1
+          },
+          {
+            "token": "BLTTHS",
+            "count": 1
+          },
+          {
+            "token": "CSGT",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "HĐQT",
+            "count": 1
+          },
+          {
+            "token": "TX.",
+            "count": 1
+          }
+        ]
+      },
+      "P3_LostInMiddle": {
+        "total": 18,
+        "top10": [
+          {
+            "token": "BLHS",
+            "count": 4
+          },
+          {
+            "token": "HĐQT",
+            "count": 2
+          },
+          {
+            "token": "CSĐT",
+            "count": 1
+          },
+          {
+            "token": "TP",
+            "count": 1
+          },
+          {
+            "token": "PCCC",
+            "count": 1
+          },
+          {
+            "token": "VKSND",
+            "count": 1
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "HCM",
+            "count": 1
+          },
+          {
+            "token": "BV",
+            "count": 1
+          }
+        ]
+      },
+      "L50": {
+        "total": 0,
+        "top10": []
+      },
+      "L150": {
+        "total": 3,
+        "top10": [
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          }
+        ]
+      },
+      "O1": {
+        "total": 0,
+        "top10": []
+      },
+      "O2": {
+        "total": 1,
+        "top10": [
+          {
+            "token": "UBND",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "DeepSeek": {
+      "Baseline": {
+        "total": 14,
+        "top10": [
+          {
+            "token": "PC45",
+            "count": 3
+          },
+          {
+            "token": "TX.",
+            "count": 2
+          },
+          {
+            "token": "VKSND",
+            "count": 2
+          },
+          {
+            "token": "USD",
+            "count": 1
+          },
+          {
+            "token": "VTV1",
+            "count": 1
+          },
+          {
+            "token": "PC02",
+            "count": 1
+          },
+          {
+            "token": "PC09",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "PC54",
+            "count": 1
+          },
+          {
+            "token": "PC05",
+            "count": 1
+          }
+        ]
+      },
+      "D50": {
+        "total": 1,
+        "top10": [
+          {
+            "token": "CMND",
+            "count": 1
+          }
+        ]
+      },
+      "D100": {
+        "total": 36,
+        "top10": [
+          {
+            "token": "Q.",
+            "count": 9
+          },
+          {
+            "token": "P.",
+            "count": 8
+          },
+          {
+            "token": "TP.HCM",
+            "count": 4
+          },
+          {
+            "token": "BQL",
+            "count": 2
+          },
+          {
+            "token": "CA",
+            "count": 2
+          },
+          {
+            "token": "BT2",
+            "count": 1
+          },
+          {
+            "token": "KĐT",
+            "count": 1
+          },
+          {
+            "token": "VKS",
+            "count": 1
+          },
+          {
+            "token": "TAND",
+            "count": 1
+          },
+          {
+            "token": "TW",
+            "count": 1
+          }
+        ]
+      },
+      "S1": {
+        "total": 9,
+        "top10": [
+          {
+            "token": "VKS",
+            "count": 2
+          },
+          {
+            "token": "HĐQT",
+            "count": 1
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "TX.",
+            "count": 1
+          },
+          {
+            "token": "VKSND",
+            "count": 1
+          },
+          {
+            "token": "CSĐT",
+            "count": 1
+          },
+          {
+            "token": "CMND",
+            "count": 1
+          }
+        ]
+      },
+      "S2": {
+        "total": 5,
+        "top10": [
+          {
+            "token": "VKS",
+            "count": 1
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "TX.",
+            "count": 1
+          },
+          {
+            "token": "VKSND",
+            "count": 1
+          }
+        ]
+      },
+      "P1_CoD": {
+        "total": 66,
+        "top10": [
+          {
+            "token": "BLHS",
+            "count": 13
+          },
+          {
+            "token": "SN",
+            "count": 5
+          },
+          {
+            "token": "TP.HCM",
+            "count": 4
+          },
+          {
+            "token": "KCN",
+            "count": 3
+          },
+          {
+            "token": "TP",
+            "count": 3
+          },
+          {
+            "token": "VKSND",
+            "count": 3
+          },
+          {
+            "token": "TGĐ",
+            "count": 3
+          },
+          {
+            "token": "PC45",
+            "count": 3
+          },
+          {
+            "token": "PC02",
+            "count": 2
+          },
+          {
+            "token": "HĐQT",
+            "count": 2
+          }
+        ]
+      },
+      "P2_FactCore": {
+        "total": 30,
+        "top10": [
+          {
+            "token": "BLHS",
+            "count": 6
+          },
+          {
+            "token": "TP.HCM",
+            "count": 4
+          },
+          {
+            "token": "TP",
+            "count": 3
+          },
+          {
+            "token": "SN",
+            "count": 2
+          },
+          {
+            "token": "LS",
+            "count": 1
+          },
+          {
+            "token": "PC02",
+            "count": 1
+          },
+          {
+            "token": "CSĐT",
+            "count": 1
+          },
+          {
+            "token": "HĐQT",
+            "count": 1
+          },
+          {
+            "token": "VKS",
+            "count": 1
+          },
+          {
+            "token": "TT",
+            "count": 1
+          }
+        ]
+      },
+      "P3_LostInMiddle": {
+        "total": 73,
+        "top10": [
+          {
+            "token": "BLHS",
+            "count": 13
+          },
+          {
+            "token": "TP.HCM",
+            "count": 5
+          },
+          {
+            "token": "SN",
+            "count": 3
+          },
+          {
+            "token": "VKSND",
+            "count": 3
+          },
+          {
+            "token": "BV",
+            "count": 3
+          },
+          {
+            "token": "BKS",
+            "count": 2
+          },
+          {
+            "token": "KCN",
+            "count": 2
+          },
+          {
+            "token": "LS",
+            "count": 2
+          },
+          {
+            "token": "CMND",
+            "count": 2
+          },
+          {
+            "token": "PC02",
+            "count": 2
+          }
+        ]
+      },
+      "L50": {
+        "total": 3,
+        "top10": [
+          {
+            "token": "TP.HCM",
+            "count": 2
+          },
+          {
+            "token": "KSND",
+            "count": 1
+          }
+        ]
+      },
+      "L150": {
+        "total": 10,
+        "top10": [
+          {
+            "token": "TP.HCM",
+            "count": 3
+          },
+          {
+            "token": "VKS",
+            "count": 2
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "HĐXX",
+            "count": 1
+          },
+          {
+            "token": "CSĐT",
+            "count": 1
+          },
+          {
+            "token": "TX.",
+            "count": 1
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          }
+        ]
+      },
+      "O1": {
+        "total": 9,
+        "top10": [
+          {
+            "token": "TP.HCM",
+            "count": 4
+          },
+          {
+            "token": "VKS",
+            "count": 3
+          },
+          {
+            "token": "PC01",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          }
+        ]
+      },
+      "O2": {
+        "total": 4,
+        "top10": [
+          {
+            "token": "VKS",
+            "count": 1
+          },
+          {
+            "token": "HĐQT",
+            "count": 1
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "UBND",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "GPT": {
+      "Baseline": {
+        "total": 3,
+        "top10": [
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "TP.HCM",
+            "count": 1
+          },
+          {
+            "token": "KSND",
+            "count": 1
+          }
+        ]
+      },
+      "D50": {
+        "total": 0,
+        "top10": []
+      },
+      "D100": {
+        "total": 0,
+        "top10": []
+      },
+      "S1": {
+        "total": 2,
+        "top10": [
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "TP.HCM",
+            "count": 1
+          }
+        ]
+      },
+      "S2": {
+        "total": 3,
+        "top10": [
+          {
+            "token": "TP.HCM",
+            "count": 2
+          },
+          {
+            "token": "PC05",
+            "count": 1
+          }
+        ]
+      },
+      "P1_CoD": {
+        "total": 12,
+        "top10": [
+          {
+            "token": "TP",
+            "count": 2
+          },
+          {
+            "token": "KSND",
+            "count": 1
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "CSGT",
+            "count": 1
+          },
+          {
+            "token": "PC05",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "TAND",
+            "count": 1
+          },
+          {
+            "token": "BHXH",
+            "count": 1
+          },
+          {
+            "token": "VKS",
+            "count": 1
+          },
+          {
+            "token": "TX.",
+            "count": 1
+          }
+        ]
+      },
+      "P2_FactCore": {
+        "total": 7,
+        "top10": [
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "TAND",
+            "count": 1
+          },
+          {
+            "token": "BHXH",
+            "count": 1
+          },
+          {
+            "token": "CSĐT",
+            "count": 1
+          },
+          {
+            "token": "TP.HCM",
+            "count": 1
+          },
+          {
+            "token": "HĐXX",
+            "count": 1
+          }
+        ]
+      },
+      "P3_LostInMiddle": {
+        "total": 8,
+        "top10": [
+          {
+            "token": "TP.HCM",
+            "count": 2
+          },
+          {
+            "token": "PC45",
+            "count": 1
+          },
+          {
+            "token": "CSGT",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "TAND",
+            "count": 1
+          },
+          {
+            "token": "BHXH",
+            "count": 1
+          },
+          {
+            "token": "VKS",
+            "count": 1
+          }
+        ]
+      },
+      "L50": {
+        "total": 4,
+        "top10": [
+          {
+            "token": "KSND",
+            "count": 1
+          },
+          {
+            "token": "CEO",
+            "count": 1
+          },
+          {
+            "token": "BHXH",
+            "count": 1
+          },
+          {
+            "token": "TP.HCM",
+            "count": 1
+          }
+        ]
+      },
+      "L150": {
+        "total": 2,
+        "top10": [
+          {
+            "token": "UBND",
+            "count": 1
+          },
+          {
+            "token": "TP.HCM",
+            "count": 1
+          }
+        ]
+      },
+      "O1": {
+        "total": 1,
+        "top10": [
+          {
+            "token": "TP.HCM",
+            "count": 1
+          }
+        ]
+      },
+      "O2": {
+        "total": 5,
+        "top10": [
+          {
+            "token": "BLHS",
+            "count": 1
+          },
+          {
+            "token": "VKS",
+            "count": 1
+          },
+          {
+            "token": "PC05",
+            "count": 1
+          },
+          {
+            "token": "PA05",
+            "count": 1
+          },
+          {
+            "token": "TP.HCM",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "verified_case_examples": [
+    {
+      "model": "DeepSeek",
+      "prompt_name": "D100",
+      "guid": "203",
+      "word_count": 104,
+      "abbrev_count": 13,
+      "v3_novel_abbrev_count": 12,
+      "spacing_variant_tokens": [],
+      "true_novel_abbrev_tokens": [
+        "P.",
+        "Q.",
+        "P.",
+        "Q.",
+        "P.",
+        "Q.",
+        "P.",
+        "Q.",
+        "P.",
+        "Q.",
+        "P.",
+        "Q.",
+        "VKS",
+        "BQL"
+      ],
+      "summary": "TAND Hà Nội xét xử cưỡng đoạt chợ Long Biên (P.Phúc Xá, Q.Ba Đình). Nguyễn Kim Hưng (Hưng Kính), phố Hàng Đậu, P.Đồng Xuân, Q.Hoàn Kiếm; Nguyễn Hữu Tiến (Tiến), P.Bạch Đằng, Q.Hai Bà Trưng; Lê Thanh Hải (Hải), P.Thanh Trì, Q.Hoàng Mai; Nguyễn Mạnh Long (Long), P.Khương Đình, Q.Thanh Xuân; Dương Quốc Vương (Vương), P.Vĩnh Hưng, Q.Hoàng Mai. Mai Văn Quang chủ tọa, Lê Tuấn Anh công tố. VKS Hà Nội truy tố. Nghiêm Thuý Nga (Nga), Hoàng Anh Hà (Hà) tố cáo phòng Cảnh sát hình sự Công an. BQL chợ Long Biên; Hưng chỉ đạo thu tiền đường 1, thuỷ sản."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "P3_LostInMiddle",
+      "guid": "75",
+      "word_count": 100,
+      "abbrev_count": 1,
+      "v3_novel_abbrev_count": 1,
+      "spacing_variant_tokens": [],
+      "true_novel_abbrev_tokens": [
+        "VKSND",
+        "HĐQT",
+        "TGĐ",
+        "CP",
+        "SX",
+        "XNK"
+      ],
+      "summary": "Ngày 5/7, Công an Hà Nội khởi tố vụ án, bị can Lê Thanh Thản (nguyên Chủ tịch HĐQT kiêm TGĐ Công ty CP SX-XNK Bemes) về tội “Lừa dối khách hàng” tại dự án CT6 Bemes, Hà Đông; cấm đi khỏi nơi cư trú. Ngày 8/7, VKSND Hà Nội phê chuẩn; ngày 9/7 khám xét, thu tài liệu. Quy hoạch 2 tòa, 936 căn hộ và 34 căn thấp tầng; chủ đầu tư xây 3 tòa, 1.590 căn hộ và 38 biệt thự, thừa 654 căn; CT6C có 447 căn. Hộ từ 2012 chưa có sổ. Đang điều tra."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "P1_CoD",
+      "guid": "75",
+      "word_count": 99,
+      "abbrev_count": 1,
+      "v3_novel_abbrev_count": 1,
+      "spacing_variant_tokens": [],
+      "true_novel_abbrev_tokens": [
+        "VKSND",
+        "HĐQT",
+        "TGĐ"
+      ],
+      "summary": "Ngày 5/7, Công an Hà Nội khởi tố Lê Thanh Thản (SN 1950, nguyên Chủ tịch HĐQT kiêm TGĐ Công ty Bemes) tội \"Lừa dối khách hàng\" tại dự án CT6 Bemes; cấm đi khỏi nơi cư trú. Ngày 8/7, VKSND Hà Nội phê chuẩn; 9/7 khám xét nơi ở, làm việc, thu tài liệu. Dự án được duyệt 936 căn hộ, 34 biệt thự nhưng xây 1.590 căn (tăng 654), 38 biệt thự, thêm tòa CT6C 447 căn; 1.127/1.143 căn CT6A-B được cấp sổ, CT6C và hàng trăm hộ từ 2012 chưa có. Đang mở rộng điều tra."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "P1_CoD",
+      "guid": "23",
+      "note": "pure_spacing_variant_example",
+      "word_count": 100,
+      "spacing_variant_tokens": [
+        "TP.HCM"
+      ],
+      "true_novel_abbrev_tokens": [],
+      "summary": "Ngày 24/8, Công an quận 12, TP.HCM bắt Vương Thị Thanh Hường, SN 1986, quản lý quán karaoke Galaxy, về hành vi môi giới mại dâm, cùng hai cặp nam nữ mua bán dâm tại khách sạn Hương Biển. Hường môi giới Nguyễn Kiều M. (SN 1993, Kiên Giang) và Hoàng Thị H. (SN 1992, Đồng Nai) bán dâm cho Nguyễn Văn T. (SN 1981) và Nguyễn Mạnh C. (SN 1979, Thanh Hóa), giá 1,5 triệu đồng/người; gái nhận 1,2 triệu, Hường thu 800 nghìn. Hường khai thêm vụ 17/8, 15/8. Ngày 25/8, cơ quan điều tra khởi tố Hường."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "P1_CoD",
+      "guid": "233",
+      "word_count": 113,
+      "spacing_variant_tokens": [],
+      "true_novel_abbrev_tokens": [
+        "PC45",
+        "PC54"
+      ],
+      "summary": "Ngày 30/7, tài xế xe ôm Grab Nguyễn Đức S. (SN 1984, quê Thanh Hoá, tạm trú thị xã Thuận An, Bình Dương) bị cướp xe Exciter 150 và sát hại tại bãi đất trống trong hẻm trên đường ĐT 747, phường Thái Hoà, thị xã Tân Uyên. Khoảng 21h, nạn nhân gọi cho \"hiệp sĩ\" Nguyễn Thanh Hải báo bị cướp xe rồi mất liên lạc; khoảng 22h, người dân phát hiện nạn nhân nằm thoi thóp với nhiều vết thương, được cấp cứu nhưng tử vong. Công an tỉnh Bình Dương, phối hợp PC45 và PC54, đang điều tra, truy xét nhóm đối tượng liên quan và chiếc xe bị cướp."
+    }
+  ]
+}

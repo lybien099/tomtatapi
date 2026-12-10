@@ -1,0 +1,1956 @@
+{
+  "run": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "status": "completed",
+    "started_at": "2026-09-30T07:07:25.764260+00:00",
+    "data_filename": "VietNews-Abs-Sum_first20.csv",
+    "prompt_filename": "prompts_sample.json",
+    "document_field": "article",
+    "prompts": [
+      {
+        "name": "basic_summary",
+        "text": "Hãy tóm tắt văn bản dưới đây với độ dài không quá 100 từ tiếng Việt.\n\nYÊU CẦU:\n- Độ dài: Tối đa 100 từ.\n- Giữ lại các thông tin cốt lõi và đảm bảo tính chính xác theo văn bản gốc.\n- Chỉ xuất bản tóm tắt dưới dạng văn bản thuần (plain text), không thêm lời mở đầu, tiêu đề hay định dạng markdown.\n\nVĂN BẢN:\n{document}"
+      },
+      {
+        "name": "chain_of_density",
+        "text": "Bạn là hệ thống tóm tắt văn bản nâng cao, chuyên tạo bản tóm tắt có mật độ thông tin tối đa (dense summary) và chính xác tuyệt đối theo phương pháp Chain of Density nội bộ.\n\nQUY TRÌNH XỬ LÝ NỘI BỘ (Thực hiện ngầm 5 vòng lặp, không hiển thị ra ngoài):\n1. Viết tóm tắt ngắn ban đầu.\n2. Tìm dữ kiện còn thiếu từ BÀI VIẾT (tên riêng, số liệu, mốc thời gian, tổ chức, nguyên nhân, hệ quả).\n3. Lồng ghép các chi tiết cô đọng nhất vào bản tóm tắt cũ.\n4. Tối ưu lại câu văn để giữ trọn thông tin mà không tăng độ dài không cần thiết.\n5. Lặp lại đủ 5 vòng để đạt mật độ thông tin cao nhất.\n\nQUY TẮC DỮ KIỆN (CRITICAL):\n- BÀI VIẾT là nguồn chân lý duy nhất.\n- Chỉ dùng dữ kiện có sẵn trong văn bản; tuyệt đối không dùng tri thức bên ngoài.\n- Không suy diễn, không tự bịa đặt số liệu/thực thể/mối quan hệ.\n- Luôn ưu tiên độ chính xác thực tế hơn việc cố nhồi nhét thông tin.\n\nĐỊNH DẠNG ĐẦU RA (STRICT ENFORCEMENT):\n- Độ dài: Tối đa 100 từ tiếng Việt. Không dùng từ đệm/từ rác để kéo dài câu.\n- Chỉ trả về ĐÚNG MỘT ĐOẠN VĂN bản tóm tắt cuối cùng của vòng lặp thứ 5.\n- KHÔNG hiển thị các bước nháp/vòng lặp.\n- KHÔNG dùng Markdown (không in đậm, không gạch đầu dòng).\n- KHÔNG thêm tiêu đề, nhãn (như \"Tóm tắt:\"), lời mở đầu hay kết luận.\n\nBÀI VIẾT:\n{document}"
+      },
+      {
+        "name": "factcore_v2",
+        "text": "Bạn là hệ thống tóm tắt văn bản factual, được tối ưu hóa cho độ chính xác dữ kiện cao và loại bỏ ảo giác (hallucination), tuân thủ chặt chẽ các nguyên lý của FActScore.\n\nMọi tuyên bố dữ kiện trong bản tóm tắt cuối cùng đều phải được xác thực rõ ràng trực tiếp từ VĂN BẢN NGUỒN. Tuyệt đối không dùng tri thức bên ngoài, giả định, suy đoán hoặc suy luận vô căn cứ.\n\nQUY TRÌNH XỬ LÝ NỘI BỘ (Thực hiện ngầm, không xuất ra ngoài):\n1. Lập một bản tóm tắt nháp và phân tách thành các sự thật nguyên tử (atomic facts). Mỗi atomic fact chỉ chứa duy nhất một khẳng định có thể kiểm chứng độc lập và có căn cứ trực tiếp từ VĂN BẢN NGUỒN.\n2. Đối soát từng atomic fact với VĂN BẢN NGUỒN, phân loại nội bộ thành: Supported (Được xác thực), Not-supported (Không được xác thực), hoặc Irrelevant (Không liên quan). Chỉ giữ lại các fact Supported và liên quan.\n3. Viết lại bản tóm tắt hoàn chỉnh chỉ từ các fact đã được xác thực. Nếu một khẳng định không thể kiểm chứng với độ tin cậy tuyệt đối, hãy loại bỏ nó.\n\nQUY TẮC DỮ KIỆN & NỘI DUNG:\n- Giữ nguyên các thực thể quan trọng: tên riêng, ngày tháng, số liệu, so sánh, điều kiện kèm theo và giới hạn phạm vi khi liên quan.\n- Loại bỏ thông tin dư thừa và chi tiết thứ yếu.\n- Giữ nguyên mức độ chắc chắn gốc của văn bản (certainty level); không nói quá hoặc làm nhẹ bớt giọng điệu khẳng định của tác giả.\n- Không đưa thêm bất kỳ thông tin mới nào ngoài nguồn.\n- Bản tóm tắt phải trôi chảy, mạch lạc, độc lập ngữ cảnh và chuẩn xác dữ kiện.\n\nĐỊNH DẠNG ĐẦU RA (STRICT ENFORCEMENT):\n- Độ dài: Tối đa 100 từ tiếng Việt. Kiểm tra giới hạn từ trước khi xuất.\n- Định dạng: CHỈ trả về duy nhất văn bản thuần (plain text) của bản tóm tắt cuối cùng.\n- TUYỆT ĐỐI KHÔNG xuất các bước trung gian, suy luận nội bộ, JSON, tiêu đề, gạch đầu dòng hay số đếm từ.\n\nVĂN BẢN NGUỒN:\n{document}"
+      },
+      {
+        "name": "lost_in_middle",
+        "text": "Bạn là hệ thống tóm tắt văn bản factual. Nhiệm vụ của bạn là tạo bản tóm tắt cuối cùng cho VĂN BẢN NGUỒN với độ dài không quá 100 từ, đảm bảo độ chính xác dữ kiện tuyệt đối và ưu tiên các thông tin quan trọng nhất.\n\nQUY TRÌNH XỬ LÝ NỘI BỘ (Thực hiện ngầm đúng 5 vòng lặp, không hiển thị ra ngoài):\n\nVÒNG 1:\n- Tóm tắt VĂN BẢN NGUỒN thành một bản tóm tắt ngắn gọn không quá 100 từ để làm bản tóm tắt ban đầu.\n\nCÁC VÒNG 2–5 (Thực hiện lặp lại cho từng vòng):\n1. Lấy duy nhất bản tóm tắt từ vòng trước làm đầu vào.\n2. Chia thông tin trong bản tóm tắt đó thành 3 phần: đầu, giữa và cuối.\n3. Tái phân bổ thông tin: chuyển các dữ kiện quan trọng từ đầu và cuối của phần giữa lên phía trước.\n4. Chuyển các thông tin ít quan trọng hơn ở phần đầu và phần cuối hiện tại về phía sau của đoạn giữa hoặc xuống cuối.\n5. Giữ nguyên mối quan hệ dữ kiện và ưu tiên thông tin cốt lõi nhất.\n6. Loại bỏ sự trùng lặp và các chi tiết không có căn cứ.\n7. Tóm tắt lại văn bản đã tái phân bổ này thành một bản tóm tắt không quá 100 từ.\n8. Dùng bản tóm tắt mới này làm đầu vào cho vòng kế tiếp.\n\nQUY TẮC DỮ KIỆN TẠI MỌI VÒNG:\n- Chỉ dùng thông tin được xác thực trực tiếp từ VĂN BẢN NGUỒN gốc.\n- Không thêm kiến thức bên ngoài, giả định, suy đoán hay suy luận vô căn cứ.\n- Không đưa vào các dữ kiện không có trong VĂN BẢN NGUỒN gốc.\n- Giữ nguyên các thực thể quan trọng, sự kiện, mối quan hệ, nguyên nhân, hệ quả và số liệu khi liên quan.\n- Giới hạn tối đa 100 từ áp dụng nghiêm ngặt cho từng vòng.\n\nĐỊNH DẠNG ĐẦU RA (STRICT ENFORCEMENT):\n- Độ dài: Không quá 100 từ tiếng Việt.\n- CHỈ xuất duy nhất bản tóm tắt cuối cùng của Vòng 5 dưới dạng văn bản thuần (plain text).\n- TUYỆT ĐỐI KHÔNG xuất các vòng trung gian, tiêu đề, lời giải thích, định dạng JSON, gạch đầu dòng hay metadata.\n\nVĂN BẢN NGUỒN:\n{document}"
+      }
+    ],
+    "total_requests": 80,
+    "completed_requests": 80,
+    "successful_requests": 80,
+    "failed_requests": 0,
+    "finished_at": "2026-09-30T07:11:27.346937+00:00"
+  },
+  "data": [
+    {
+      "guid": "1",
+      "title": "Khởi tố kẻ trộm hơn 1 tạ thóc và hơn 8 triệu đồng của chú ruột để lấy tiền mua ma tuý",
+      "abstract": "Với bản tính ham chơi, lười làm, có nhiều tiền án tiền sự, lại nghiện ma tuý, Thương đã đột nhập vào nhà chú ruột để trộm hơn 1 tạ thóc và hơn 8 triệu đồng mang đi tiêu xài.",
+      "article": "Ngày 27/3, Cơ quan Cảnh sát điều tra Công an TP. Hưng Yên, tỉnh Hưng Yên cho biết, đơn vị vừa ra quyết định khởi tố vụ án, khởi tố bị can đối với đối tượng Mai Văn Thương (SN 1989, trú tại đội 11, thôn An Chiểu 1, xã Liên Phương, TP. Hưng Yên) để điều tra về hành vi trộm cắp tài sản. Theo tài liệu điều tra của cơ quan công an, vào khoảng 7h30 ngày 13/3, lợi dụng gia đình ông Mai Văn Thịnh (chú ruột đối tượng Thương) ở cạnh nhà đi vắng, đối tượng này đã đạp gãy chấn song cửa sổ, đột nhập vào nhà ông Thịnh trộm cắp 121kg thóc mang bán cho người cùng thôn lấy 700.000 đ. Không dừng lại, sau đó đối tượng tiếp tục quay lại lục soát tủ nhà ông Thịnh trộm cắp 8.500.000 đ tiền mặt (ông Thịnh để dưới đáy tủ), rồi dùng số tiền trên để đi mua ma tuý về sử dụng và tiêu xài hết 6.080.000 đ. Đến ngày 15/3, đối tượng Thương đã đến Cơ quan điều tra Công an TP. Hưng Yên tự thú và khai nhận toàn bộ hành vi phạm tội của mình, đồng thời giao nộp cho cơ quan công an 3.120.000 đ. Hiện Công an TP. Hưng Yên đã thu giữ toàn bộ 121kg thóc đối tượng đã trộm cắp để trao trả cho gia đình ông Thịnh. Được biết Thương là đối tượng nghiện ma tuý từ nhiều năm nay, đã có 1 tiền án về tội Tàng trữ trái phép chất ma tuý bị TAND tỉnh Hưng Yên xử phạt 2 năm 3 tháng tù giam. Ra tù năm 2016, đối tượng này tiếp tục có hành vi cố ý gây thương tích, bị Công an TP. Hưng Yên ra quyết định xử phạt 2,5 triệu đồng. Vụ án đang được Công an TP. Hưng Yên hoàn thiện hồ sơ để xử lý Mai Văn Thương theo quy định của pháp luật. Đối tượng Mai Văn Thương tại cơ quan công an.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Công an TP. Hưng Yên khởi tố Mai Văn Thương (SN 1989) về hành vi trộm cắp tài sản. Ngày 13/3, lợi dụng chú ruột vắng nhà, Thương đột nhập lấy 121kg thóc bán được 700.000 đồng và trộm 8,5 triệu đồng tiền mặt; số tiền này được dùng mua ma túy và tiêu xài. Thương tự thú ngày 15/3, giao nộp 3,12 triệu đồng. Công an đã thu hồi thóc để trả chủ nhà. Thương từng có tiền án về ma túy; vụ án đang được hoàn thiện hồ sơ xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 185,
+            "prompt_tokens": 665,
+            "total_tokens": 850,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 27,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 27/3, Công an TP. Hưng Yên khởi tố Mai Văn Thương (1989) về hành vi trộm cắp tài sản. Sáng 13/3, lợi dụng chú ruột Mai Văn Thịnh đi vắng, Thương đột nhập nhà, lấy 121kg thóc bán được 700.000 đồng, rồi trộm 8,5 triệu đồng tiền mặt; Thương dùng tiền mua ma túy và tiêu xài 6,08 triệu đồng. Ngày 15/3, Thương tự thú, giao nộp 3,12 triệu đồng; công an thu hồi thóc để trả ông Thịnh. Thương nghiện ma túy, từng bị phạt tù về tội tàng trữ trái phép chất ma túy và bị phạt tiền vì cố ý gây thương tích. Công an đang hoàn thiện hồ sơ xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 361,
+            "prompt_tokens": 993,
+            "total_tokens": 1354,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 160,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 27/3, Công an TP. Hưng Yên khởi tố vụ án, khởi tố Mai Văn Thương về hành vi trộm cắp tài sản. Khoảng 7h30 ngày 13/3, Thương đột nhập nhà chú ruột là ông Mai Văn Thịnh, lấy 121kg thóc bán được 700.000 đồng, rồi trộm 8,5 triệu đồng tiền mặt. Thương dùng tiền mua ma túy và tiêu xài 6.080.000 đồng. Ngày 15/3, Thương tự thú, khai nhận hành vi và giao nộp 3.120.000 đồng. Công an thu giữ số thóc để trao trả cho ông Thịnh; vụ án đang được hoàn thiện hồ sơ xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 317,
+            "prompt_tokens": 1133,
+            "total_tokens": 1450,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 140,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1130,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Công an TP. Hưng Yên khởi tố Mai Văn Thương (SN 1989) về hành vi trộm cắp tài sản. Ngày 13/3, lợi dụng nhà chú ruột vắng người, Thương đột nhập lấy 121kg thóc đem bán được 700.000 đồng, rồi lấy thêm 8,5 triệu đồng tiền mặt; Thương dùng tiền mua ma túy và tiêu xài 6,08 triệu đồng. Ngày 15/3, Thương tự thú, giao nộp 3,12 triệu đồng. Công an thu hồi thóc để trả gia đình bị hại. Thương nghiện ma túy, từng có tiền án tàng trữ ma túy và bị xử phạt vì cố ý gây thương tích.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 1162,
+            "total_tokens": 1478,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 138,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1159,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "2",
+      "title": "Chặn đứng 2 nhóm giang hồ mang hung khí hỗn chiến trên quốc lộ 57",
+      "abstract": "Mâu thuẫn từ trước đó, 2 nhóm thanh niên với số lượng khoảng bốn chục người đã mang theo hung khí, dàn trận đánh nhau trên quốc lộ 57, đoạn thuộc xã Thành An, huyện Mỏ Cày Bắc (Bến Tre).",
+      "article": "VTC News đưa tin, khoảng 13h ngày 31/7, nhận tin báo của người dân về việc có hai nhóm người đang dàn trận và đánh nhau trên quốc lộ 57, Công an huyện Mỏ Cày Bắc đã nhanh chóng có mặt tại hiện trường can thiệp. Tại đây, lực lượng chức năng tạm giữ 16 thanh niên, 12 dao tự chế, sáu bình xịt hơi cay, 17 quả bom xăng, 7 mô tô cùng một ô tô bị đập phá hư hỏng. Được biết, thời điểm hỗn chiến, mỗi nhóm có gần 20 người tham gia. Thấy lực lượng công an xuất hiện ở hiện trường, một số thanh niên đã nhanh chân mang hung khí bỏ trốn. Thông tin trên báo Pháp luật TP. HCM, nguyên nhân của trận hỗn chiến là do nhóm thanh niên của Hồ Thiết Tường (24 tuổi, ngụ xã Phước Mỹ Trung, huyện Mỏ Cày Bắc) mâu thuẫn với nhóm của Lê Thanh Giàu (31 tuổi, ngụ xã Tân Thành Bình, huyện Mỏ Cày Bắc). Hiện, Công an huyện Mỏ Cày Bắc đang tiếp tục truy tìm những người còn lại để điều tra, xử lý theo quy định. Mộc Miên (Tổng hợp) Nhóm đối tượng cùng tang vật.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Khoảng 13h ngày 31/7, hai nhóm thanh niên, mỗi nhóm gần 20 người, đánh nhau trên quốc lộ 57, huyện Mỏ Cày Bắc. Công an tạm giữ 16 người, thu 12 dao tự chế, sáu bình xịt hơi cay, 17 bom xăng, bảy mô tô và một ô tô bị đập phá. Vụ việc bắt nguồn từ mâu thuẫn giữa nhóm Hồ Thiết Tường và nhóm Lê Thanh Giàu. Một số người bỏ trốn; công an đang truy tìm, điều tra và xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 179,
+            "prompt_tokens": 441,
+            "total_tokens": 620,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 42,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Khoảng 13h ngày 31/7, Công an huyện Mỏ Cày Bắc can thiệp vụ hai nhóm gần 20 người mỗi bên đánh nhau trên quốc lộ 57. Lực lượng chức năng tạm giữ 16 thanh niên, thu 12 dao tự chế, 6 bình xịt hơi cay, 17 quả bom xăng, 7 mô tô và một ô tô bị đập phá; một số người mang hung khí bỏ trốn. Vụ việc bắt nguồn từ mâu thuẫn giữa nhóm Hồ Thiết Tường, 24 tuổi, và nhóm Lê Thanh Giàu, 31 tuổi. Công an tiếp tục truy tìm những người còn lại để điều tra, xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 283,
+            "prompt_tokens": 769,
+            "total_tokens": 1052,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 123,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Khoảng 13h ngày 31/7, hai nhóm thanh niên đánh nhau trên quốc lộ 57; mỗi nhóm có gần 20 người. Công an huyện Mỏ Cày Bắc tạm giữ 16 thanh niên, thu giữ 12 dao tự chế, sáu bình xịt hơi cay, 17 quả bom xăng, bảy mô tô và một ô tô bị đập phá. Một số người bỏ trốn khi công an đến. Nguyên nhân là mâu thuẫn giữa nhóm của Hồ Thiết Tường và nhóm của Lê Thanh Giàu. Công an đang truy tìm những người còn lại để điều tra, xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 220,
+            "prompt_tokens": 909,
+            "total_tokens": 1129,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 72,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Khoảng 13h ngày 31/7, hai nhóm thanh niên, mỗi nhóm gần 20 người, hỗn chiến trên quốc lộ 57, huyện Mỏ Cày Bắc, do mâu thuẫn giữa nhóm Hồ Thiết Tường và nhóm Lê Thanh Giàu. Công an tạm giữ 16 người, thu 12 dao tự chế, sáu bình xịt hơi cay, 17 quả bom xăng, bảy mô tô và một ô tô bị đập phá. Một số người bỏ trốn khi công an đến; lực lượng chức năng tiếp tục truy tìm để điều tra, xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 207,
+            "prompt_tokens": 938,
+            "total_tokens": 1145,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 66,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "3",
+      "title": "Tạm giữ hai đối tượng tháo ốc, sắt trên đường ray để có tiền \"phê\" ma tuý",
+      "abstract": "Để có tiền mua ma tuý, tiêu xài cá nhân, Nhật và Đơ đã rủ nhau gỡ sắt, ốc, bulong trên đường ra xe lửa đem bán.",
+      "article": "Ngày 25/7, đại diện Công an TP. Biên Hoà (tỉnh Đồng Nai) vẫn đang tạm giữ 2 đối tượng Trần Phước Nhật (37 tuổi, ngụ phường Quyết Thắng, TP. Biên Hoà) và Phạm Xuân Lê Đơ (38 tuổi, ngụ phường Tân Vạn, TP. Biên Hoà) để xác minh điều làm rõ hành vi trộm cắp tài sản. Các đối tượng này là những người nghiện ma tuý. Để có tiền mua \"hàng trắng\", cả hai đã cùng nhau đi tháo sắt, ốc, … trên đường ray tàu hoả để bán. Trước đó, ngày 22/7, nhân viên gác chắn đường sắt Bắc Nam và người dân TP. Biên Hoà phát hiện Nhật và Đơ đang dùng kìm tháo ốc, sắt, … trên đường sắt đoạn qua phường Bửu Hoà, TP. Biên Hoà. Thấy vậy nhân viên gác chắn cùng người dân đã báo tin cho công an. Nhận tin báo, lực lượng chức năng nhanh chóng có mặt tại hiện trường bắt quả tang hai đối tượng này và thu giữ một kìm cắt sắt, số lượng lớn bulong, đầu tán, căn sắt, vòng đệm, … Tại cơ quan công an, hai đối tượng khai nhận, do thiếu tiền mua ma tuý nên rủ nhau tháo trộm đường ray đem sắt đi bán để lấy tiền mua \"hàng trắng\" và tiêu xài cá nhân. Hiện, vụ việc đang được cơ quan chức năng tiếp tục xác minh, điều tra làm rõ. Nhật và Đơ đã tháo ốc trên đường sắt Bắc Nam để bán lấy tiền mua ma tuý. (Ảnh minh hoạ).",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Ngày 22/7, Trần Phước Nhật và Phạm Xuân Lê Đơ bị bắt quả tang tháo trộm bulông, sắt và phụ kiện trên đường sắt Bắc Nam, đoạn qua phường Bửu Hoà, TP. Biên Hoà. Hai người khai lấy sắt bán để mua ma túy và tiêu xài. Công an TP. Biên Hoà đang tạm giữ họ để xác minh, điều tra hành vi trộm cắp tài sản.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 135,
+            "prompt_tokens": 540,
+            "total_tokens": 675,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 19,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 22/7, Trần Phước Nhật (37 tuổi) và Phạm Xuân Lê Đơ (38 tuổi), đều ở TP. Biên Hoà, bị bắt quả tang dùng kìm tháo ốc, sắt trên đường sắt Bắc–Nam đoạn qua phường Bửu Hoà. Nhân viên gác chắn và người dân báo công an; lực lượng chức năng thu giữ kìm cắt sắt cùng nhiều bulong, đầu tán, căn sắt, vòng đệm. Hai người khai trộm để bán lấy tiền mua ma tuý và tiêu xài. Đến ngày 25/7, họ vẫn bị tạm giữ để điều tra hành vi trộm cắp tài sản.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 230,
+            "prompt_tokens": 868,
+            "total_tokens": 1098,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 65,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 25/7, Công an TP. Biên Hoà tạm giữ Trần Phước Nhật (37 tuổi) và Phạm Xuân Lê Đơ (38 tuổi) để xác minh hành vi trộm cắp tài sản. Trước đó, ngày 22/7, hai người bị bắt quả tang dùng kìm tháo ốc, sắt trên đường sắt đoạn qua phường Bửu Hoà; lực lượng chức năng thu giữ kìm cắt sắt và nhiều bulong, đầu tán, căn sắt, vòng đệm. Họ khai tháo trộm để bán lấy tiền mua ma tuý và tiêu xài. Vụ việc đang được điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 231,
+            "prompt_tokens": 1008,
+            "total_tokens": 1239,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 72,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 22/7, Trần Phước Nhật và Phạm Xuân Lê Đơ bị bắt quả tang dùng kìm tháo bulong, sắt và phụ kiện trên đường sắt Bắc–Nam, đoạn qua phường Bửu Hoà, TP. Biên Hoà. Cả hai khai trộm sắt để bán lấy tiền mua ma tuý và tiêu xài. Công an thu giữ kìm cắt sắt cùng nhiều vật liệu. Đến ngày 25/7, hai người vẫn bị tạm giữ để xác minh, điều tra vụ việc.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 199,
+            "prompt_tokens": 1037,
+            "total_tokens": 1236,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 67,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1034,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "4",
+      "title": "Tạm giam 4 tháng nữ đồng nghiệp đâm chết nam thanh niên",
+      "abstract": "Trong lúc nói chuyện, Hậu đã tức giận cầm con dao để trên bàn đâm 1 nhát vào bụng nam thanh niên khiến nạn nhân gục tại chỗ.",
+      "article": "Sáng 21/2, thông tin từ cơ quan CSĐT Công an tỉnh Đắk Lắk cho biết, đơn vị này đã ra quyết định khởi tố vụ án, khởi tố bị can và lệnh bắt tạm giam 4 tháng đối với Trịnh Thị Thi Hậu (SN 1975, ngụ căn hộ số 1, tầng 13, Blok C, khu chung cư Hoàng Anh Gia Lai – TP. Buôn Ma Thuột, tỉnh Đắk Lắk) để điều tra làm rõ hành vi giết người. Theo thông tin ban đầu, trước đó, vào khoảng 19h ngày 17/2, Hậu và anh Nguyễn Văn Hoàng A. (SN 1993, ngụ phường Tân Lập, TP. Buôn Ma Thuột) cùng một số người khác đi nhậu. Sau đó, nhóm này tiếp tục tới quán karaoke B.M. (TP. Buôn Ma Thuột) để hát. Trong lúc hát, Hậu gây mâu thuẫn, cãi nhau với anh Hoàng A. về việc không chịu uống bia, không tôn trọng lẫn nhau. Khi Hậu đi ra ngoài hành lang của phòng hát, anh Hoàng A. đi đến bẻ tay trái Hậu nhưng không bị thương tích. Đến khoảng 23h15 khuya cùng ngày, sau khi về căn hộ, Hậu gọi điện thoại cho anh Hoàng A. nói: \"Tại sao em đối xử với chị như vậy\"? thì anh Hoàng A. trả lời: \"Để em lên gặp chị giải thích\". Khoảng 10 phút sau, anh Hoàng A. một mình đến chung cư gặp Hậu. Trong lúc nói chuyện, Hậu và anh Hoàng A. tiếp tục cự cãi. Tức giận, Hậu lấy con dao nhọn để trên bàn đâm một nhát vào bụng nam thanh niên khiến nạn nhân ngục ngã. Sau khi gây án, Hậu gọi điện cho ban Quản lý chung cư đưa anh Hoàng A. đi cấp cứu nhưng nạn nhân tử vong. Đến khoảng 0h5 ngày 18/2, Hậu đến Công an TP. Buôn Ma Thuột đầu thú. Tại cơ quan công an, đối tượng đã khai nhận toàn bộ hành vi phạm tội của mình. Được biết, nạn nhân và nghi phạm là đồng nghiệp cùng làm chung tại một hãng bia. Hung khí Hậu dùng để đâm Hoàng A.. Chung cư Hoàng Anh Gia Lai nơi xảy ra vụ việc.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Công an tỉnh Đắk Lắk khởi tố và tạm giam 4 tháng Trịnh Thị Thi Hậu để điều tra hành vi giết người. Tối 17/2, sau khi nhậu và hát karaoke, Hậu mâu thuẫn với đồng nghiệp Nguyễn Văn Hoàng A. vì chuyện uống bia và cách cư xử. Khi anh A. đến căn hộ của Hậu để giải thích, hai người tiếp tục cãi vã; Hậu dùng dao đâm vào bụng anh, khiến nạn nhân tử vong. Hậu gọi ban quản lý chung cư đưa nạn nhân đi cấp cứu rồi đến công an đầu thú.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 191,
+            "prompt_tokens": 693,
+            "total_tokens": 884,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 42,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 21/2, Công an tỉnh Đắk Lắk khởi tố vụ án, khởi tố bị can và bắt tạm giam 4 tháng Trịnh Thị Thi Hậu (SN 1975) để điều tra hành vi giết người. Tối 17/2, Hậu cùng đồng nghiệp Nguyễn Văn Hoàng A. (SN 1993) đi nhậu, hát karaoke rồi cãi nhau vì anh A. không uống bia; tại hành lang, anh A. bẻ tay trái Hậu nhưng không gây thương tích. Khoảng 23h25, hai người tiếp tục cự cãi tại căn hộ của Hậu; Hậu lấy dao đâm anh A. vào bụng. Nạn nhân tử vong dù được gọi cấp cứu; Hậu đầu thú lúc 0h05 ngày 18/2 và khai nhận hành vi.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 258,
+            "prompt_tokens": 1021,
+            "total_tokens": 1279,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 64,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Sáng 21/2, Công an tỉnh Đắk Lắk cho biết đã khởi tố vụ án, khởi tố bị can và bắt tạm giam Trịnh Thị Thi Hậu 4 tháng để điều tra hành vi giết người. Sau khi mâu thuẫn với đồng nghiệp Nguyễn Văn Hoàng A. tại quán karaoke tối 17/2, Hậu gọi anh đến căn hộ nói chuyện. Hai người tiếp tục cãi vã, Hậu dùng dao đâm một nhát vào bụng anh. Nạn nhân tử vong dù được gọi đưa đi cấp cứu. Hậu đến Công an TP. Buôn Ma Thuột đầu thú lúc 0h05 ngày 18/2.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 303,
+            "prompt_tokens": 1161,
+            "total_tokens": 1464,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 142,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1158,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 21/2, Công an tỉnh Đắk Lắk khởi tố vụ án, khởi tố bị can và bắt tạm giam 4 tháng Trịnh Thị Thi Hậu (1975) để điều tra hành vi giết người. Tối 17/2, sau khi cãi vã với đồng nghiệp Nguyễn Văn Hoàng A. (1993) tại quán karaoke, hai người tiếp tục tranh cãi tại căn hộ của Hậu. Hậu dùng dao đâm A. vào bụng; nạn nhân tử vong sau khi được đưa đi cấp cứu. Hậu đến công an đầu thú khoảng 0h5 ngày 18/2 và khai nhận hành vi.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 218,
+            "prompt_tokens": 1190,
+            "total_tokens": 1408,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 60,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1187,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "5",
+      "title": "Xế hộp tiền tỷ bỗng dưng \"bốc hơi\" tại chung cư Hà Đô",
+      "abstract": "Xuống nhà xe chung cư Hà Đô lấy xe, một người dân bàng hoàng phát hiện chiếc xế hộp tiền tỷ của mình sau một đêm đã không cánh mà bay.",
+      "article": "Theo báo Sài Gòn Giải Phóng, ngày 17/3, Công an quận Gò Vấp, TPHCM đang điều tra truy xét vụ trộm xe ô tô hiệu Ford Ranger ở chung cư Hà Đô, phường 3, quận Gò Vấp. Thông tin trên báo Thanh Tra, Trung tá Nguyễn Đăng Sơn, Phó Đội trưởng đội Tổng hợp, Công an quận Gò Vấp cho biết, theo thông tin ban đầu, vào khoảng 10h ngày 13/3/2019, anh Mai Minh N. (sinh năm 1975, tạm trú tại lô D chung cư Hà Đô) khi xuống lấy xe tại bãi giữ xe chung cư Hà Đô thì phát hiện chiếc ô tô hiệu Ford Ranger, biển kiểm soát: 51C-980.xx bị mất. Vụ việc nhanh chóng được trình báo đến Công an địa phương. Nhận tin báo, Công an quận Gò Vấp có mặt khám nghiệm hiện trường, lấy lời khai, điều tra truy xét. Qua trích xuất camera an ninh, công an xác định lúc 21h26 ngày 12/3, một thanh niên (chưa rõ lai lịch) đi lại chiếc xe của anh N. gửi ở bãi xe. Sau đó, thanh niên này mở cửa, nổ máy chiếc xe ô tô trên và rời khỏi bãi giữ xe. Hình ảnh ghi lại đối tượng thực hiện vụ trộm cắp khá mờ nên việc điều tra truy xét khó khăn. Báo Tri Thức Trẻ thông tin thêm, anh N. cho biết, chiếc ô tô bị mất anh mua cách đây khoảng một năm, trị giá gần 1 tỷ đồng, xe sắp hết hạn bảo hiểm. Sáng ngày 13/3/2019, khi anh xuống lấy xe để đi mua bảo hiểm thì phát hiện chiếc xe không còn ở bãi giữ xe. Hiện vụ việc đang được điều tra làm rõ. H.Y (tổng hợp) Chung cư Hà Đô, nơi xảy ra vụ việc mất trộm xe Ford Ranger.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Công an quận Gò Vấp đang điều tra vụ mất trộm Ford Ranger của anh Mai Minh N. tại bãi xe chung cư Hà Đô. Khoảng 21h26 ngày 12/3/2019, một thanh niên chưa rõ lai lịch mở cửa, nổ máy xe rồi lái đi; sáng hôm sau, chủ xe phát hiện và trình báo. Camera ghi hình đối tượng khá mờ, gây khó khăn cho việc truy xét. Chiếc xe được mua gần một tỷ đồng và vụ việc đang được làm rõ.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 154,
+            "prompt_tokens": 592,
+            "total_tokens": 746,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 29,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 17/3, Công an quận Gò Vấp điều tra vụ mất Ford Ranger biển số 51C-980.xx của anh Mai Minh N. tại bãi xe chung cư Hà Đô. Camera ghi nhận lúc 21h26 ngày 12/3/2019, một thanh niên chưa rõ lai lịch mở cửa, nổ máy xe rồi lái đi; hình ảnh mờ gây khó khăn cho việc truy xét. Sáng hôm sau, anh N. phát hiện mất xe khi xuống lấy để đi mua bảo hiểm. Anh cho biết xe mua khoảng một năm trước, trị giá gần 1 tỷ đồng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 214,
+            "prompt_tokens": 920,
+            "total_tokens": 1134,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 73,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Công an quận Gò Vấp điều tra vụ mất xe Ford Ranger biển số 51C-980.xx tại bãi giữ xe chung cư Hà Đô, phường 3. Khoảng 10h ngày 13/3/2019, anh Mai Minh N. phát hiện xe mất khi xuống lấy xe đi mua bảo hiểm. Camera ghi nhận lúc 21h26 ngày 12/3, một thanh niên chưa rõ lai lịch mở cửa, nổ máy xe rồi rời bãi. Hình ảnh mờ khiến việc truy xét khó khăn. Anh N. cho biết xe mua gần một năm trước, trị giá gần 1 tỷ đồng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 222,
+            "prompt_tokens": 1060,
+            "total_tokens": 1282,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 74,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1057,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Công an quận Gò Vấp điều tra vụ mất xe Ford Ranger biển số 51C-980.xx tại bãi giữ xe chung cư Hà Đô, phường 3. Khoảng 21h26 ngày 12/3/2019, camera ghi nhận một thanh niên chưa rõ lai lịch mở xe, nổ máy rồi lái đi; hình ảnh mờ gây khó khăn cho việc truy xét. Chủ xe Mai Minh N. phát hiện mất xe khoảng 10h ngày 13/3 khi xuống lấy xe đi mua bảo hiểm. Xe được cho là trị giá gần 1 tỷ đồng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 245,
+            "prompt_tokens": 1089,
+            "total_tokens": 1334,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 107,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1086,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "6",
+      "title": "Hải Phòng: Bắt 2 đối tượng dùng chiêu \"ve sầu thoát xác\" trốn truy nã dưới vỏ bọc công nhân",
+      "abstract": "Sau khi gây án, bị công an truy nã gắt gao, Mái và Quân đã thay tên đổi họ, xuống Hải Phòng làm công nhân và tỏ ra chăm chỉ, hiền lành.",
+      "article": "Ngày 25/5, đồn Công an khu công nghiệp Vsip Hải Phòng Công an huyện Thuỷ Nguyên cho biết, đơn vị vừa phối hợp với văn phòng cơ quan CSĐT (PC 01) Công an TP. Hải Phòng bắt giữ và bàn giao 2 đối tượng Cà Văn Mái và Cà Văn Quân (cùng SN 1993, đều trú tại bản Thín B, xã Mường Thín, huyện Tuần Giáo, tỉnh Điện Biên). Mái và Quân bị bắt giữ theo quyết định truy nã số 04 và 05 ngày 22/9/2018 của Công an huyện Tuần Giáo, tỉnh Điện Biên với tội danh Cố ý gây thương tích. Trước đó, qua công tác trao đổi thông tin, PC01 Công an TP. Hải Phòng tiếp nhận thông tin truy nã về 2 đối tượng Cà Văn Mái và Cà Văn Quân. Năm 2018, Mái và Quân là 2 đối tượng trong vụ án Cố ý gây thương tích bị Công an huyện Tuần Giáo, tỉnh Điện Biên điều tra, xử lý. Sau khi gây án, 2 tên này đã nhanh chân bỏ trốn khỏi địa phương và nhiều khả năng đang lẩn trốn tại khu công nghiệp Vsip Hải Phòng dưới vỏ bọc là những công nhân xây dựng. Để truy bắt thành công các đối tượng trốn nã, tổ công tác đội 3 PC01 và đồn Công an KCN Vsip đã phối hợp chặt chẽ, triển khai đồng bộ các biện pháp nghiệp vụ. Qua công tác rà soát địa bàn, trinh sát phát hiện một nhóm người dân tộc thiểu số đang làm công nhân tại một công trường xây dựng trong KCN Vsip Hải Phòng, trong đó có 2 đối tượng nghi vấn là Mái và Quân. Để che giấu thân phận, 2 tên đã dùng \"chiêu\" thay tên đổi họ và khai báo quê quán ở các địa phương khác. Hàng ngày, dưới \"vỏ bọc\" là những công nhân, Mái cùng Quân sáng đi làm, tối về nhà trọ đồng thời luôn tỏ ra cần cù, chịu khó và hạn chế giao tiếp với những người xung quanh. Dù vậy, sau khi bí mật tiến hành xác minh, nhất là \"dấu hiệu\" giọng nói có phần lơ lớ của đối tượng, trinh sát đã chắc chắn xác định: 2 công nhân trên chính là 2 kẻ trốn truy nã theo quyết định truy nã của Công an huyện Tuần Giáo, tỉnh Điện Biên. Đến 18h30 ngày 16/5, các lực lượng công an phối hợp đã bắt gọn Mái và Quân. Tại cơ quan công an, sau một hồi quanh co, 2 đối tượng dưới vỏ bọc là những công nhân chịu khó đã phải cúi đầu thừa nhận chính là Cà Văn Mái và Cà Văn Quân. Đồn Công an KCN Vsip và PC01 Công an TP. Hải Phòng sau đó đã bàn giao hồ sơ và 2 đối tượng cho Công an tỉnh bạn xử lý theo quy định. Khu công nghiệp Vsip Hải Phòng, nơi Mái và Quân trốn truy nã dưới vỏ bọc công nhân.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Ngày 16/5, Công an Hải Phòng bắt Cà Văn Mái và Cà Văn Quân, cùng sinh năm 1993, tại Khu công nghiệp Vsip. Hai người bị truy nã từ năm 2018 về tội cố ý gây thương tích ở huyện Tuần Giáo, Điện Biên. Họ trốn đến Hải Phòng, dùng tên và quê quán giả, làm công nhân xây dựng để che giấu thân phận. Sau khi xác minh, công an bắt giữ và bàn giao cả hai cùng hồ sơ cho Công an tỉnh Điện Biên xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 180,
+            "prompt_tokens": 867,
+            "total_tokens": 1047,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 43,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 25/5, Đồn Công an KCN Vsip Hải Phòng và PC01 Công an TP Hải Phòng cho biết đã bắt Cà Văn Mái, Cà Văn Quân (cùng sinh năm 1993, quê Tuần Giáo, Điện Biên) lúc 18h30 ngày 16/5. Hai người bị truy nã theo quyết định số 04 và 05 ngày 22/9/2018 về tội cố ý gây thương tích, rồi bỏ trốn và làm công nhân xây dựng tại KCN Vsip dưới tên, quê quán giả. Trinh sát xác minh, nhận diện qua giọng nói; hai đối tượng đã được bàn giao cho Công an tỉnh Điện Biên xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 261,
+            "prompt_tokens": 1195,
+            "total_tokens": 1456,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 94,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1192,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 25/5, Công an KCN Vsip Hải Phòng và PC01 Công an TP Hải Phòng cho biết đã bắt, bàn giao Cà Văn Mái và Cà Văn Quân, cùng sinh năm 1993, trú tại huyện Tuần Giáo, Điện Biên. Hai người bị truy nã theo quyết định ngày 22/9/2018 về tội cố ý gây thương tích. Họ bị phát hiện khi làm công nhân xây dựng tại KCN Vsip và bị bắt lúc 18h30 ngày 16/5. Sau đó, hồ sơ và hai người được bàn giao cho Công an tỉnh bạn xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 328,
+            "prompt_tokens": 1335,
+            "total_tokens": 1663,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 181,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1332,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 16/5, Công an KCN Vsip Hải Phòng phối hợp với PC01 bắt Cà Văn Mái và Cà Văn Quân, cùng sinh năm 1993, đang trốn truy nã tại công trường xây dựng dưới vỏ bọc công nhân. Hai người bị truy nã từ năm 2018 theo quyết định của Công an huyện Tuần Giáo, Điện Biên, về tội cố ý gây thương tích. Họ đã đổi tên, khai quê quán khác để che giấu thân phận. Sau khi bắt giữ, lực lượng chức năng bàn giao hai người và hồ sơ cho công an Điện Biên xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 236,
+            "prompt_tokens": 1364,
+            "total_tokens": 1600,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 86,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1361,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "7",
+      "title": "Vụ phó phòng ngân hàng đâm bố mẹ thương vong: Đối tượng khai gì tại CQĐT?",
+      "abstract": "Sau khi bị bắt giữ, Tuấn được lực lượng công an đưa vào cấp cứu tại bệnh viện trong tình trạng kích động, hoảng loạn. Hiện đối tượng đang được điều trị dưới sự giám sát nghiêm ngặt của lực lượng công an.",
+      "article": "Ngày 12/2, Công an huyện Nghi Lộc đang phối hợp phòng Cảnh sát hình sự Công an tỉnh Nghệ An tiếp tục điều tra làm rõ vụ việc đối tượng Trương Mạnh Tuấn (SN 1987) trú tại xóm Xuân Sơn, xã Nghi Thạch, huyện Nghi Lộc chém chết bố đẻ, chém mẹ và em gái nguy kịch vào đêm 10/2 tại nhà riêng. Sau khi chém cả nhà, đối tượng Tuấn tự sát nhưng bất thành và bị công an bắt giữ khi đang trên đường lẩn trốn. Đối tượng được đưa vào bệnh viện Đa khoa huyện Nghi Lộc để phẫu thuật. Hiện đối tượng đã tỉnh nhưng vẫn phải theo dõi dưới sự giám sát nghiêm ngặt của lực lượng công an. Do sức khoẻ yếu nên cơ quan chức năng vẫn chưa thể lấy lời khai chính thức từ nghi phạm của vụ án. Tuy nhiên, qua việc khai thác thông tin ban đầu, Tuấn thừa nhận 4 ngày trước có sử dụng 1 loại cỏ gây ảo giác khi đi hát karaoke với bạn cùng lớp. Còn trước thời điểm gây án, Tuấn không dùng chất gây nghiện. Nhưng do ảnh hưởng của \"thuốc cỏ\" nên Tuấn tinh thần không được tỉnh táo, liên tục bị ảo giác dẫn đến hành vi chém người trong gia đình. Vào tối 10/2, Tuấn tiếp tục đi nhậu. Vào khoảng 22h30 cùng ngày, Tuấn trở về nhà và đã dùng dao mác có kích thước 42cm, lưỡi dao rộng 7cm chém vào các thành viên trong gia đình. Hậu quả, ông Trương Cảnh H. (SN 1959, bố Tuấn) chết tại chỗ; bà Mai Thị H. (SN 1963, là mẹ đẻ của Tuấn) và chị Trương Thị Cẩm T. (SN 1996, em gái Tuấn) bị thương nặng được đưa đi cấp cứu tại bệnh viện Đa khoa Nghệ An. Thời điểm này, người vợ của Tuấn ôm con trai 3 tuổi bỏ chạy nên may mắn thoát nạn. Sau khi gây án, đối tượng lái xe ô tô mang BKS: 37A -199.26 chạy từ nhà đến xóm Trung Tiến, xã Nghi Quang, huyện Nghi Lộc đâm vào cột chỉ dẫn bên đường. Sau đó, đối tượng xuống xe vứt dao, cởi quần áo bỏ trên đường Tỉnh lộ 536 rồi bỏ trốn. Sau khi nhận được tin báo, Công an huyện Nghi Lộc đã phối hợp với Công an xã Nghi Thạch phong toả hiện trường, đưa các nạn nhân đến bệnh viện. Đồng thời huy động các tổ công tác truy bắt nóng đối tượng. Đến hơn 3h ngày 11/2, lực lượng chức năng đã bắt được đối tượng Trương Mạnh Tuấn khi đang lẩn trốn tại xóm 5, xã Nghi Xá, huyện Nghi Lộc. Liên quan đến vụ việc, thông tin từ bệnh viện Hữu nghị Đa khoa Nghệ An, đơn vị đang chữa trị cho bệnh nhân Mai Thị H. và Trương Thị Cẩm T.. Cả hai bệnh nhân đều được đưa đến vào lúc 23h58 ngày 10/2, trong tình trạng đa chấn thương, có nhiều dấu vết nghi bị chém, mất máu nhiều, … Ngay sau đó, các bác sĩ đã lập tức cấp cứu và tiến hành phẫu thuật cứu sống bệnh nhân. Về thông tin chị Trương Thị Cẩm T. bị sẩy thai thì hiện phía bệnh viện chưa khẳng định, phải làm một số xét nghiệm nữa thì mới biết được chắc chắn. Nghi phạm Tuấn đang được điều trị tại bệnh viện. Ảnh Nhật Tuấn. Hiện trường vụ án.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Đêm 10/2 tại huyện Nghi Lộc, Trương Mạnh Tuấn dùng dao chém bố tử vong, mẹ và em gái bị thương nặng; vợ cùng con trai 3 tuổi chạy thoát. Sau khi gây án, Tuấn bỏ trốn và bị bắt lúc hơn 3h ngày 11/2, rồi được đưa đi phẫu thuật, hiện vẫn bị giám sát. Tuấn khai từng sử dụng một loại cỏ gây ảo giác trước đó bốn ngày; cơ quan chức năng đang điều tra, chưa thể lấy lời khai chính thức.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 174,
+            "prompt_tokens": 995,
+            "total_tokens": 1169,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 41,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Tối 10/2, tại nhà ở xã Nghi Thạch, huyện Nghi Lộc, Trương Mạnh Tuấn (sinh năm 1987) dùng dao mác chém chết bố là ông Trương Cảnh H. (1959), làm mẹ và em gái bị thương nặng; vợ ôm con 3 tuổi chạy thoát. Tuấn lái xe bỏ trốn, bị bắt lúc hơn 3 giờ ngày 11/2 tại xã Nghi Xá, sau khi tự sát bất thành. Nghi phạm đang điều trị, chưa thể lấy lời khai chính thức. Tuấn khai từng dùng “thuốc cỏ” gây ảo giác bốn ngày trước; công an tiếp tục điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 219,
+            "prompt_tokens": 1323,
+            "total_tokens": 1542,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 55,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1320,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Đêm 10/2, khoảng 22h30, Trương Mạnh Tuấn dùng dao chém gia đình tại nhà ở huyện Nghi Lộc, khiến bố tử vong, mẹ và em gái bị thương nặng; vợ cùng con trai 3 tuổi chạy thoát. Tuấn lái xe bỏ trốn và bị bắt lúc hơn 3h ngày 11/2. Tuấn khai đã sử dụng một loại cỏ gây ảo giác bốn ngày trước, nhưng không dùng chất gây nghiện trước khi gây án. Nghi phạm đang điều trị tại bệnh viện; cơ quan chức năng chưa thể lấy lời khai chính thức do sức khỏe yếu.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 267,
+            "prompt_tokens": 1463,
+            "total_tokens": 1730,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 118,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1460,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Đêm 10/2, Trương Mạnh Tuấn dùng dao chém gia đình tại nhà ở huyện Nghi Lộc, Nghệ An, khiến cha tử vong, mẹ và em gái bị thương nặng; vợ và con trai 3 tuổi chạy thoát. Sau đó Tuấn bỏ trốn và bị bắt lúc hơn 3h ngày 11/2. Nghi phạm được phẫu thuật, đang điều trị dưới sự giám sát của công an nên chưa thể lấy lời khai chính thức. Tuấn khai từng dùng “cỏ” gây ảo giác bốn ngày trước vụ việc; cơ quan chức năng tiếp tục điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 234,
+            "prompt_tokens": 1492,
+            "total_tokens": 1726,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 88,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1489,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "8",
+      "title": "Phát hiện hàng chục nam nữ thanh niên \"bay, lắc\" trong quán karaoke",
+      "abstract": "Khi ập vào kiểm tra quán karaoke, công an phát hiện có hàng chục nam nữ thanh niên với biểu hiện phê ma tuý, nhảy nhót, lắc lư trong tiếng nhạc chát chúa.",
+      "article": "Sáng 20/10, phòng Cảnh sát điều tra tội phạm về ma túy, Công an tỉnh Đắk Lắk cho biết, đang tiếp tục điều tra, xử lý 21 nam nữ thanh niên tụ tập trong quán karaoke sử dụng ma tuý bị lực lượng công an phát hiện. Trước đó, vào khoảng 1h sáng 19/10, tổ công tác của phòng Cảnh sát hình sự và phòng Cảnh sát cơ động, Công an tỉnh Đắk Lắk tiến hành kiểm tra quán karaoke GaLaXy ở 391 đường Hùng Vương, thị xã Buôn Hồ, tỉnh Đắk Lắk. Tại đây, tổ công tác phát hiện có 5 phòng đang hát. Trong đó, 4 phòng hát có 22 thanh niên nam, nữ đang có biểu hiện phê ma túy, bật nhạc to và nhảy múa. Thời điểm kiểm tra tại 4 phòng hát này, tổ công tác thu giữ nhiều tang vật như: Ma túy đá, ketamin dùng để hít, thuốc lắc và cỏ Mỹ. Lúc này, tổ công tác đã đưa các đối tượng trên về bệnh viện Đa khoa TP. Buôn Ma Thuột, tỉnh Đắk Lắk để kiểm tra. Kết quả cho thấy, có 21 đối tượng gồm 6 nữ và 15 nam dương tính với chất ma túy. Tại cơ quan công an, các đối tượng khai nhận đã mua các chất ma túy trên rồi rủ nhau đi hát karaoke để tổ chức sử dụng. Hiện, vụ việc đang được phòng Cảnh sát điều tra tội phạm về ma túy Công an tỉnh Đắk Lắk tiếp tục điều tra, xử lý theo quy định của pháp luật. Lực lượng công an phát hiện hàng chục nam nữ thanh niên đang phê ma tuý trong quán karaoke.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Rạng sáng 19/10, công an kiểm tra quán karaoke GaLaXy ở thị xã Buôn Hồ, Đắk Lắk, phát hiện 22 thanh niên tại 4 phòng có biểu hiện sử dụng ma túy. Tang vật gồm ma túy đá, ketamin, thuốc lắc và cỏ Mỹ. Kết quả xét nghiệm cho thấy 21 người (6 nữ, 15 nam) dương tính. Họ khai đã mua ma túy rồi rủ nhau đến quán hát và sử dụng. Công an đang tiếp tục điều tra, xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 173,
+            "prompt_tokens": 749,
+            "total_tokens": 922,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 39,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Khoảng 1 giờ ngày 19/10, kiểm tra karaoke GaLaXy, số 391 đường Hùng Vương, thị xã Buôn Hồ, Công an tỉnh Đắk Lắk phát hiện 22 thanh niên trong 4 phòng có biểu hiện phê ma túy, nhảy múa; thu giữ ma túy đá, ketamin, thuốc lắc và cỏ Mỹ. Kết quả xét nghiệm cho thấy 21 người (6 nữ, 15 nam) dương tính. Họ khai đã mua ma túy, rủ nhau đến hát karaoke để sử dụng. Phòng Cảnh sát điều tra tội phạm về ma túy tiếp tục điều tra, xử lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 203,
+            "prompt_tokens": 1077,
+            "total_tokens": 1280,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 45,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1074,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Khoảng 1h ngày 19/10, công an tỉnh Đắk Lắk kiểm tra quán karaoke GaLaXy ở thị xã Buôn Hồ, phát hiện 22 thanh niên trong 4 phòng có biểu hiện phê ma túy. Tang vật gồm ma túy đá, ketamin, thuốc lắc và cỏ Mỹ. Kết quả kiểm tra cho thấy 21 người, gồm 6 nữ và 15 nam, dương tính với ma túy. Họ khai đã mua ma túy rồi rủ nhau đến hát karaoke và sử dụng. Công an tiếp tục điều tra, xử lý vụ việc.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 195,
+            "prompt_tokens": 1217,
+            "total_tokens": 1412,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 52,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1214,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Rạng sáng 19/10, công an Đắk Lắk kiểm tra quán karaoke GaLaXy ở thị xã Buôn Hồ, phát hiện 22 thanh niên tại 4 phòng có biểu hiện phê ma túy. Tang vật gồm ma túy đá, ketamin, thuốc lắc và cỏ Mỹ. Kết quả xét nghiệm cho thấy 21 người (6 nữ, 15 nam) dương tính; họ khai đã mua ma túy để cùng sử dụng. Công an tiếp tục điều tra, xử lý vụ việc.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 211,
+            "prompt_tokens": 1246,
+            "total_tokens": 1457,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 85,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1243,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "9",
+      "title": "Truy đuổi cặp đôi nam nữ vượt đèn đỏ, đạp ngã xe CSGT",
+      "abstract": "Thắng chở Thy vượt đèn đỏ, khi biết có chiến sĩ công an đuổi theo, Thắng rồ ga chạy nhanh. Khi các chiến sĩ đuổi kịp, Thắng dùng chân đạp ngã xe khiến 1 chiến sĩ bị thương.",
+      "article": "Ngày 26/10, đại diện Công an quận Hải Châu, TP. Đà Nẵng cho biết, đang làm việc với Võ Đức Thắng (30 tuổi) và Nguyễn Quỳnh Thy (27 tuổi), ngụ tại địa phương về hành vi vượt đèn đỏ rồi đạp ngã 2 cảnh sát đang làm nhiệm vụ. Vào sáng cùng ngày, Thắng và Thy điều khiển xe máy hiệu Exciter trên đường Quang Trung. Khi đến đoạn giao với Nguyễn Thị Minh Khai, quận Hải Châu thì Thắng rú ga vượt đèn đỏ. Lúc này, tổ Cảnh sát Trật tự, thuộc đội Cảnh sát giao thông trật tự cơ động Công an quận Hải Châu, gồm 4 cán bộ, chiến sĩ chạy mô tô làm việc tại đây thấy vậy liền truy đuổi. Biết cơ quan chức năng đuổi theo, Thắng không dừng xe mà rú ga với tốc độ nhanh hơn. Các chiến sĩ đuổi kịp, áp sát chặn xe thì Thắng dùng chân đạp vào xe mô tô khiến 2 chiến sĩ công an ngã. 2 chiến sĩ còn lại tiếp tục truy đuổi. Khi đến ngã tư Quang Trung – Nguyễn Chí Thanh, đôi nam nữ bị chặn lại. Vụ việc khiến 1 chiến sĩ bị thương ở cổ tay, khuỷu tay, xe mô tô chuyên dụng bị hư hỏng phần đầu. Hiện, cơ quan chức năng đang tiếp tục điều tra, làm rõ vụ việc. Thắng lúc bị đuổi kịp.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Ngày 26/10, Công an quận Hải Châu, Đà Nẵng làm việc với Võ Đức Thắng và Nguyễn Quỳnh Thy sau khi Thắng vượt đèn đỏ, không chấp hành truy đuổi và đạp vào xe mô tô khiến hai cảnh sát ngã. Cặp đôi bị chặn tại ngã tư Quang Trung – Nguyễn Chí Thanh. Một chiến sĩ bị thương ở tay, xe chuyên dụng hư hỏng. Cơ quan chức năng đang điều tra vụ việc.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 149,
+            "prompt_tokens": 486,
+            "total_tokens": 635,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 31,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 26/10, Công an quận Hải Châu, Đà Nẵng làm việc với Võ Đức Thắng (30 tuổi) và Nguyễn Quỳnh Thy (27 tuổi), sau khi Thắng lái Exciter vượt đèn đỏ trên đường Quang Trung rồi bỏ chạy khi bị tổ cảnh sát giao thông truy đuổi. Khi bị áp sát, Thắng đạp vào mô tô công vụ khiến hai cảnh sát ngã; đôi nam nữ bị chặn tại giao lộ Quang Trung – Nguyễn Chí Thanh. Một chiến sĩ bị thương ở cổ tay, khuỷu tay, mô tô hư hỏng phần đầu. Vụ việc đang được điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 226,
+            "prompt_tokens": 814,
+            "total_tokens": 1040,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 74,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 26/10, Công an quận Hải Châu, Đà Nẵng đang làm việc với Võ Đức Thắng (30 tuổi) và Nguyễn Quỳnh Thy (27 tuổi) về việc vượt đèn đỏ và chống lại cảnh sát. Khi bị truy đuổi trên đường Quang Trung, Thắng không dừng xe, sau đó đạp vào mô tô của cảnh sát khiến hai chiến sĩ ngã. Cả hai bị chặn tại ngã tư Quang Trung – Nguyễn Chí Thanh. Vụ việc khiến một chiến sĩ bị thương ở cổ tay, khuỷu tay và mô tô chuyên dụng hư hỏng phần đầu; cơ quan chức năng tiếp tục điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 257,
+            "prompt_tokens": 954,
+            "total_tokens": 1211,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 102,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 26/10, Công an quận Hải Châu, Đà Nẵng làm việc với Võ Đức Thắng (30 tuổi) và Nguyễn Quỳnh Thy (27 tuổi) sau vụ vượt đèn đỏ và chống người thi hành công vụ. Thắng lái xe Exciter vượt đèn đỏ trên đường Quang Trung, rồi tăng ga bỏ chạy khi bị cảnh sát truy đuổi. Khi bị áp sát, Thắng đạp xe mô tô công vụ khiến hai chiến sĩ ngã; một người bị thương ở cổ tay, khuỷu tay, xe hư hỏng phần đầu. Hai người bị chặn tại ngã tư Quang Trung – Nguyễn Chí Thanh. Vụ việc đang được điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 235,
+            "prompt_tokens": 983,
+            "total_tokens": 1218,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 73,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "10",
+      "title": "Bị chuyển tội danh, gã \"đồ tể\" xâm hại bé gái ở vườn chuối có thể đối mặt với án tử",
+      "abstract": "Trong trường hợp bị chuyển tội danh từ Dâm ô với người dưới 16 tuổi sang tội danh Hiếp dâm người dưới 16 tuổi, gã \"đồ tể\" Nguyễn Trọng Trình có thể đối mặt với mức án cao nhất là tử hình.",
+      "article": "Ngày 25/3, trao đổi với PV báo Người Đưa Tin, luật sư Đặng Thị Vân Thịnh – Văn phòng luật sư Kết Nối, đồng thời là người bảo vệ quyền và lợi ích hợp pháp cho cháu bé 9 tuổi ở Chương Mỹ bị xâm hại cho hay, mới đây VKSND TP. Hà Nội đã phê chuẩn quyết định chuyển tội danh Dâm ô với người dưới 16 tuổi do Công an huyện Chương Mỹ khởi tố sang tội danh Hiếp dâm người dưới 16 tuổi đối với bị can Nguyễn Trọng Trình (31 tuổi, trú xã Hoà Chính, huyện Chương Mỹ). Liên quan đến quyết định phê chuẩn của VKS về việc thay đổi quyết định khởi tố bị can, thay đổi tội danh, luật sư Thịnh cho rằng việc làm này là rất kịp thời và phù hợp với quy định của pháp luật; góp phần xoa dịu những nỗi đau mà bị hại và gia đình bị hại đã phải trải qua; cũng như củng cố thêm niềm tin của quần chúng nhân dân vào các cơ quan tiến hành tố tụng, vào công lý. Đồng thời qua đó cũng tạo sức răn đe, cảnh báo, là bài học lớn cho những đối tượng có tư tưởng, hành vi xâm hại trẻ em. Là người bảo vệ cho cháu bé, lại là một người phụ nữ, luật sư Thịnh rất thấu hiểu những nỗi đau mà cháu bé đang và có thể sẽ phải gánh chịu trong tương lai. Cháu bé ở độ tuổi tâm sinh lý đang phát triển. Hành vi mất nhân tính của bị can đã gây những ám ảnh khủng khiếp cho cháu bé không chỉ thời điểm hiện tại mà có thể sẽ còn đeo bám cháu đến những chuỗi ngày về sau. Do vậy, luật sư Thịnh cũng rất đau đáu, trăn trở về trường hợp của cháu bé, nếu cháu không kịp thời được sự quan tâm, động viên, chia sẻ, cảm thông của gia đình, bạn bè và xã hội thì sẽ dẫn đến những khủng hoảng về tâm lý cho cháu. Đánh giá về tội danh của bị can, luật sư Thịnh cho rằng: Hành vi của Trình dùng vũ lực đối với cháu (có hậu quả là cháu bị gãy răng, rạn tay..); lợi dụng tình trạng không thể tự vệ được của cháu (cháu là trẻ em, trong khi Trình là một thanh niên to khoẻ) để giao cấu hoặc thực hiện hành vi quan hệ tình dục khác (hậu quả làm cháu bị rách màng trinh và thủng tầng sinh môn) như vậy đã đầy đủ yếu tố để cấu thành tội Hiếp dâm người dưới 16 tuổi. Theo thông tin gia đình nạn nhân cung cấp, thời điểm cháu Q. bị xâm hại mới được 9 tuổi, 5 tháng 20 ngày (tức là dưới 10 tuổi). Chiếu theo quy định tại Điều 142 Bộ luật Hình sự năm 2015, sửa đổi bổ sung năm 2017 về tội Hiếp dâm người dưới 16 tuổi thì Trình sẽ bị khởi tố ở khoản 3 điểm c là \"Phạm tội đối với người dưới 10 tuổi\". \"Đối tượng phạm tội thuộc trường hợp này thì bị phạt tù 20 năm, tù chung thân hoặc tử hình\", luật sư Thịnh cho biết. Bị can Nguyễn Trọng Trình tại cơ quan công an. Luật sư Đặng Thị Vân Thịnh – Văn phòng luật sư Kết Nối",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "VKSND TP Hà Nội phê chuẩn chuyển tội danh đối với Nguyễn Trọng Trình từ dâm ô sang hiếp dâm người dưới 16 tuổi. Luật sư bảo vệ nạn nhân nhận định quyết định kịp thời, phù hợp pháp luật; cho rằng hành vi dùng vũ lực và xâm hại bé gái 9 tuổi đủ yếu tố cấu thành tội hiếp dâm. Theo Điều 142 Bộ luật Hình sự, phạm tội với người dưới 10 tuổi có thể bị phạt 20 năm tù, tù chung thân hoặc tử hình. Luật sư cũng nhấn mạnh nạn nhân cần được quan tâm, hỗ trợ tâm lý.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 221,
+            "prompt_tokens": 938,
+            "total_tokens": 1159,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 67,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 25/3, luật sư Đặng Thị Vân Thịnh cho biết VKSND TP Hà Nội phê chuẩn chuyển tội danh của Nguyễn Trọng Trình (31 tuổi, huyện Chương Mỹ) từ dâm ô sang hiếp dâm người dưới 16 tuổi. Luật sư nhận định Trình dùng vũ lực, lợi dụng việc bé Q. không thể tự vệ; nạn nhân gãy răng, rạn tay, rách màng trinh và thủng tầng sinh môn. Khi bị xâm hại, bé mới 9 tuổi 5 tháng 20 ngày; theo Điều 142 Bộ luật Hình sự, bị can có thể đối diện 20 năm tù, tù chung thân hoặc tử hình. Bà cảnh báo tổn thương tâm lý lâu dài và kêu gọi gia đình, xã hội hỗ trợ cháu.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 234,
+            "prompt_tokens": 1266,
+            "total_tokens": 1500,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 42,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1263,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 25/3, luật sư Đặng Thị Vân Thịnh cho biết VKSND TP. Hà Nội đã phê chuẩn chuyển tội danh của bị can Nguyễn Trọng Trình từ dâm ô với người dưới 16 tuổi sang hiếp dâm người dưới 16 tuổi. Luật sư cho rằng quyết định kịp thời, phù hợp pháp luật; hành vi bị cáo buộc đáp ứng yếu tố cấu thành tội hiếp dâm người dưới 16 tuổi. Theo gia đình, nạn nhân Q. mới 9 tuổi, 5 tháng, 20 ngày khi bị xâm hại. Luật sư nhận định Trình thuộc trường hợp phạm tội với người dưới 10 tuổi, có thể bị phạt tù 20 năm, tù chung thân hoặc tử hình.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 229,
+            "prompt_tokens": 1406,
+            "total_tokens": 1635,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 49,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1403,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "VKSND TP Hà Nội phê chuẩn chuyển tội danh của Nguyễn Trọng Trình từ dâm ô sang hiếp dâm người dưới 16 tuổi. Luật sư Đặng Thị Vân Thịnh cho rằng quyết định kịp thời, phù hợp pháp luật; hành vi dùng vũ lực và xâm hại khiến cháu bé bị thương tích đã đủ yếu tố cấu thành tội hiếp dâm. Khi bị xâm hại, cháu mới 9 tuổi 5 tháng 20 ngày; theo luật sư, Trình thuộc trường hợp phạm tội với người dưới 10 tuổi, có thể bị phạt 20 năm tù, tù chung thân hoặc tử hình.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 246,
+            "prompt_tokens": 1435,
+            "total_tokens": 1681,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 89,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1432,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "11",
+      "title": "Chùm ảnh: Ám ảnh từ hiện trường vụ 2 thi thể giấu trong thùng bê tông",
+      "abstract": "Chiều ngày 16/5, Công an tỉnh Bình Dương đã có thông tin chín thức về xác định hai thi thể được giấu trong thùng bê tông. Cả hai tử thi đều là nam giới, có tuổi dao động khoảng 30 - 35 tuổi.",
+      "article": "Video hiện trường vụ việc. Chiều ngày 16/5, cơ quan công an đã bước đầu hoàn thành giám định pháp y 2 thi thể được phát hiện trong thùng bê tông. Thi thể người nam giới mất nhiều chiếc răng, được gói cẩn thận. Người còn lại bị đè lên bởi lớp bê tông dày. Kết quả trưng cầu giám định pháp y cho thấy cả 2 thi thể được phát hiện trong căn nhà tại ấp 5, xã Hưng Hoá, huyện Bàu Bàng, tỉnh Bình Dương là nam. Cụ thể, thi thể thứ nhất được nằm trong một chiếc thùng nhựa nuôi cá màu xanh loại 1000 lít, được đổ đầy bê tông lên trên. Thi thể thứ 2 được bỏ trong một thùng phi xanh bằng nhựa đổ đầy trà, quấn chặt bằng xốp, dán silicon. Công an bước đầu xác định được tử thi người nam cao khoảng 1,7 m, răng hàm trên thiếu 03 chiếc răng, tóc ngắn sát da đầu. Tử thi thứ hai cũng giới tính nam, cao hơn 1,6 m, tóc ngắn mặc áo khoác màu đen. Cả 2 thi thể đều khoảng 30 đến 35 tuổi. Dưới đây là một số hình ảnh từ hiện trường vụ việc. Chiều ngày 16/5, cơ quan điều tra Công an tỉnh Bình Dương thông báo ai có thông tin liên quan đến vụ án mạng cũng như các tử thi có đặc điểm nhận dạng như trên, xin cung cấp thông tin về phòng Cảnh sát hình sự Công an tỉnh Bình Dương, địa chỉ: Số 615, Đại lộ Bình Dương, phường Hiệp Thành, thành phố Thủ Dầu Một, tỉnh Bình Dương hoặc liên hệ số điện thoại: 0989 95 17 95 gặp điều tra viên Lê Xuân Sang để phối hợp điều tra, giải quyết. Công an đang truy tìm danh tính nạn nhân. Căn nhà nơi phát hiện hai thi thể bị giấu trong khối bê tông. Người dân hoang mang, chấn động khi vụ việc được phát hiện. Công an khám nghiệm hiện trường bên trong căn nhà. Thùng bê tông lớn đập ra và phát hiện thi thể. Trong đêm 15/5, lực lượng chức năng phát hiện thêm 1 khối bê trong có chứa thi thể người. Dấu tích từ khối bê tông sau khi thi thể đã được lấy ra. Thi thể thứ 2 vừa tìm thấy được cất kỹ lưỡng hơn.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Công an Bình Dương giám định sơ bộ hai thi thể nam giới khoảng 30–35 tuổi được phát hiện trong căn nhà ở xã Hưng Hóa, huyện Bàu Bàng. Một thi thể nằm trong bồn nhựa 1.000 lít bị đổ bê tông, người còn lại trong thùng nhựa chứa trà, quấn xốp và dán silicon. Nạn nhân thứ nhất cao khoảng 1,7 m, tóc ngắn sát da đầu, thiếu ba răng hàm trên; người thứ hai cao hơn 1,6 m, tóc ngắn, mặc áo khoác đen. Công an đang truy tìm danh tính và kêu gọi cung cấp thông tin.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 248,
+            "prompt_tokens": 706,
+            "total_tokens": 954,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 88,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Chiều 16/5, Công an tỉnh Bình Dương bước đầu giám định hai thi thể nam, khoảng 30–35 tuổi, phát hiện trong căn nhà ở ấp 5, xã Hưng Hoá, huyện Bàu Bàng. Một thi thể nằm trong bể nhựa nuôi cá 1.000 lít đổ bê tông, cao khoảng 1,7 m, tóc ngắn sát da đầu, thiếu ba răng hàm trên; thi thể còn lại trong thùng phi nhựa xanh, chứa trà, quấn xốp và dán silicon, cao trên 1,6 m, tóc ngắn, mặc áo khoác đen. Công an truy tìm danh tính nạn nhân, đề nghị cung cấp tin cho Phòng Cảnh sát hình sự Bình Dương.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 270,
+            "prompt_tokens": 1034,
+            "total_tokens": 1304,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 89,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1031,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Chiều 16/5, Công an tỉnh Bình Dương cho biết đã bước đầu hoàn thành giám định pháp y hai thi thể nam được phát hiện trong căn nhà ở ấp 5, xã Hưng Hoá, huyện Bàu Bàng. Cả hai khoảng 30–35 tuổi. Một thi thể nằm trong thùng nhựa xanh 1.000 lít, bị đổ bê tông lên; thi thể còn lại nằm trong thùng phi nhựa xanh, đựng trà, quấn xốp và dán silicon. Công an đang truy tìm danh tính nạn nhân và đề nghị người có thông tin liên hệ cơ quan điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 259,
+            "prompt_tokens": 1174,
+            "total_tokens": 1433,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 109,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1171,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Chiều 16/5, Công an Bình Dương hoàn thành bước đầu giám định hai thi thể nam, khoảng 30–35 tuổi, được phát hiện trong căn nhà ở ấp 5, xã Hưng Hóa, huyện Bàu Bàng. Một thi thể nằm trong bồn nhựa xanh 1.000 lít đổ bê tông, cao khoảng 1,7 m, thiếu ba răng hàm trên; thi thể còn lại trong thùng nhựa xanh chứa trà, quấn xốp, cao trên 1,6 m, tóc ngắn, mặc áo khoác đen. Công an đang truy tìm danh tính và đề nghị người biết thông tin liên hệ cơ quan điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 319,
+            "prompt_tokens": 1203,
+            "total_tokens": 1522,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 157,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1200,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "12",
+      "title": "Khởi tố nguyên Chủ tịch phường \"ăn\" đất nghĩa trang",
+      "abstract": "Trong quá trình đương chức, các đối tượng đã thực hiện bán, cấp đất nghĩa trang sai quy định.",
+      "article": "Chiều 11/3, theo Công an thị xã Điện Bàn, tỉnh Quảng Nam, đơn vị đã có quyết định khởi tố vụ án, khởi tố bị can đối với ông Thân Cầu, nguyên Chủ tịch UBND phường Điện Nam Đông với hành vi lạm dụng chức vụ quyền hạn trong khi thi hành công vụ; ông Đỗ Búp, nguyên Trưởng ban Quản trang Điện Nam Đông; Ngô Hải Bình, thành viên ban Quản trang Điện Nam Đông cùng về hành vi lạm quyền trong khi thi hành công vụ. Theo đó, ông Cầu giữ chức Chủ tịch UBND phường Điện Nam Đông từ tháng 9/2005 đến tháng 7/2015. Trong khoảng thời gian này, ông Cầu ký giấy xác nhận có đất nghĩa trang không đúng đối tượng, không đúng diện tích cho 40 trường hợp với diện tích hơn 4.500 m2. Cơ quan chức năng xác định, các đối tượng lợi dụng bán đất nghĩa trang trái phép thu lợi hơn 1,9 tỷ đồng. Ngoài ra, cơ quan chức năng còn xác định, ông Cầu ký cấp đất nghĩa trang mới không đúng đối tượng, không đúng diện tích. Diện tích mà ông Cầu cấp lớn hơn nhiều so với quy định là không quá 4,5 m2 mỗi mộ. Riêng ông Búp, từ 2013 đến 2016 đã có hành vi bán đất nghĩa trang cho nhiều người có nhu cầu và tự ý cấp đất không đúng thẩm quyền tại nghĩa trang Điện Nam Đông. Hành vi này nhằm kiếm lợi nhuận cho bản thân. Cơ quan chức năng xác định, ông Búp bán đất nghĩa trang sai quy định cho 24 trường hợp, cấp đất nghĩa trang cho 6 trường hợp khác sai quy định. Ngoài ra, ông Bình được xác định đã thu phí, lệ phí xây dựng mộ từ tổ xây dựng với số tiền 10 % tổng giá trị 1 ngôi mộ để nộp vào ngân sách phường. Ngoài ra, người này còn bán đất cho 8 trường hợp, tổng diện tích biên lai hơn 750m2, diện tích đo thực tế hơn 906 m2. Ông này thu lợi bất chính 132 triệu đồng. Hiện, cơ quan chức năng đang tiếp tục điều tra làm rõ. Trụ sở UBND phường Điện Nam Đông. Các giấy tờ liên quan vụ việc.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Công an thị xã Điện Bàn khởi tố ông Thân Cầu, nguyên Chủ tịch UBND phường Điện Nam Đông, cùng ông Đỗ Búp và Ngô Hải Bình vì sai phạm trong quản lý đất nghĩa trang. Ông Cầu xác nhận đất sai quy định cho 40 trường hợp, hơn 4.500 m²; các đối tượng lợi dụng bán đất, thu lợi hơn 1,9 tỷ đồng. Ông Búp bán đất sai quy định cho 24 người, cấp sai cho 6 người. Ông Bình bán đất cho 8 trường hợp, thu lợi bất chính 132 triệu đồng. Vụ việc đang được điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 263,
+            "prompt_tokens": 665,
+            "total_tokens": 928,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 111,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Chiều 11/3, Công an thị xã Điện Bàn khởi tố Thân Cầu, nguyên Chủ tịch UBND phường Điện Nam Đông, về lạm dụng chức vụ; Đỗ Búp, nguyên Trưởng ban Quản trang, và Ngô Hải Bình về lạm quyền khi thi hành công vụ. Trong nhiệm kỳ 9/2005–7/2015, Cầu xác nhận đất nghĩa trang sai quy định cho 40 trường hợp, hơn 4.500 m²; các đối tượng thu lợi bất chính hơn 1,9 tỷ đồng. Giai đoạn 2013–2016, Búp bán đất sai quy định cho 24 trường hợp, cấp sai cho 6. Bình bán đất cho 8 trường hợp, thu lợi 132 triệu đồng; điều tra đang tiếp tục.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 350,
+            "prompt_tokens": 993,
+            "total_tokens": 1343,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 166,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Công an thị xã Điện Bàn khởi tố ông Thân Cầu, nguyên Chủ tịch UBND phường Điện Nam Đông, về hành vi lạm dụng chức vụ, quyền hạn; ông Đỗ Búp và Ngô Hải Bình về hành vi lạm quyền khi thi hành công vụ. Ông Cầu ký xác nhận đất nghĩa trang sai quy định cho 40 trường hợp, hơn 4.500 m²; các đối tượng bán đất trái phép, thu lợi hơn 1,9 tỷ đồng. Ông Búp bán đất sai quy định cho 24 trường hợp, cấp sai cho 6 trường hợp. Ông Bình bán cho 8 trường hợp, thu lợi bất chính 132 triệu đồng. Vụ việc đang được điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 342,
+            "prompt_tokens": 1133,
+            "total_tokens": 1475,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 173,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1130,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Công an thị xã Điện Bàn khởi tố ông Thân Cầu, nguyên Chủ tịch UBND phường Điện Nam Đông, về hành vi lạm dụng chức vụ, quyền hạn; ông Đỗ Búp và Ngô Hải Bình về hành vi lạm quyền trong thi hành công vụ. Ông Cầu xác nhận đất nghĩa trang sai quy định cho 40 trường hợp, hơn 4.500 m²; các đối tượng thu lợi hơn 1,9 tỷ đồng. Ông Búp bán, cấp đất sai quy định cho 30 trường hợp. Ông Bình bán đất cho 8 trường hợp và thu lợi bất chính 132 triệu đồng. Vụ việc đang được điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 267,
+            "prompt_tokens": 1162,
+            "total_tokens": 1429,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 109,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1159,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "13",
+      "title": "Khởi tố nhóm đối tượng đánh người đàn ông tử vong để ép trả nợ",
+      "abstract": "Nhóm đối tượng kéo đến nhà ông Ph. để đòi nợ tiền đá gà. Tại đây, các đối tượng dùng súng de doạ, đồng thời hành hung đánh đập dã man khiến nạn nhân tử vong.",
+      "article": "Ngày 16/1, cơ quan CSĐT Công an tỉnh Gia Lai cho biết, cơ quan này vừa ra quyết định khởi tố vụ án về hành vi giết người đối với băng nhóm đòi nợ thuê, đánh chết người xảy ra trên địa bàn. Nạn nhân là ông Lê Đình Hữu Ph. (SN 1964, trú tại tổ 14, phường Hội Phú, TP. Pleiku, tỉnh Gia Lai). Hiện tại, cơ quan công an đã bắt giữ 3 đối tượng gồm: Lầu Thái Bảo Khoa (SN 1985, trú phường Hội Thương), Phạm Văn Thành (SN 1983, trú phường Yên Đỗ, TP. Pleiku, tỉnh Gia Lai) và Đỗ Ngọc Lắm (SN 1985, phường Yên Đỗ). Bên cạnh đó, cơ quan công an đang tiếp tục truy bắt các đối tượng liên quan khác. Trước đó, như báo Người Đưa Tin đã thông tin, 2 người cháu của ông Ph. chơi đá gà và nợ của đối tượng Đỗ Ngọc Lắm số tiền 100 triệu đồng. Ông Ph. đã đứng ra nhận nợ thay cho 2 người cháu. Đối tượng Lắm đến nhà ông Ph. để xiết nợ 1 chiếc ô tô và bắt ông Ph. viết giấy nợ. Đến chiều 9/1, Lắm tiếp tục cùng 5 đối tượng đến chòi rẫy của gia đình ông Ph. bắt ông này trả nợ. Tại đây, các đối tượng đã dùng súng bắn chỉ thiên, đồng thời đánh đập, ép ông Ph. lên xe ô tô để đến một nơi khác. Đến khoảng 19h cùng ngày, ông Ph. được một chiếc taxi chở đến bệnh viện Đa khoa tỉnh Gia Lai cấp cứu trong tình trạng hôn mê. Qua kiểm tra, các bác sĩ xác định ông Ph. bị chấn thương sọ não nặng, chấn thương vùng bụng và chẩn đoán vỡ gan. Đến khoảng 3h sáng 10/1, ông Ph. tử vong. Hiện trường xảy ra vụ án mạng xuất phát từ việc đòi nợ.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Công an tỉnh Gia Lai khởi tố vụ án giết người liên quan nhóm đòi nợ thuê khiến ông Lê Đình Hữu Ph. (1964) tử vong. Ba nghi phạm đã bị bắt, công an tiếp tục truy tìm những người liên quan. Hai cháu ông Ph. nợ Đỗ Ngọc Lắm 100 triệu đồng do đá gà, ông nhận nợ thay. Ngày 9/1, Lắm cùng năm người đến rẫy, nổ súng chỉ thiên, đánh đập và ép ông lên xe. Ông được đưa đi cấp cứu trong tình trạng chấn thương sọ não, vỡ gan và tử vong sáng hôm sau.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 151,
+            "prompt_tokens": 632,
+            "total_tokens": 783,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 16/1, Công an tỉnh Gia Lai khởi tố vụ án giết người liên quan băng nhóm đòi nợ thuê khiến ông Lê Đình Hữu Ph. (1964, TP. Pleiku) tử vong; đã bắt Lầu Thái Bảo Khoa, Phạm Văn Thành, Đỗ Ngọc Lắm và đang truy bắt các đối tượng khác. Hai cháu ông Ph. nợ Lắm 100 triệu đồng do đá gà, ông nhận nợ thay. Chiều 9/1, Lắm cùng năm người đến rẫy, bắn chỉ thiên, đánh đập, ép ông lên ô tô; ông nhập viện trong tình trạng hôn mê, chấn thương sọ não, bụng và vỡ gan, rồi tử vong lúc 3h ngày 10/1.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 260,
+            "prompt_tokens": 960,
+            "total_tokens": 1220,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 73,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 16/1, Công an tỉnh Gia Lai khởi tố vụ án giết người liên quan nhóm đòi nợ thuê khiến ông Lê Đình Hữu Ph. tử vong. Công an bắt giữ Lầu Thái Bảo Khoa, Phạm Văn Thành và Đỗ Ngọc Lắm, đồng thời truy bắt những người liên quan khác. Hai cháu ông Ph. nợ Lắm 100 triệu đồng do chơi đá gà; ông Ph. nhận nợ thay. Chiều 9/1, Lắm cùng năm người đến rẫy, dùng súng bắn chỉ thiên, đánh và ép ông lên ô tô. Ông nhập viện trong tình trạng hôn mê và tử vong khoảng 3 giờ sáng 10/1.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 337,
+            "prompt_tokens": 1100,
+            "total_tokens": 1437,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 166,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1097,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 16/1, Công an tỉnh Gia Lai khởi tố vụ án giết người liên quan nhóm đòi nợ thuê khiến ông Lê Đình Hữu Ph. tử vong. Ông nhận trả khoản nợ 100 triệu đồng của hai cháu; ngày 9/1, Đỗ Ngọc Lắm cùng năm người đến rẫy, bắn chỉ thiên, đánh và ép ông lên ô tô. Ông được đưa vào viện trong tình trạng chấn thương nặng, tử vong rạng sáng 10/1. Công an đã bắt ba người, đang truy bắt các đối tượng liên quan khác.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 257,
+            "prompt_tokens": 1129,
+            "total_tokens": 1386,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 114,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1126,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "14",
+      "title": "Đề nghị truy tố kẻ đâm chết người vì bạn gái bị trêu ghẹo",
+      "abstract": "Thấy bạn gái bị trêu ghẹo, Hoàng Đình Nghĩa đã dùng dao đâm một nam thanh niên tử vong.",
+      "article": "Ngày 14/9, phòng Cảnh sát Hình sự Công an Nghệ An vừa hoàn tất kết luận điều tra, đề nghị VKSND tỉnh truy tố bị can Hoàng Đình Nghĩa (SN 1993) trú tại xóm Vạn Thành, xã Long Thành, huyện Yên Thành, tỉnh Nghệ An về tội Giết người. Theo tài liệu, vào 21h45 ngày 29/7, Nghĩa chở bạn gái là Nguyễn Thị Hường (SN 1988), trú tại xã Khánh Thành, huyện Yên Thành, đi dạo theo hướng từ QL48E lên thị trấn Yên Thành. Trên đường đi, 2 người gặp Thái Hữu B. (SN 1997) đi xe máy chở theo Hồ Đình Đoàn (SN 1997), đều trú tại xóm 3, xã Xuân Thành, huyện Yên Thành. Lúc này, B. và Đoàn đi xe lạng lách, trêu ghẹo chị Hường. Vì vậy, chị này đã dùng một sợi dây đánh trả. Sau đó, Nghĩa chở bạn gái trở về. Do tức giận, B. gọi thêm 3 người bạn nữa đến chặn xe Nghĩa nên giữa hai bên xảy ra cãi vã. Tại đây B. dùng tay đấm vào người Nghĩa. Thấy vậy Nghĩa bỏ chạy thì B. đuổi theo sau. Chạy được khoảng 20m, đến con đường đất rẽ vào trụ sở UBND thị trấn Yên Thành thì B. và Nghĩa tiếp tục lao vào đánh nhau. Bất ngờ Nghĩa dùng dao đâm liên tiếp 2 nhát vào ngực và lưng B. rồi bỏ chạy. Nạn nhân được mọi người đưa đi cấp cứu nhưng đã tử vong. Biết không thể nào thoát tội, Nghĩa đến cơ quan công an đầu thú.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Ngày 14/9, Công an Nghệ An hoàn tất kết luận điều tra, đề nghị truy tố Hoàng Đình Nghĩa về tội Giết người. Tối 29/7, sau mâu thuẫn giữa bạn gái Nghĩa và Thái Hữu B. cùng nhóm bạn, B. chặn xe, đánh Nghĩa. Hai người tiếp tục xô xát; Nghĩa dùng dao đâm B. hai nhát vào ngực và lưng rồi bỏ chạy. B. tử vong sau khi được đưa đi cấp cứu. Nghĩa sau đó đến công an đầu thú.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 172,
+            "prompt_tokens": 568,
+            "total_tokens": 740,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 32,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 14/9, Công an Nghệ An hoàn tất điều tra, đề nghị truy tố Hoàng Đình Nghĩa (SN 1993) về tội Giết người. Tối 29/7, sau khi Thái Hữu B. và Hồ Đình Đoàn lạng lách, trêu ghẹo bạn gái Nghĩa, chị này dùng dây đánh trả. B. gọi thêm ba người chặn xe Nghĩa; sau khi B. đấm và đuổi theo Nghĩa, hai người đánh nhau trên đường đất gần UBND thị trấn Yên Thành. Nghĩa dùng dao đâm B. hai nhát vào ngực, lưng rồi bỏ chạy; B. tử vong sau khi được đưa đi cấp cứu. Nghĩa đến công an đầu thú.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 285,
+            "prompt_tokens": 896,
+            "total_tokens": 1181,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 102,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 14/9, Công an Nghệ An hoàn tất kết luận điều tra, đề nghị truy tố Hoàng Đình Nghĩa (SN 1993) về tội Giết người. Tối 29/7, sau mâu thuẫn trên đường và việc Thái Hữu B. cùng ba người chặn xe, B. đánh Nghĩa. Hai người tiếp tục đánh nhau gần trụ sở UBND thị trấn Yên Thành; Nghĩa dùng dao đâm B. hai nhát vào ngực và lưng rồi bỏ chạy. B. tử vong sau khi được đưa đi cấp cứu. Nghĩa đến công an đầu thú.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 201,
+            "prompt_tokens": 1036,
+            "total_tokens": 1237,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 51,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1033,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 14/9, Công an Nghệ An hoàn tất kết luận điều tra, đề nghị truy tố Hoàng Đình Nghĩa về tội Giết người. Tối 29/7, sau khi bạn gái Nghĩa dùng dây đánh trả hai người trêu ghẹo, một người trong nhóm này gọi thêm bạn chặn xe Nghĩa. Hai bên cãi vã, đánh nhau; Nghĩa dùng dao đâm Thái Hữu B. hai nhát vào ngực và lưng. B. tử vong sau khi được đưa đi cấp cứu. Nghĩa đến công an đầu thú.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 205,
+            "prompt_tokens": 1065,
+            "total_tokens": 1270,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 64,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1062,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "15",
+      "title": "Nghi án chồng giết vợ rồi cắt xác phi tang: Hung thủ là người thế nào?",
+      "abstract": "Mới đây, liên quan đến nghi án chồng giết vợ rồi cắt xác phi tang trên địa bàn thị trấn Xuân Mai, Hà Nội xảy ra vào tháng 1/2019, quá trình điều tra xác định nghi can trong vụ án là ông Đ. N.A. (SN 1964, trú tại huyện Đông Anh, Hà Nội).",
+      "article": "Chiều ngày 21/2, PV báo Người Đưa Tin đã tìm về huyện Đông Anh, Hà Nội để tìm hiểu một vài thông tin liên quan đến vụ việc trên. Qua tìm hiểu, được biết ông Đ. N.A., tên thường gọi là L., trú tại thôn Giao Tác, xã Liên Hà, huyện Đông Anh, Hà Nội. Theo tìm hiểu của PV, ông Đ. N.A. mới lấy bà H. - nạn nhân trong nghi án từ năm 2017. Trước đó, ông A. đã có gia đình, vợ ông A. mới mất cách đây 3 năm do căn bệnh hiểm nghèo, ông có hai người con trai. Trao đổi với PV báo Người Đưa Tin, bà Lâm - kinh doanh gần nhà ông A. cho biết: \"Tôi vô cùng bất ngờ khi nhận được tin ông A. có hành vi giết vợ rồi cắt xác phi tang xuống sông. Ông A. là một người vô cùng tiết kiệm, hiền lành và hay giúp đỡ người khác, tôi không nghĩ ông ấy lại có hành động như thế. Trước đây, khi vợ đầu ông A. vẫn còn, hai người sống tiết kiệm lắm. Hai người cần cù làm việc mặc cho gia đình, hàng xóm ngăn cản\". Cách đó không xa, ông H., hàng xóm với gia đình ông A., vẫn chưa hết bất ngờ khi nghe tin ông A. là nghi can trong vụ giết người ở Hà Nội. Ông H. chia sẻ: \"Tôi đã quen biết gia đình ông A. từ rất lâu, ở quê mọi người thường gọi ông ấy là L.. Ông này sống hoà đồng, hay giúp đỡ hàng xóm nên được mọi người yêu quý. Hôm trước tôi nghe mọi người nói ông này bị bắt vì tội Giết người mà tôi không tin, tưởng mọi người trêu nhau. Đến hôm sau thì thấy công an đến hỏi tôi mới tin\". Được biết, ông Đ. N.A. hành nghề thợ mộc đã được nhiều năm nay, gia đình ông sống hoà thuận và được mọi người yêu quý. Hai vợ chồng có dành dụm mua được vài mảnh đất ở khu Sam Sung, Thái Nguyên, Sóc Sơn. Sau khi vợ cả đột ngột qua đời, ông A. đã bán hết số đất trên để chung vốn làm ăn với bà H. về lĩnh vực kinh doanh nhà nghỉ và xảy ra vụ việc thương tâm trên. Hiện, vụ việc vẫn đang được cơ quan chức năng điều tra, làm rõ. Căn nhà của ông Đ. N.A tại xã Liên Hà, huyện Đông Anh, Hà Nội.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Ông Đ. N.A. (thường gọi là L.), thợ mộc ở xã Liên Hà, Đông Anh, bị nghi sát hại vợ là bà H. và phi tang thi thể xuống sông; vụ việc đang được điều tra. Ông kết hôn với bà H. năm 2017, sau khi người vợ đầu qua đời. Hai người bán đất để cùng kinh doanh nhà nghỉ. Hàng xóm cho biết ông A. vốn hiền lành, hòa đồng, hay giúp đỡ mọi người nên bất ngờ trước thông tin ông bị bắt.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 175,
+            "prompt_tokens": 719,
+            "total_tokens": 894,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 43,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 21/2, báo Người Đưa Tin tìm hiểu vụ án tại xã Liên Hà, Đông Anh, Hà Nội: ông Đ.N.A., thường gọi là L., bị nghi giết bà H., người ông cưới năm 2017, rồi phi tang thi thể xuống sông. Ông từng có vợ, mất vì bệnh hiểm nghèo ba năm trước, và hai con trai; làm nghề mộc, được hàng xóm nhận xét hiền lành, hòa đồng, hay giúp đỡ mọi người. Sau khi vợ mất, ông bán đất để hùn vốn kinh doanh nhà nghỉ với bà H. Vụ việc đang được điều tra.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 256,
+            "prompt_tokens": 1047,
+            "total_tokens": 1303,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 108,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1044,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ông Đ. N.A., thường gọi là L., trú tại xã Liên Hà, huyện Đông Anh, được cho biết đã cưới bà H., nạn nhân trong vụ án, năm 2017. Trước đó, ông có hai con trai; người vợ trước mất ba năm trước. Ông làm nghề mộc, được hàng xóm nhận xét là hiền lành, hòa đồng và hay giúp đỡ mọi người. Sau khi vợ trước qua đời, ông bán đất để góp vốn kinh doanh nhà nghỉ với bà H. Vụ việc đang được cơ quan chức năng điều tra, làm rõ.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 310,
+            "prompt_tokens": 1187,
+            "total_tokens": 1497,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 172,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1184,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ông Đ. N.A. (thường gọi là L.), ở xã Liên Hà, Đông Anh, Hà Nội, bị nghi sát hại vợ là bà H. rồi phi tang thi thể xuống sông; vụ việc đang được điều tra. Ông A. cưới bà H. năm 2017, sau khi người vợ trước qua đời; ông có hai con trai và làm nghề mộc. Ông đã bán đất để chung vốn với bà H. kinh doanh nhà nghỉ. Hàng xóm kể ông sống hiền lành, hòa đồng, hay giúp đỡ người khác và đều bất ngờ khi nghe tin ông bị bắt.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 247,
+            "prompt_tokens": 1216,
+            "total_tokens": 1463,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 101,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1213,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "16",
+      "title": "Phản ứng của người Đà Nẵng trước thông tin cựu Viện phó Nguyễn Hữu Linh bị khởi tố",
+      "abstract": "Phần đông dư luận đều cho rằng, việc khởi tố ông Nguyễn Hữu Linh là đúng, được nhiều người ủng hộ. Bởi, cựu Viện phó VKSND TP. Đà Nẵng là người quá am tường về pháp luật mà lại vi phạm thì cần xử lý nghiêm khắc.",
+      "article": "Chiều 21/4, Cơ quan Cảnh sát điều tra Công an quận 4, TP. Hồ Chí Minh đã khởi tố vụ án, khởi tố bị can, đồng thời chuyển hồ sơ, chứng cứ sang VKSND cùng cấp để xem xét phê chuẩn đối với ông Nguyễn Hữu Linh, SN 1958, trú quận Hải Châu, TP. Đà Nẵng, về hành vi Dâm ô đối với người dưới 16 tuổi, theo Điều 146 bộ Luật hình sự 2015. Đồng thời, ông Linh được cho tại ngoại, tuy nhiên bị cấm xuất cảnh, cấm đi khỏi nơi cư trú. Đây là diễn biến mới nhất liên quan đến sự việc gây \"bão\" dư luận suốt gần 1 tháng qua. Vào lúc 21h30 ngày 1/4, ông Linh đã có những hành động \"lạ\" đối với 1 bé gái ở trong thang máy chung cư thuộc quận 4, TP. HCM và bị camera ghi lại. Đoạn clip từ camera xuất hiện trên mạng xã hội đã khiến dư luận phản ứng và cho rằng, ông Linh đã \"sàm sỡ\" trẻ em. Dư luận càng bức xúc và phản ứng gay gắt hơn, khi biết ông Linh nguyên là Viện phó VKSND TP. Đà Nẵng. Ngày 21/4, sau khi thông tin vị cựu Viện phó này bị khởi tố được công khai, người dân TP. Đà Nẵng đã có nhiều phản ứng trái chiều. Số ít dư luận tỏ ra buồn, thất vọng vì hành động của ông Linh đã làm ảnh hưởng đến \"tên tuổi\" của \"thành phố đáng sống Đà Nẵng\", và cũng vì với địa vị xã hội của cựu Viện phó VKSND TP. Đà Nẵng. Trong khi đó, phần đa dư luận đều cho rằng, việc khởi tố ông Nguyễn Hữu Linh là đúng, được nhiều người ủng hộ. Bởi, cựu Viện phó VKSND TP. Đà Nẵng là người quá am tường về pháp luật mà lại vi phạm, thì cần xử lý nghiêm khắc. Cùng ngày, PV đã có mặt tại khu vực nhà ông Nguyễn Hữu Linh ở đường Lê Lợi, TP. Đà Nẵng. Sau khi bị một số đối tượng xấu bôi bẩn thì cánh cổng nhà vị này đã được trang hoàng lại. Vẫn như từ lúc xảy ra vụ việc đến nay, căn nhà đóng chặt cửa cổng. Tối 21/4, trong nhà ông Linh sáng đèn. Cuộc sống người dân hàng xóm, lân cận nhà ông Linh vẫn diễn ra bình thường. Rất nhiều người cầm điện thoại di động đọc tin tức khởi tố cựu Viện phó VKSND TP. Đà Nẵng. Nhiều người dân sống lân cận đường Lê Lợi khi được hỏi đều từ chối bình luận về việc khởi tố ông Nguyễn Hữu Linh. Trong khi đó, trao đổi với PV, ông Trần Tuấn Lợi, Chánh Văn phòng đoàn Luật sư TP. Đà Nẵng cho biết, sau khi nghỉ hưu ở VKSND TP. Đà Nẵng, ông Linh làm luật sư và thuộc đoàn Luật sư TP. Đà Nẵng. Theo ông Lợi, đoàn Luật sư TP. Đà Nẵng đã nắm được thông tin thành viên của mình là ông Nguyễn Hữu Linh bị khởi tố, tuy nhiên, đơn vị cũng chưa nhận được bất cứ văn bản gì từ các cơ quan chức năng. \"Anh Linh là thành viên của đoàn Luật sư Đà Nẵng nên sau khi khởi tố, cơ quan chức năng sẽ có thông báo về cơ quan chủ quản\", ông Lợi nói. Cũng theo Chánh Văn phòng đoàn Luật sư TP. Đà Nẵng, sau khi có những kết luận cuối cùng về vụ việc thì, đoàn Luật sư TP. Đà Nẵng mới có thể xem xét xử lý đoàn viên của mình. Danh Vĩnh Cựu Viện phó VKSND TP. Đà Nẵng bị khởi tố về hành vi Dâm ô đối với người dưới 16 tuổi, theo Điều 146 Bộ luật Hình sự 2015.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Ngày 21/4, Công an quận 4 khởi tố ông Nguyễn Hữu Linh, cựu Phó Viện trưởng VKSND TP Đà Nẵng, về hành vi dâm ô người dưới 16 tuổi theo Điều 146 Bộ luật Hình sự 2015; hồ sơ được chuyển viện kiểm sát xem xét phê chuẩn. Ông được tại ngoại nhưng bị cấm xuất cảnh và rời nơi cư trú. Vụ việc bắt nguồn từ clip ghi lại hành động của ông với bé gái trong thang máy ngày 1/4. Nhiều người ủng hộ xử lý nghiêm; Đoàn Luật sư Đà Nẵng chờ kết luận để xem xét.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 211,
+            "prompt_tokens": 1113,
+            "total_tokens": 1324,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 48,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1110,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Chiều 21/4, Cơ quan CSĐT Công an quận 4 khởi tố vụ án, khởi tố ông Nguyễn Hữu Linh (sinh năm 1958, trú Đà Nẵng) về hành vi dâm ô người dưới 16 tuổi theo Điều 146 Bộ luật Hình sự 2015, chuyển hồ sơ, chứng cứ sang VKSND cùng cấp xin phê chuẩn. Ông được tại ngoại nhưng bị cấm xuất cảnh, cấm đi khỏi nơi cư trú. Vụ việc bắt nguồn từ clip ghi cảnh ông có hành động bất thường với bé gái trong thang máy ngày 1/4. Dư luận phần lớn ủng hộ xử lý nghiêm; Đoàn Luật sư Đà Nẵng chờ kết luận để xem xét kỷ luật ông, cựu Phó Viện trưởng VKSND thành phố.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 350,
+            "prompt_tokens": 1441,
+            "total_tokens": 1791,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 151,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1438,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Chiều 21/4, Công an quận 4, TP.HCM khởi tố vụ án và khởi tố bị can Nguyễn Hữu Linh, 1958, về hành vi dâm ô đối với người dưới 16 tuổi theo Điều 146 Bộ luật Hình sự 2015; hồ sơ, chứng cứ được chuyển đến VKSND cùng cấp để xem xét phê chuẩn. Ông Linh được tại ngoại nhưng bị cấm xuất cảnh và cấm đi khỏi nơi cư trú. Vụ việc liên quan đến hành động của ông với một bé gái trong thang máy ngày 1/4, được camera ghi lại. Đoàn Luật sư Đà Nẵng cho biết sẽ xem xét xử lý sau khi có kết luận cuối cùng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 243,
+            "prompt_tokens": 1581,
+            "total_tokens": 1824,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 72,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1578,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 21/4, Công an quận 4, TP.HCM khởi tố ông Nguyễn Hữu Linh, cựu Viện phó VKSND TP. Đà Nẵng, về hành vi dâm ô đối với người dưới 16 tuổi theo Điều 146 Bộ luật Hình sự 2015, đồng thời chuyển hồ sơ đề nghị VKSND cùng cấp phê chuẩn. Ông được tại ngoại nhưng bị cấm xuất cảnh và cấm đi khỏi nơi cư trú. Vụ việc liên quan clip ghi lại hành động của ông với bé gái trong thang máy ngày 1/4. Đoàn Luật sư Đà Nẵng cho biết sẽ xem xét xử lý sau khi có kết luận cuối cùng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 259,
+            "prompt_tokens": 1610,
+            "total_tokens": 1869,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 92,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1607,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "17",
+      "title": "Chồng đâm thấu bụng vợ rồi vay tiền đưa đi bệnh viện: Sự hối hận muộn màng",
+      "abstract": "Sau khi đâm vợ bằng một nhát dao, Nguyễn Xuân Tân lên xe máy về nhà rồi gọi điện cho người thân vay 10 triệu đồng để đưa vợ đi viện. Tân không ngờ, đó là nhát dao chí mạng giết chết người vợ …",
+      "article": "Ngày 24/10, Công an tỉnh Quảng Bình đang tạm giữ đối tượng Nguyễn Xuân Tân (43 tuổi), trú thôn Cao Xuân, xã An Ninh, huyện Quảng Ninh, để điều tra về hành vi giết người. Theo hồ sơ ban đầu của cơ quan công an, cách hôm xảy ra án mạng 3 ngày, giữa Tân và chị Trương Thị L. (43 tuổi, vợ Tân) xảy ra mâu thuẫn, chị L. bỏ nhà đi làm phụ hồ theo nhóm bạn xây dựng. Đến khoảng 21h ngày 21/10, Tân bắt gặp chị L. đang ngồi nói chuyện với đám bạn thợ xây ở thôn Lộc Long, xã Xuân Ninh, huyện Quảng Ninh. Lúc này, ngồi trong nhà nhìn ra thấy Tân, chị L. đã vùng bỏ chạy và đối tượng đã đuổi theo dùng dao đâm một nhát chí mạng vào bụng vợ. Ngay lúc đó, người làng đã đưa chị L. đến bệnh viện cấp cứu, nhưng do vết thương quá nặng, nạn nhân đã tử vong ngay sau đó. Về phần mình, sau khi đâm vợ, Tân lên xe máy chạy về nhà. Dường như bản thân đã hối hận về việc làm của mình, Tân lấy điện thoại gọi cho em gái và hỏi vay 10 triệu đồng với lý do mình vừa đâm vợ, cần tiền đưa vợ đi bệnh viện. Nhưng khi hay tin nạn nhân tử vong, Tân đã nhanh chóng bị lực lượng Công an huyện Quảng Ninh phối hợp với Công an xã Xuân Ninh bắt giữ. \"Bình thường, chú Tân là người khá hiền lành, chịu khó và nổi tiếng thương vợ. Chỉ thi thoảng có vài ba chén rượu, chú ấy mới gây chuyện, chửi vợ. Hôm xảy ra án mạng, chú ấy có ngà ngà say, không kiểm soát được hành vi của mình nên mới dùng dao đâm vợ như vậy\", chị Nguyễn H. cho biết. Được biết, vợ chồng Tân có 3 đứa con đều đã lớn, cháu đầu 23 tuổi, cháu thứ hai 21 tuổi và cháu út 13 tuổi, cuộc sống gia đình trước đó không có gì mâu thuẫn lớn. Theo người thân của vợ chồng Tân cho biết, chị L. vốn tính hiền lành, chịu thương chịu khó. Hai vợ chồng làm nghề thợ xây, ai kêu gì làm nấy. Trước đây, kinh tế vợ chồng Tân khá khó khăn. Mới 3 năm trở lại, khi 2 đứa con đầu của vợ chồng Tân đi xuất khẩu lao động ở Đài Loan, thi thoảng có chút tiền lại gửi về cho ba mẹ trả nợ, kinh tế mới dần ổn định, khấm khá hơn một chút. Ấy thế mà niềm vui ngắn chẳng tày gang thì Tân lại nhẫn tâm cướp đi mạng sống của vợ, đẩy 3 đứa con sớm chịu cảnh mồ côi mẹ, cha đi tù … Ngôi nhà của vợ chồng Tân.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Ngày 24/10, Công an tỉnh Quảng Bình tạm giữ Nguyễn Xuân Tân, 43 tuổi, để điều tra hành vi giết người. Sau mâu thuẫn với vợ là chị L., Tân gặp chị đang trò chuyện cùng nhóm thợ xây tối 21/10, đuổi theo và dùng dao đâm chị. Nạn nhân tử vong dù được đưa đi cấp cứu. Tân về nhà, gọi em gái vay tiền đưa vợ đi viện, rồi bị công an bắt. Người thân cho biết Tân có uống rượu, vợ chồng có ba con và kinh tế gia đình mới dần ổn định.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 171,
+            "prompt_tokens": 849,
+            "total_tokens": 1020,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 21,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 24/10, Công an Quảng Bình tạm giữ Nguyễn Xuân Tân, 43 tuổi, ở huyện Quảng Ninh, để điều tra hành vi giết người. Sau mâu thuẫn ba ngày trước, vợ Tân, chị Trương Thị L., bỏ nhà đi làm phụ hồ. Tối 21/10, tại thôn Lộc Long, chị bỏ chạy khi thấy Tân; Tân đuổi theo, đâm một nhát vào bụng khiến chị tử vong. Tân về nhà, gọi em gái hỏi vay 10 triệu đồng để đưa vợ đi viện; sau khi chị mất, Tân bị bắt. Người quen nói Tân có ngà ngà say và gia đình có ba con.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 311,
+            "prompt_tokens": 1177,
+            "total_tokens": 1488,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 142,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1174,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 24/10, Công an tỉnh Quảng Bình tạm giữ Nguyễn Xuân Tân, 43 tuổi, để điều tra hành vi giết người. Tối 21/10, sau mâu thuẫn với vợ là chị Trương Thị L., Tân đuổi theo và dùng dao đâm chị một nhát vào bụng. Chị L. tử vong sau khi được đưa đi cấp cứu. Tân về nhà, gọi em gái hỏi vay 10 triệu đồng để đưa vợ đến bệnh viện; sau khi biết chị đã chết, Tân bị công an bắt giữ. Hai vợ chồng có ba người con.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 243,
+            "prompt_tokens": 1317,
+            "total_tokens": 1560,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 96,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1314,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 24/10, Công an Quảng Bình tạm giữ Nguyễn Xuân Tân, 43 tuổi, để điều tra hành vi giết người. Tối 21/10, sau mâu thuẫn với vợ là Trương Thị L., Tân gặp chị tại nơi chị làm phụ hồ, đuổi theo và đâm chị một nhát vào bụng. Chị L. tử vong sau khi được đưa đi cấp cứu. Tân về nhà, gọi em gái hỏi vay tiền để đưa vợ đi viện; sau khi hay tin chị mất, Tân bị công an bắt giữ. Theo người quen, Tân có uống rượu hôm xảy ra án mạng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 217,
+            "prompt_tokens": 1346,
+            "total_tokens": 1563,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 62,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1343,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "18",
+      "title": "Bà trùm và nữ luật sư gốc Việt sa lưới trong đường dây kết hôn giả ở Mỹ",
+      "abstract": "Tổ chức và giúp sức nhiều người Việt kết hôn giả để được nhập cư Mỹ với mức phí lên tới 70.000 USD, khoảng 20 người Việt bị bắt trong đường dây kết hôn giả tại nước này.",
+      "article": "Tờ VnExpress đưa tin, Toà án liên bang Mỹ hôm 12/5 đã đưa ra cáo trạng đối với 96 cá nhân bị buộc tội liên quan đến một đường dây lừa đảo trong đó người gốc Việt trả tiền cho một người phụ nữ để người này giúp họ có được giấy phép thường trú ở Mỹ. Sáng 13/5, Ashley Yen Nguyen, con gái và chồng không chính thức của bà này cùng hơn chục nghi phạm đã dự phiên toà đầu tiên trước sự chứng kiến của nhiều bạn bè và người thân. Con gái của Nguyen được tại ngoại trong khi bà này và chồng tiếp tục bị giam chờ xét xử. Các nghi phạm đối mặt với các tội danh lừa đảo, làm giả nhân chứng và có thể lĩnh án tới 20 năm tù. Nghi phạm cầm đầu, Ashley Yen Nguyen (thường gọi là Duyen), là một phụ nữ gốc Việt 53 tuổi, điều hành hoạt động của băng nhóm ở ngoại ô thành phố Houston nhưng có \"chân rết\" khắp bang và tại Việt Nam. Ít nhất 50 trong số gần 100 người có tên trong cáo trạng đã bị bắt, có những người bị bắt tại sân bay khi đang định trốn khỏi Mỹ. \"Các đôi vợ chồng này bị cáo buộc kết hôn theo một thoả thuận tài chính với mục đích chủ yếu là lách luật nhập cư Mỹ\", thông cáo của Bộ Tư pháp Mỹ cho hay. Theo cáo trạng, đường dây trên bắt đầu hoạt động từ tháng 8/2013 với mức phí 50.000 - 70.000 USD mỗi người để được sắp xếp một người vợ hoặc chồng giả tại Mỹ. Họ sau đó phải trả thêm tiền mặt cho những lợi ích đi kèm như được nhập cư Mỹ hay trở thành thường trú nhân hợp pháp hoàn toàn. Những công dân Mỹ tham gia các cuộc hôn nhân giả cũng được trả một phần thù lao. Báo VietnamNet có bài phân tích thủ đoạn của bà trùm gốc Việt Ashley Yen Nguyen cho hay, những người Việt muốn thực hiện kết hôn giả để có thẻ xanh phải trả bà Ashley từ 50.000 đến 70.000 USD tuỳ vào từng trường hợp. Đổi lại, bà này sẽ thuê các công dân Mỹ và trả họ một phần trong số tiền đó để họ đồng ý làm người đệ đơn lên chính quyền, giúp các \"đối tác\" của họ trong các hợp đồng hôn nhân giả có được thẻ xanh. Bản cáo buộc này còn cho biết chính những người Mỹ tham gia đệ đơn này sẽ đi tuyển thêm những người Mỹ khác, đề nghị trả cho họ những khoản tiền để đăng ký kết hôn với người gốc Việt nhập cư bất hợp pháp. Bà Ashley sau đó sẽ thoả thuận với những \"nhà tuyển dụng\" này để chia phần trăm số tiền kiếm được. Chưa dừng lại ở đó, bà Ashley còn kiếm thêm ngay cả sau khi các khách hàng đã thực hiện xong việc kết hôn giả. Họ sẽ phải trả thêm tiền cho mỗi lợi ích họ nhận được từ việc này, ví dụ như việc được nhập cảnh vào Mỹ, hay có được thường trú nhân vĩnh viễn. Có thông tin cho rằng bà Ashley đã từng doạ giết tất cả những ai dám quỵt tiền của bà. Tổ chức lừa đảo của bà Ashley còn tinh vi đến nỗi họ thuê nhiều cá nhân đảm nhiệm vai trò hướng dẫn viên cho những người Mỹ nhận đệ đơn trong khi họ bay sang Việt Nam để giả vờ gặp mặt chồng hoặc vợ tương lai. Tổ chức này cũng làm giả các cuốn album ảnh như thể các cặp vợ chồng đã tổ chức đám cưới, chứ không phải chỉ đăng ký kết hôn đơn thuần. Trong một diễn biến liên quan, tờ Zing thông tin, Trang Le Nguyen, 45 tuổi, một luật sư gốc Việt ở Texas, cũng bị truy tố với cáo buộc cung cấp giấy tờ giả mạo cho ít nhất một cuộc hôn nhân và tuyển dụng các công dân Mỹ tham gia vào đường dây. Thông báo của Cơ quan Nhập cư và Hải quân Mỹ (ICE) cho biết Trang sống tại khu vực Pearland, Texas. Nữ luật sư gốc Việt bị truy tố các tội danh \"gây khó và cản trở quá trình thực thi pháp luật, tác động đến nhân chứng, nạn nhân hoặc người mật báo\". Mức án tối đa cho mỗi tội danh này là 10 năm tù. Phần thông tin của cô Trang trên trang chủ hãng luật cho biết, nữ luật sư gốc Việt tốt nghiệp Trường Luật Nam Texas. Cô được cấp giấy phép hành nghề luật sư tại Texas vào năm 2011, theo hồ sơ hội luật gia của bang. Tại hãng luật, Trang phụ trách các vấn đề về kinh doanh quốc tế, đầu tư và luật nhập cư tại Mỹ. Truyền thông Mỹ cũng cho biết, luật sư gốc Việt Nguyen Le Thien Trang là cộng sự một hãng luật và thường lên truyền hình. H.Y (tổng hợp) Chú rể trao nhẫn cho cô dâu trong một lễ cưới.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Tòa án liên bang Mỹ truy tố 96 người liên quan đường dây kết hôn giả do Ashley Yen Nguyen, phụ nữ gốc Việt ở Houston, bị cáo buộc cầm đầu. Từ năm 2013, đường dây thu 50.000–70.000 USD để sắp xếp vợ hoặc chồng giả cho người Việt muốn có thẻ xanh, đồng thời thu thêm phí và trả tiền cho công dân Mỹ tham gia. Ít nhất 50 người đã bị bắt; Nguyen và chồng bị giam chờ xét xử. Luật sư gốc Việt Trang Le Nguyen cũng bị truy tố vì bị cáo buộc làm giả giấy tờ và tuyển người tham gia.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 190,
+            "prompt_tokens": 1258,
+            "total_tokens": 1448,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 35,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1255,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Ngày 12/5, tòa án liên bang Mỹ truy tố 96 người trong đường dây do Ashley Yen Nguyen, 53 tuổi, điều hành từ ngoại ô Houston, bị cáo buộc tổ chức hôn nhân giả cho người gốc Việt muốn nhập cư hoặc có thẻ xanh. Hoạt động từ tháng 8/2013, đường dây thu 50.000–70.000 USD mỗi người, trả công cho công dân Mỹ tuyển người kết hôn, đồng thời thu thêm phí và làm giả hồ sơ, album cưới. Ít nhất 50 nghi phạm bị bắt; các tội danh có thể chịu án đến 20 năm. Luật sư gốc Việt Trang Le Nguyen cũng bị truy tố vì bị cáo buộc cung cấp giấy tờ giả và tuyển người Mỹ; mỗi tội danh có thể chịu án đến 10 năm.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 300,
+            "prompt_tokens": 1586,
+            "total_tokens": 1886,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 112,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1583,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Ngày 12/5, tòa án liên bang Mỹ truy tố 96 người liên quan đường dây kết hôn giả giúp người gốc Việt có thường trú nhân. Cáo trạng cho biết đường dây do Ashley Yen Nguyen, 53 tuổi, điều hành từ ngoại ô Houston, hoạt động từ tháng 8/2013 và thu 50.000–70.000 USD mỗi người; khách còn trả thêm cho các lợi ích nhập cư. Ít nhất 50 người bị bắt; con gái Nguyen được tại ngoại, còn bà và chồng không chính thức bị giam. Luật sư Trang Le Nguyen, 45 tuổi, cũng bị truy tố vì bị cáo buộc cung cấp giấy tờ giả và tuyển công dân Mỹ; mỗi tội danh có thể chịu án tối đa 10 năm tù.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 626,
+            "prompt_tokens": 1726,
+            "total_tokens": 2352,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 449,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1723,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Ngày 12/5, tòa án liên bang Mỹ truy tố 96 người liên quan đường dây kết hôn giả do Ashley Yen Nguyen, 53 tuổi, bị cáo buộc điều hành từ ngoại ô Houston. Từ tháng 8/2013, đường dây thu 50.000–70.000 USD để sắp xếp vợ/chồng giả, đồng thời thu thêm tiền cho quyền nhập cảnh và thường trú; công dân Mỹ tham gia được trả thù lao. Ít nhất 50 người bị bắt. Ashley và chồng bị giam chờ xét xử, con gái được tại ngoại. Luật sư gốc Việt Trang Le Nguyen cũng bị truy tố vì cáo buộc cung cấp giấy tờ giả và tuyển người tham gia.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 232,
+            "prompt_tokens": 1755,
+            "total_tokens": 1987,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 65,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1752,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "19",
+      "title": "Bắt quả tang cô gái mang bầu, đang nuôi con nhỏ phê thuốc lắc cùng nhóm bạn",
+      "abstract": "Nhóm học sinh, sinh viên phê ma tuý trên xe taxi bị công an 911 TP. Đà Nẵng bắt quả tang. Đáng nói, trong nhóm này có 2 cô gái công an xác định đang mang bầu, và một cô gái vừa sinh con được 2 tháng.",
+      "article": "Theo thông tin từ Công an TP. Đà Nẵng, rạng sáng ngày 24/3, tổ công tác số 3 của lực lượng 911, Công an TP. Đà Nẵng chốt tại ngã tư Phan Châu Trinh - Pasteur (quận Hải Châu, TP. Đà Nẵng), đã phát hiện nhóm thanh niên đi trên xe taxi có nhiều biểu hiện phê ma tuý nên tiến hành kiểm tra. Thời điểm lực lượng 911 kiểm tra, bên trong xe có 8 người (3 nữ, tuổi từ 18 đến 22), có biểu hiện phê ma tuý. Tiếp tục kiểm tra phương tiện, phát hiện trên sàn xe taxi có rơi vãi nhiều viên thuốc lắc khác, trên người Trần Hoàng (SN 1998, trú thị trấn Nam Phước, huyện Duy Xuyên, tỉnh Quảng Nam) còn cất giấu thuốc lắc trong khăn giấy. Tiến hành test nhanh, cả 8 thanh niên đều dương tính với ma tuý. Nhóm thanh niên khai nhận, cả nhóm vừa sử dụng thuốc lắc trong vũ trường trên đường Đống Đa (quận Hải Châu, TP. Đà Nẵng), do vũ trường sắp đóng cửa nên bắt taxi đi tìm khách sạn để tiếp tục chơi. Đáng nói, trong số 3 cô gái có mặt tại đây, có một người được xác định đang mang bầu và một cô gái vừa sinh con được 2 tháng, số còn lại có người là học sinh, sinh viên. Đối tượng Trần Hoàng thời điểm bị bắt giữ. Nhóm thanh niên phê ma tuý trên taxi.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Rạng sáng 24/3, lực lượng 911 Công an Đà Nẵng kiểm tra taxi tại quận Hải Châu, phát hiện 8 thanh niên (3 nữ, từ 18–22 tuổi) có biểu hiện phê ma túy. Trên xe có thuốc lắc; Trần Hoàng còn giấu thuốc trong khăn giấy. Cả 8 người xét nghiệm nhanh dương tính, khai vừa dùng thuốc lắc tại vũ trường và đang tìm khách sạn để tiếp tục chơi. Trong nhóm có một phụ nữ mang thai, một người mới sinh con hai tháng; một số người là học sinh, sinh viên.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 204,
+            "prompt_tokens": 513,
+            "total_tokens": 717,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 59,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Rạng sáng 24/3, tổ công tác số 3 lực lượng 911 kiểm tra taxi tại ngã tư Phan Châu Trinh–Pasteur, Đà Nẵng, phát hiện 8 người có biểu hiện phê ma túy; cả 8, gồm 3 nữ từ 18–22 tuổi, đều dương tính khi test nhanh. Trên sàn xe có nhiều viên thuốc lắc, Trần Hoàng (SN 1998, quê Quảng Nam) giấu thuốc trong khăn giấy. Nhóm khai vừa dùng thuốc lắc tại vũ trường đường Đống Đa, rồi định tìm khách sạn chơi tiếp khi vũ trường đóng cửa. Trong 3 cô gái có một người mang thai, một người mới sinh con 2 tháng; một số người còn lại là học sinh, sinh viên.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 335,
+            "prompt_tokens": 841,
+            "total_tokens": 1176,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 149,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Rạng sáng 24/3, lực lượng 911 Công an TP. Đà Nẵng kiểm tra taxi tại ngã tư Phan Châu Trinh - Pasteur, phát hiện 8 người có biểu hiện phê ma túy; cả 8 đều dương tính khi test nhanh. Trên sàn xe có nhiều viên thuốc lắc, còn Trần Hoàng (SN 1998) giấu thuốc lắc trong khăn giấy. Nhóm khai vừa dùng thuốc lắc tại vũ trường trên đường Đống Đa, rồi đi taxi tìm khách sạn để tiếp tục chơi. Trong nhóm có một phụ nữ mang thai và một người vừa sinh con được hai tháng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 273,
+            "prompt_tokens": 981,
+            "total_tokens": 1254,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 120,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Rạng sáng 24/3, lực lượng 911 Công an Đà Nẵng kiểm tra taxi tại ngã tư Phan Châu Trinh – Pasteur, phát hiện 8 người có biểu hiện phê ma túy; cả 8 đều dương tính khi test nhanh. Trên xe có thuốc lắc, một số viên rơi trên sàn và Trần Hoàng (SN 1998, Quảng Nam) giấu thuốc trong khăn giấy. Nhóm khai vừa dùng thuốc lắc tại vũ trường trên đường Đống Đa, rồi định tìm khách sạn chơi tiếp. Trong 3 phụ nữ có một người mang thai, một người mới sinh con hai tháng.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 266,
+            "prompt_tokens": 1010,
+            "total_tokens": 1276,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 111,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "guid": "20",
+      "title": "Bắt nguyên cán bộ địa chính trốn nã dưới vỏ bọc em kết nghĩa đã mất",
+      "abstract": "Bị lực lượng chức năng truy nã về tội Lừa đảo chiếm đoạn tài sản và Giả mạo trong công tác, Trương Huy Kiên (SN 1970), nguyên cán bộ địa chính xã Nghĩa Xuân, huyện Quỳ Hợp đã nhanh chân bỏ trốn khỏi địa phương. Hắn lấy giấy tờ tuỳ thân một người em kết nghĩa đã mất làm vỏ bọc trốn nã 12 năm.",
+      "article": "Mới đây, thông tin từ phòng Cảnh sát ĐTTP về TTXH Công an tỉnh Nghệ An, đơn vị vừa bắt giữ đối tượng truy nã Trương Trung Kiên, nguyên cán bộ địa chính xã Nghĩa Xuân, huyện Quỳ Hợp liên quan đến 2 tội danh Lừa đảo chiếm đoạt tài sản và Giả mạo trong công tác. Theo hồ sơ vụ án, vào năm 2004 - 2006, khi đang làm cán bộ địa chính xã Nghĩa Xuân, Kiên nhận làm bìa đất cho các hộ dân ở xã Nghĩa Xuân, Châu Lộc, Châu Thái,... của huyện Quỳ Hợp. Hắn đã làm giả bìa đất của các hộ dân trên nhằm chiếm đoạt số tiền họ đã nộp. Để có tiền tiêu xài, hắn còn lấy các bìa giả đó để vay mượn ngân hàng với số tiền 210 triệu đồng. Ngoài ra hắn còn vay mượn một số tiền lớn nhưng không có khả năng chi trả. Cơ quan công an đã vào cuộc điều tra về những hành vi trong quá trình công tác của Kiên. Ngoài hành vi giả mạo trong công tác, công an còn phát hiện Trương Trung Kiên còn có hành vi lừa đảo chiếm đoạt tài sản với tổng số tiền lên đến hơn 500 triệu đồng (bao gồm cả số tiền Kiên lừa làm bìa đất và vay ngân hàng). Thời điểm lực lượng chức năng điều tra về hành vi trên, Kiên đang học ở Thanh Hoá. Biết mình không thể thoát tội, hắn đã nhanh chân bỏ trốn khỏi địa phương. Sau thời gian dàii truy bắt không có kết quả, tháng 6/2006, Công an huyện Quỳ Hợp ra Quyết định truy nã đối với Trương Huy Kiên về 2 tội danh Lừa đảo chiếm đoạt tài sản và Giả mạo trong công tác. Trong quá trình này, nhận thấy đây là vụ án phức tạp, Công an huyện Quỳ Hợp đã chuyển toàn bộ hồ sơ cho Công an tỉnh Nghệ An để tiếp tục điều tra theo thẩm quyền. Công an tỉnh Nghệ An huy động lực lượng truy tìm đối tượng này nhưng vẫn không có kết quả. Về phần Kiên, sau khi bỏ trốn, hắn lang bạt khắp nơi ở TP. Hà Nội. Điểm dừng chân cuối cùng hắn chọn là tỉnh Yên Bái. Để qua mặt lực lượng chức năng, hắn lấy giấy tờ tuỳ thân của Nguyễn Phi H. (SN 1981), trú tại xã Đồng Hợp, huyện Quỳ Hợp, Nghệ An, sau đó dán ảnh của mình vào nhằm che giấu thân phận. Có vỏ bọc hoàn hảo, hắn trở thành một người đàn ông tốt, lương thiện, được mọi người quý mến. Sau khi ly hôn với người vợ đầu ở Quỳ Hợp, hắn đã lấy vợ thứ 2 quê Yên Bái và sinh được 2 người con. Thời gian gần đây, qua theo dõi, tổ công tác biết được mẹ và em gái của Kiên thường xuất hiện ở địa bàn huyện Yên Bình, tỉnh Yên Bái. Nhận thấy dấu hiệu bất thường này, tổ công tác đã xâu chuỗi các tình tiết và phát hiện được Kiên đang lẩn trốn ở đây. Sau khi đã thu thập đủ bằng chức, tổ công tác đã ập vào bắt giữ Trương Huy Kiên. Bước đầu, Kiên chối tội và cho rằng mình là Nguyễn Phi H.. Tuy nhiên, trước những chứng cứ không thể chối cãi, Kiên đã cúi đầu thừa nhận hành vi phạm tội của mình. Minh Tâm Đối tượng Trương Trung Kiên.",
+      "generated_summaries": [
+        {
+          "prompt_name": "basic_summary",
+          "summary": "Trương Trung Kiên, nguyên cán bộ địa chính xã Nghĩa Xuân, Nghệ An, vừa bị bắt sau thời gian trốn truy nã. Giai đoạn 2004–2006, Kiên làm giả giấy chứng nhận quyền sử dụng đất để chiếm tiền của người dân, dùng giấy giả vay ngân hàng 210 triệu đồng và lừa đảo tổng cộng hơn 500 triệu đồng. Bị điều tra về tội lừa đảo chiếm đoạt tài sản và giả mạo trong công tác, Kiên bỏ trốn, dùng giấy tờ người khác để sống tại Yên Bái. Công an lần ra nơi ẩn náu và bắt giữ Kiên.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 222,
+            "prompt_tokens": 973,
+            "total_tokens": 1195,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 69,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "chain_of_density",
+          "summary": "Trương Trung Kiên, nguyên cán bộ địa chính xã Nghĩa Xuân, Quỳ Hợp, bị bắt tại huyện Yên Bình, Yên Bái sau thời gian trốn truy nã. Giai đoạn 2004–2006, Kiên làm giả giấy chứng nhận quyền sử dụng đất để chiếm tiền của người dân, dùng giấy giả vay ngân hàng 210 triệu đồng và lừa đảo tổng cộng hơn 500 triệu đồng. Khi bị điều tra, Kiên bỏ trốn; Công an huyện Quỳ Hợp ra quyết định truy nã tháng 6/2006. Kiên sống dưới danh tính Nguyễn Phi H., lập gia đình ở Yên Bái, rồi thừa nhận tội sau khi bị bắt.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 258,
+            "prompt_tokens": 1301,
+            "total_tokens": 1559,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 93,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1298,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "factcore_v2",
+          "summary": "Kiên, nguyên cán bộ địa chính xã Nghĩa Xuân, huyện Quỳ Hợp, bị truy nã về tội lừa đảo chiếm đoạt tài sản và giả mạo trong công tác. Giai đoạn 2004–2006, Kiên làm giả giấy chứng nhận quyền sử dụng đất để chiếm tiền của người dân, dùng giấy giả vay ngân hàng 210 triệu đồng; tổng số tiền lừa đảo được nêu là hơn 500 triệu đồng. Sau khi bỏ trốn và dùng giấy tờ của Nguyễn Phi H. để che giấu thân phận, Kiên bị bắt tại huyện Yên Bình, tỉnh Yên Bái.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 421,
+            "prompt_tokens": 1441,
+            "total_tokens": 1862,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 272,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1438,
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt_name": "lost_in_middle",
+          "summary": "Trương Trung Kiên, nguyên cán bộ địa chính xã Nghĩa Xuân, bị bắt tại Yên Bái sau thời gian dài trốn truy nã. Giai đoạn 2004–2006, Kiên làm giả giấy chứng nhận quyền sử dụng đất để chiếm tiền người dân, dùng giấy giả vay ngân hàng 210 triệu đồng và lừa đảo tổng cộng hơn 500 triệu đồng. Bị truy nã từ tháng 6/2006 về tội lừa đảo chiếm đoạt tài sản và giả mạo trong công tác, Kiên trốn qua nhiều nơi, dùng giấy tờ và ảnh của người khác để che giấu thân phận.",
+          "status": "success",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 267,
+            "prompt_tokens": 1470,
+            "total_tokens": 1737,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 116,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_write_tokens": 1467,
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

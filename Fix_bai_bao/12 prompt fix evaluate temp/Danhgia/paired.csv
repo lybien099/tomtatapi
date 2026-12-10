@@ -1,0 +1,16 @@
+﻿model,metric,paired_n,D100_minus_D50_pp,ci95_low_pp,ci95_high_pp
+Claude,retention_norm,500,17.1572,15.9422,18.3603
+Claude,threshold_norm,500,-29.8,-33.8,-26.0
+Claude,joint_norm,500,-24.0,-29.8,-18.6
+Claude,phonlp_source_precision,500,0.0045,-0.3052,0.3088
+Claude,phonlp_v3_matcher_precision,500,0.1109,-0.1744,0.4217
+DeepSeek,retention_norm,500,12.4716,11.2393,13.7162
+DeepSeek,threshold_norm,500,-21.2,-25.0,-17.6
+DeepSeek,joint_norm,500,-21.4,-25.4,-17.6
+DeepSeek,phonlp_source_precision,500,-1.4815,-2.3956,-0.7181
+DeepSeek,phonlp_v3_matcher_precision,500,-1.3465,-2.2295,-0.5974
+GPT,retention_norm,500,12.3264,11.1958,13.4421
+GPT,threshold_norm,500,-17.6,-21.0,-14.2
+GPT,joint_norm,500,-2.0,-3.8,-0.2
+GPT,phonlp_source_precision,500,-0.3587,-0.8832,0.0817
+GPT,phonlp_v3_matcher_precision,500,-0.3483,-0.9184,0.0761

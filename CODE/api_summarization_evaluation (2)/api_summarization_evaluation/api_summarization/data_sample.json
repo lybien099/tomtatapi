@@ -1,0 +1,16 @@
+[
+  {
+    "guid": "VB001",
+    "title": "Ví dụ về hội thảo tại Hà Nội",
+    "document": "Trong tình huống minh họa, PTIT phối hợp với VNPT tổ chức một hội thảo tại Hà Nội về ứng dụng trí tuệ nhân tạo trong giáo dục. Đại diện hai đơn vị trình bày các công cụ hỗ trợ xây dựng bài giảng và thảo luận cách bảo vệ dữ liệu của người học. Các nhóm tham dự cũng thử nghiệm cách kiểm tra nội dung do mô hình tạo ra trước khi đưa vào tài liệu giảng dạy. Ban tổ chức dự kiến tổng hợp kết quả thử nghiệm để trao đổi trong một buổi làm việc tiếp theo.",
+    "reference_entities": ["PTIT", "VNPT", "Hà Nội"],
+    "summary": "Trong ví dụ minh họa, PTIT và VNPT tổ chức hội thảo tại Hà Nội về ứng dụng AI trong giáo dục, bảo vệ dữ liệu người học và kiểm tra nội dung do mô hình tạo ra."
+  },
+  {
+    "guid": "VB002",
+    "title": "Ví dụ về ngày hội tuyển sinh tại Huế",
+    "document": "Trong tình huống minh họa, Đại học Huế tổ chức ngày hội tuyển sinh tại Huế để giới thiệu chương trình đào tạo và hướng dẫn học sinh tìm hiểu các phương thức xét tuyển. Giảng viên giải đáp câu hỏi về học phí, học bổng và yêu cầu đầu vào. Một số sinh viên tình nguyện chia sẻ kinh nghiệm chọn ngành và hướng dẫn khách tham quan các khu vực tư vấn. Ban tổ chức tập hợp các câu hỏi thường gặp để công bố cùng thông tin đăng ký và lịch tư vấn tiếp theo cho phụ huynh và học sinh.",
+    "reference_entities": ["Đại học Huế", "Huế"],
+    "summary": "Trong ví dụ minh họa, Đại học Huế tổ chức ngày hội tại Huế để tư vấn chương trình đào tạo, điều kiện xét tuyển, học phí và học bổng."
+  }
+]

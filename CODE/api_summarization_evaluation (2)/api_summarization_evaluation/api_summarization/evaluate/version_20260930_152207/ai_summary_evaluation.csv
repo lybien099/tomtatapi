@@ -1,0 +1,81 @@
+﻿Prompt,id,title,ROUGE-1 (F1),ROUGE-2 (F1),ROUGE-L (F1),BLEU
+basic_summary,1,Khởi tố kẻ trộm hơn 1 tạ thóc và hơn 8 triệu đồng của chú ruột để lấy tiền mua ma tuý,42.72445820433436,29.81366459627329,35.60371517027864,2.6928523237978266
+basic_summary,2,Chặn đứng 2 nhóm giang hồ mang hung khí hỗn chiến trên quốc lộ 57,54.99999999999999,42.009132420091326,43.63636363636363,10.90330880406994
+basic_summary,3,"Tạm giữ hai đối tượng tháo ốc, sắt trên đường ray để có tiền ""phê"" ma tuý",40.49079754601227,32.4435318275154,29.447852760736197,2.6693521618627165
+basic_summary,4,Tạm giam 4 tháng nữ đồng nghiệp đâm chết nam thanh niên,42.50363901018923,31.24087591240876,33.18777292576419,1.6150758978219268
+basic_summary,5,"Xế hộp tiền tỷ bỗng dưng ""bốc hơi"" tại chung cư Hà Đô",42.55319148936171,30.60498220640569,31.20567375886524,2.302347105044636
+basic_summary,6,"Hải Phòng: Bắt 2 đối tượng dùng chiêu ""ve sầu thoát xác"" trốn truy nã dưới vỏ bọc công nhân",29.268292682926827,24.22222222222222,25.49889135254989,0.36477711315208544
+basic_summary,7,Vụ phó phòng ngân hàng đâm bố mẹ thương vong: Đối tượng khai gì tại CQĐT?,25.606207565470417,20.99125364431487,18.42870999030068,0.13092234964203997
+basic_summary,8,"Phát hiện hàng chục nam nữ thanh niên ""bay, lắc"" trong quán karaoke",41.544117647058826,24.354243542435423,31.617647058823533,2.0534003546847224
+basic_summary,9,"Truy đuổi cặp đôi nam nữ vượt đèn đỏ, đạp ngã xe CSGT",46.08695652173913,36.24454148471615,40.434782608695656,5.321426458102563
+basic_summary,10,"Bị chuyển tội danh, gã ""đồ tể"" xâm hại bé gái ở vườn chuối có thể đối mặt với án tử",31.62970106075217,27.6328502415459,25.650916104146575,0.29821606904757253
+basic_summary,11,Chùm ảnh: Ám ảnh từ hiện trường vụ 2 thi thể giấu trong thùng bê tông,40.41994750656168,32.36842105263158,29.39632545931758,1.8399020271574147
+basic_summary,12,"Khởi tố nguyên Chủ tịch phường ""ăn"" đất nghĩa trang",40.16736401673639,33.84615384615384,36.26220362622036,3.0223313327196153
+basic_summary,13,Khởi tố nhóm đối tượng đánh người đàn ông tử vong để ép trả nợ,44.97444633730835,32.136752136752136,38.84156729131175,3.0675646277222395
+basic_summary,14,Đề nghị truy tố kẻ đâm chết người vì bạn gái bị trêu ghẹo,45.97701149425287,33.07692307692308,39.46360153256705,5.097391099468502
+basic_summary,15,Nghi án chồng giết vợ rồi cắt xác phi tang: Hung thủ là người thế nào?,31.75487465181058,24.022346368715088,22.841225626740947,0.6407821766970009
+basic_summary,16,Phản ứng của người Đà Nẵng trước thông tin cựu Viện phó Nguyễn Hữu Linh bị khởi tố,27.631578947368418,23.35216572504708,21.42857142857143,0.16310700990560453
+basic_summary,17,Chồng đâm thấu bụng vợ rồi vay tiền đưa đi bệnh viện: Sự hối hận muộn màng,33.64485981308412,25.05854800936768,28.738317757009348,0.687723097760765
+basic_summary,18,Bà trùm và nữ luật sư gốc Việt sa lưới trong đường dây kết hôn giả ở Mỹ,20.38834951456311,15.833333333333332,16.504854368932044,0.02237148767067625
+basic_summary,19,"Bắt quả tang cô gái mang bầu, đang nuôi con nhỏ phê thuốc lắc cùng nhóm bạn",55.831739961759084,40.30710172744722,46.65391969407266,6.631596024085877
+basic_summary,20,Bắt nguyên cán bộ địa chính trốn nã dưới vỏ bọc em kết nghĩa đã mất,29.643527204502817,21.992481203007515,23.639774859287055,0.2578855974177706
+chain_of_density,1,Khởi tố kẻ trộm hơn 1 tạ thóc và hơn 8 triệu đồng của chú ruột để lấy tiền mua ma tuý,52.17391304347826,36.91860465116279,42.89855072463768,5.60331724201619
+chain_of_density,2,Chặn đứng 2 nhóm giang hồ mang hung khí hỗn chiến trên quốc lộ 57,63.24786324786324,52.36051502145922,52.56410256410257,21.09342262271096
+chain_of_density,3,"Tạm giữ hai đối tượng tháo ốc, sắt trên đường ray để có tiền ""phê"" ma tuý",55.92592592592594,46.46840148698884,45.55555555555555,9.769474991148478
+chain_of_density,4,Tạm giam 4 tháng nữ đồng nghiệp đâm chết nam thanh niên,48.53556485355649,37.48251748251748,40.72524407252441,5.26043583591855
+chain_of_density,5,"Xế hộp tiền tỷ bỗng dưng ""bốc hơi"" tại chung cư Hà Đô",46.89655172413793,34.94809688581314,36.206896551724135,4.738922973938285
+chain_of_density,6,"Hải Phòng: Bắt 2 đối tượng dùng chiêu ""ve sầu thoát xác"" trốn truy nã dưới vỏ bọc công nhân",32.391304347826086,26.57952069716775,27.391304347826086,1.0632344024283444
+chain_of_density,7,Vụ phó phòng ngân hàng đâm bố mẹ thương vong: Đối tượng khai gì tại CQĐT?,28.40800762631077,22.7316141356256,19.82840800762631,0.3462299517283415
+chain_of_density,8,"Phát hiện hàng chục nam nữ thanh niên ""bay, lắc"" trong quán karaoke",46.07142857142858,25.806451612903224,35.0,3.0825249458573083
+chain_of_density,9,"Truy đuổi cặp đôi nam nữ vượt đèn đỏ, đạp ngã xe CSGT",55.51020408163265,40.98360655737706,44.89795918367347,14.033570219576426
+chain_of_density,10,"Bị chuyển tội danh, gã ""đồ tể"" xâm hại bé gái ở vườn chuối có thể đối mặt với án tử",35.24976437323279,28.328611898016998,27.70970782280867,1.3430285573972993
+chain_of_density,11,Chùm ảnh: Ám ảnh từ hiện trường vụ 2 thi thể giấu trong thùng bê tông,41.81818181818182,33.85416666666667,30.38961038961039,3.1480812944338936
+chain_of_density,12,"Khởi tố nguyên Chủ tịch phường ""ăn"" đất nghĩa trang",44.9255751014885,36.09226594301221,40.59539918809201,5.597651940782504
+chain_of_density,13,Khởi tố nhóm đối tượng đánh người đàn ông tử vong để ép trả nợ,50.0,36.87707641196013,44.70198675496689,6.525572898727596
+chain_of_density,14,Đề nghị truy tố kẻ đâm chết người vì bạn gái bị trêu ghẹo,53.8878842676311,41.37931034482759,45.93128390596745,10.334114472742483
+chain_of_density,15,Nghi án chồng giết vợ rồi cắt xác phi tang: Hung thủ là người thế nào?,37.19676549865229,28.648648648648656,28.84097035040431,1.6297895842880221
+chain_of_density,16,Phản ứng của người Đà Nẵng trước thông tin cựu Viện phó Nguyễn Hữu Linh bị khởi tố,31.5018315018315,26.78899082568807,24.90842490842491,0.6049620562421129
+chain_of_density,17,Chồng đâm thấu bụng vợ rồi vay tiền đưa đi bệnh viện: Sự hối hận muộn màng,34.61091753774681,27.240977881257272,29.965156794425084,1.285456244532604
+chain_of_density,18,Bà trùm và nữ luật sư gốc Việt sa lưới trong đường dây kết hôn giả ở Mỹ,25.70659488559892,19.40700808625337,20.053835800807537,0.13312029438519693
+chain_of_density,19,"Bắt quả tang cô gái mang bầu, đang nuôi con nhỏ phê thuốc lắc cùng nhóm bạn",63.652802893309214,49.00181488203267,51.35623869801085,12.219053461606777
+chain_of_density,20,Bắt nguyên cán bộ địa chính trốn nã dưới vỏ bọc em kết nghĩa đã mất,30.568499534016773,22.595704948646123,23.112767940354146,0.3876228663669823
+factcore_v2,1,Khởi tố kẻ trộm hơn 1 tạ thóc và hơn 8 triệu đồng của chú ruột để lấy tiền mua ma tuý,45.96651445966514,34.80916030534352,40.182648401826484,3.919440102706225
+factcore_v2,2,Chặn đứng 2 nhóm giang hồ mang hung khí hỗn chiến trên quốc lộ 57,59.9562363238512,49.230769230769226,49.45295404814005,18.133150967743973
+factcore_v2,3,"Tạm giữ hai đối tượng tháo ốc, sắt trên đường ray để có tiền ""phê"" ma tuý",52.65151515151515,44.86692015209126,48.86363636363636,10.442724712358006
+factcore_v2,4,Tạm giam 4 tháng nữ đồng nghiệp đâm chết nam thanh niên,43.06358381502889,35.36231884057971,36.70520231213873,3.0724016211122556
+factcore_v2,5,"Xế hộp tiền tỷ bỗng dưng ""bốc hơi"" tại chung cư Hà Đô",47.16006884681583,36.960276338514674,37.52151462994836,5.766009285525249
+factcore_v2,6,"Hải Phòng: Bắt 2 đối tượng dùng chiêu ""ve sầu thoát xác"" trốn truy nã dưới vỏ bọc công nhân",30.022075055187642,24.557522123893804,26.93156732891832,0.7428191512507016
+factcore_v2,7,Vụ phó phòng ngân hàng đâm bố mẹ thương vong: Đối tượng khai gì tại CQĐT?,28.73453853472883,23.832221163012395,19.41008563273073,0.25183238356296506
+factcore_v2,8,"Phát hiện hàng chục nam nữ thanh niên ""bay, lắc"" trong quán karaoke",44.20289855072465,27.27272727272727,35.14492753623188,2.7734856030131185
+factcore_v2,9,"Truy đuổi cặp đôi nam nữ vượt đèn đỏ, đạp ngã xe CSGT",57.99999999999999,47.38955823293172,52.0,15.491962962782189
+factcore_v2,10,"Bị chuyển tội danh, gã ""đồ tể"" xâm hại bé gái ở vườn chuối có thể đối mặt với án tử",34.46969696969697,29.79127134724858,29.166666666666668,1.1006463640909
+factcore_v2,11,Chùm ảnh: Ám ảnh từ hiện trường vụ 2 thi thể giấu trong thùng bê tông,36.510067114093964,29.609690444145357,27.91946308724832,2.0855364868137203
+factcore_v2,12,"Khởi tố nguyên Chủ tịch phường ""ăn"" đất nghĩa trang",45.4054054054054,40.65040650406504,43.51351351351351,5.30771593029492
+factcore_v2,13,Khởi tố nhóm đối tượng đánh người đàn ông tử vong để ép trả nợ,49.501661129568106,37.666666666666664,42.52491694352159,5.183058346566957
+factcore_v2,14,Đề nghị truy tố kẻ đâm chết người vì bạn gái bị trêu ghẹo,47.924528301886795,35.22727272727273,41.132075471698116,7.334346130362836
+factcore_v2,15,Nghi án chồng giết vợ rồi cắt xác phi tang: Hung thủ là người thế nào?,34.794520547945204,27.747252747252748,29.863013698630137,1.6828524104241191
+factcore_v2,16,Phản ứng của người Đà Nẵng trước thông tin cựu Viện phó Nguyễn Hữu Linh bị khởi tố,30.083565459610025,26.4186046511628,24.512534818941507,0.483737004218815
+factcore_v2,17,Chồng đâm thấu bụng vợ rồi vay tiền đưa đi bệnh viện: Sự hối hận muộn màng,31.279620853080576,24.228028503562946,27.01421800947868,0.6588377062630495
+factcore_v2,18,Bà trùm và nữ luật sư gốc Việt sa lưới trong đường dây kết hôn giả ở Mỹ,25.0,20.70365358592693,20.27027027027027,0.12780881711247388
+factcore_v2,19,"Bắt quả tang cô gái mang bầu, đang nuôi con nhỏ phê thuốc lắc cùng nhóm bạn",55.831739961759084,44.913627639155465,48.565965583174,9.60221435252227
+factcore_v2,20,Bắt nguyên cán bộ địa chính trốn nã dưới vỏ bọc em kết nghĩa đã mất,28.67924528301887,22.684310018903595,24.339622641509433,0.276157352046726
+lost_in_middle,1,Khởi tố kẻ trộm hơn 1 tạ thóc và hơn 8 triệu đồng của chú ruột để lấy tiền mua ma tuý,46.546546546546544,31.32530120481928,38.138138138138146,3.3036851557025497
+lost_in_middle,2,Chặn đứng 2 nhóm giang hồ mang hung khí hỗn chiến trên quốc lộ 57,57.58928571428571,46.18834080717488,41.96428571428571,13.857562448028464
+lost_in_middle,3,"Tạm giữ hai đối tượng tháo ốc, sắt trên đường ray để có tiền ""phê"" ma tuý",45.14851485148515,34.1948310139165,31.287128712871294,3.7551137684705593
+lost_in_middle,4,Tạm giam 4 tháng nữ đồng nghiệp đâm chết nam thanh niên,41.05571847507331,31.470588235294116,33.724340175953074,2.613464501160353
+lost_in_middle,5,"Xế hộp tiền tỷ bỗng dưng ""bốc hơi"" tại chung cư Hà Đô",43.93673110720563,32.80423280423281,33.04042179261863,3.660322852230451
+lost_in_middle,6,"Hải Phòng: Bắt 2 đối tượng dùng chiêu ""ve sầu thoát xác"" trốn truy nã dưới vỏ bọc công nhân",32.24400871459695,27.510917030567683,25.70806100217865,0.631388708363974
+lost_in_middle,7,Vụ phó phòng ngân hàng đâm bố mẹ thương vong: Đối tượng khai gì tại CQĐT?,27.255278310940493,21.923076923076923,18.809980806142036,0.19574605603796788
+lost_in_middle,8,"Phát hiện hàng chục nam nữ thanh niên ""bay, lắc"" trong quán karaoke",40.29850746268656,25.468164794007492,31.71641791044776,1.5954248261270236
+lost_in_middle,9,"Truy đuổi cặp đôi nam nữ vượt đèn đỏ, đạp ngã xe CSGT",57.60000000000001,40.16064257028113,43.599999999999994,14.909979581106413
+lost_in_middle,10,"Bị chuyển tội danh, gã ""đồ tể"" xâm hại bé gái ở vườn chuối có thể đối mặt với án tử",30.977734753146173,26.188166828322018,26.33107454017425,0.3047651308936854
+lost_in_middle,11,Chùm ảnh: Ám ảnh từ hiện trường vụ 2 thi thể giấu trong thùng bê tông,38.41059602649006,30.810092961487385,28.079470198675498,1.9819806431267728
+lost_in_middle,12,"Khởi tố nguyên Chủ tịch phường ""ăn"" đất nghĩa trang",42.64099037138928,37.79310344827586,40.440165061898206,3.9178414463119804
+lost_in_middle,13,Khởi tố nhóm đối tượng đánh người đàn ông tử vong để ép trả nợ,43.52331606217616,32.928942807625646,32.81519861830743,2.950061170896151
+lost_in_middle,14,Đề nghị truy tố kẻ đâm chết người vì bạn gái bị trêu ghẹo,47.05882352941176,36.952380952380956,41.36622390891841,5.0585908579986745
+lost_in_middle,15,Nghi án chồng giết vợ rồi cắt xác phi tang: Hung thủ là người thế nào?,33.60881542699724,24.033149171270722,23.415977961432507,1.3624670789780888
+lost_in_middle,16,Phản ứng của người Đà Nẵng trước thông tin cựu Viện phó Nguyễn Hữu Linh bị khởi tố,28.811973807296535,25.86691658856607,22.825070159027128,0.350283144690963
+lost_in_middle,17,Chồng đâm thấu bụng vợ rồi vay tiền đưa đi bệnh viện: Sự hối hận muộn màng,33.41121495327103,25.05854800936768,27.570093457943923,0.7646297829473722
+lost_in_middle,18,Bà trùm và nữ luật sư gốc Việt sa lưới trong đường dây kết hôn giả ở Mỹ,21.993127147766327,17.894012388162423,17.59450171821306,0.05405341742776203
+lost_in_middle,19,"Bắt quả tang cô gái mang bầu, đang nuôi con nhỏ phê thuốc lắc cùng nhóm bạn",55.44933078393881,40.69097888675624,43.977055449330784,6.610879111656341
+lost_in_middle,20,Bắt nguyên cán bộ địa chính trốn nã dưới vỏ bọc em kết nghĩa đã mất,29.001883239171377,21.50943396226415,22.4105461393597,0.22431771740608353

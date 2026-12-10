@@ -1,0 +1,1296 @@
+{
+  "n_docs": 500,
+  "guid_min": 1,
+  "guid_max": 501,
+  "missing_guid_in_1_to_501": [
+    "460"
+  ],
+  "source_word_count_mean": 476.68,
+  "source_word_count_sd": 233.16,
+  "source_word_count_median": 418.5,
+  "source_word_count_min": 115,
+  "source_word_count_max": 1434,
+  "abstract_word_count_mean": 38.66,
+  "abstract_word_count_sd": 11.22,
+  "abstract_word_count_median": 37.0,
+  "entity_list_parity_verified": true,
+  "run_metadata": {
+    "Claude": {
+      "provider_old": "claude",
+      "provider_new": null,
+      "model": "claude-haiku-5-5",
+      "document_field": "document",
+      "old_run_meta": {
+        "provider": "claude",
+        "model": "claude-haiku-5-5",
+        "status": "completed",
+        "started_at": "2026-10-10T17:24:19.280264+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "prompt_filename": "prompts_cuoi_cung.json",
+        "document_field": "document",
+        "delay_seconds": 4.0,
+        "total_requests": 5500,
+        "completed_requests": 5500,
+        "successful_requests": 5500,
+        "failed_requests": 0,
+        "finished_at": "2026-10-11T03:10:20.055425+00:00"
+      },
+      "new_run_meta": {
+        "provider_old": "anthropic",
+        "provider_new": null,
+        "model": "claude-haiku-5-5",
+        "document_field": "document",
+        "old_run_meta": {
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "status": "completed",
+          "started_at": "2026-11-24T05:13:57.357664+00:00",
+          "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+          "prompt_filename": "prompts_group_p.json",
+          "document_field": "document",
+          "request_settings": {
+            "max_tokens": 16384
+          },
+          "total_requests": 2000,
+          "completed_requests": 2000,
+          "successful_requests": 2000,
+          "failed_requests": 0,
+          "finished_at": "2026-11-24T09:36:50.436557+00:00",
+          "resumed_at": "2026-11-24T09:28:47.077926+00:00"
+        },
+        "new_run_meta": {
+          "provider_old": "anthropic_batch",
+          "provider_new": "anthropic_batch",
+          "model": "claude-haiku-5-5",
+          "document_field": "document",
+          "old_run_meta": {
+            "provider": "anthropic_batch",
+            "model": "claude-haiku-5-5",
+            "status": "completed",
+            "started_at": "2026-11-24T12:28:02.347320+00:00",
+            "finished_at": "2026-11-24T12:31:56.552539+00:00",
+            "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+            "prompt_filename": "prompts_group_slo5.json",
+            "document_field": "document",
+            "request_settings": {
+              "max_tokens": 32768,
+              "batch_api": true,
+              "thinking": "default_adaptive"
+            },
+            "batch_history": [
+              {
+                "batch_id": "msgbatch_014uUuhDuv7LqkHrxowzn8sj",
+                "start_doc": 0,
+                "end_doc": 450,
+                "submitted": 2231,
+                "batch_errors": 0,
+                "retried_length": 0,
+                "batch_input_tokens": 5092015,
+                "batch_output_tokens": 18994016,
+                "batch_est_usd": 5.0031
+              },
+              {
+                "batch_id": "msgbatch_01AWdCAiK9dWia7gXLj5s4g3",
+                "start_doc": 450,
+                "end_doc": 500,
+                "submitted": 250,
+                "batch_errors": 0,
+                "retried_length": 0,
+                "batch_input_tokens": 585585,
+                "batch_output_tokens": 2173802,
+                "batch_est_usd": 0.5727
+              }
+            ],
+            "total_requests": 2500,
+            "successful_requests": 2500,
+            "failed_requests": 0,
+            "total_input_tokens": 5712080,
+            "total_output_tokens": 21315028
+          },
+          "new_run_meta": {
+            "provider": "anthropic_batch",
+            "model": "claude-haiku-5-5",
+            "status": "completed",
+            "started_at": "2026-11-24T12:37:21.436888+00:00",
+            "finished_at": "2026-11-24T12:40:14.834435+00:00",
+            "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+            "prompt_filename": "prompts_l150.json",
+            "document_field": "document",
+            "request_settings": {
+              "max_tokens": 32768,
+              "batch_api": true,
+              "thinking": "default_adaptive"
+            },
+            "batch_history": [
+              {
+                "batch_id": "msgbatch_01MeWRaWCD82frAfwKStd2ef",
+                "start_doc": 0,
+                "end_doc": 500,
+                "submitted": 496,
+                "batch_errors": 0,
+                "retried_length": 0,
+                "batch_input_tokens": 1104684,
+                "batch_output_tokens": 1829116,
+                "batch_est_usd": 0.5125
+              }
+            ],
+            "total_requests": 500,
+            "successful_requests": 500,
+            "failed_requests": 0,
+            "total_input_tokens": 1111716,
+            "total_output_tokens": 1837929
+          },
+          "total_requests": 3000,
+          "successful_requests": 3000,
+          "failed_requests": 0
+        },
+        "total_requests": 5000,
+        "successful_requests": 5000,
+        "failed_requests": 0
+      },
+      "total_requests": 6000,
+      "successful_requests": 6000,
+      "failed_requests": 0,
+      "d50_d100_replace_meta": {
+        "provider": "anthropic_batch",
+        "model": "claude-haiku-5-5",
+        "status": "completed",
+        "started_at": "2026-11-26T03:30:15.975914+00:00",
+        "finished_at": "2026-11-26T03:32:22.886333+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "entity_filename": "dansachthucthe.json",
+        "prompt_filename": "prompts_d50_d100.json",
+        "document_field": "document",
+        "request_settings": {
+          "max_tokens": 32768,
+          "batch_api": true,
+          "thinking": "adaptive",
+          "effort": "low"
+        },
+        "batch_history": [
+          {
+            "batch_id": "msgbatch_01MSvsTUVNbm9DGygsFVn2nt",
+            "start_doc": 0,
+            "end_doc": 10,
+            "submitted": 20,
+            "batch_errors": 0,
+            "retried_length": 0,
+            "batch_input_tokens": 46126,
+            "batch_output_tokens": 249710,
+            "batch_est_usd": 0.064734
+          },
+          {
+            "batch_id": "msgbatch_01G34C1Pza5TWZSLWAEbShWb",
+            "start_doc": 10,
+            "end_doc": 12,
+            "submitted": 4,
+            "batch_errors": 0,
+            "retried_length": 0,
+            "batch_input_tokens": 9216,
+            "batch_output_tokens": 29161,
+            "batch_est_usd": 0.007751
+          },
+          {
+            "batch_id": "msgbatch_01ShThM7P9neEBe3iMzneeVv",
+            "start_doc": 12,
+            "end_doc": 250,
+            "submitted": 476,
+            "batch_errors": 0,
+            "retried_length": 1,
+            "batch_input_tokens": 1257686,
+            "batch_output_tokens": 4387464,
+            "batch_est_usd": 1.15975
+          },
+          {
+            "batch_id": "msgbatch_01JTdgLrAZFocnU9q6Q9qJ6T",
+            "start_doc": 250,
+            "end_doc": 500,
+            "submitted": 500,
+            "batch_errors": 0,
+            "retried_length": 0,
+            "batch_input_tokens": 1295962,
+            "batch_output_tokens": 4545302,
+            "batch_est_usd": 1.201124
+          },
+          {
+            "batch_id": "msgbatch_01V2X5UbNr4PBhCHuT8orcYG",
+            "start_doc": 0,
+            "end_doc": 500,
+            "submitted": 1,
+            "batch_errors": 0,
+            "retried_length": 0,
+            "batch_input_tokens": 2067,
+            "batch_output_tokens": 12073,
+            "batch_est_usd": 0.003122
+          }
+        ],
+        "total_requests": 1000,
+        "successful_requests": 1000,
+        "failed_requests": 0,
+        "total_input_tokens": 2608990,
+        "total_output_tokens": 9207277,
+        "total_est_usd": 2.432269
+      },
+      "claude_13_patch_meta": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "patched_count": 13,
+        "patched_targets": [
+          {
+            "prompt_name": "Baseline",
+            "guid": "23"
+          },
+          {
+            "prompt_name": "Baseline",
+            "guid": "80"
+          },
+          {
+            "prompt_name": "Baseline",
+            "guid": "250"
+          },
+          {
+            "prompt_name": "Baseline",
+            "guid": "322"
+          },
+          {
+            "prompt_name": "P1_CoD",
+            "guid": "56"
+          },
+          {
+            "prompt_name": "P1_CoD",
+            "guid": "80"
+          },
+          {
+            "prompt_name": "P1_CoD",
+            "guid": "144"
+          },
+          {
+            "prompt_name": "P1_CoD",
+            "guid": "205"
+          },
+          {
+            "prompt_name": "P1_CoD",
+            "guid": "437"
+          },
+          {
+            "prompt_name": "P3_LostInMiddle",
+            "guid": "56"
+          },
+          {
+            "prompt_name": "P3_LostInMiddle",
+            "guid": "252"
+          },
+          {
+            "prompt_name": "P3_LostInMiddle",
+            "guid": "318"
+          },
+          {
+            "prompt_name": "P3_LostInMiddle",
+            "guid": "431"
+          }
+        ],
+        "patched_at": "2026-11-28T02:00:09.429946+00:00",
+        "request_settings": {
+          "max_tokens": 16384,
+          "omit_temperature": true
+        }
+      }
+    },
+    "DeepSeek": {
+      "provider_old": "deepseek",
+      "provider_new": "openrouter",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "document_field": "document",
+      "old_run_meta": {
+        "provider": "deepseek",
+        "model": "deepseek-v4.1-flash",
+        "status": "completed",
+        "started_at": "2026-10-10T18:18:14.816723+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "prompt_filename": "prompts_cuoi_cung.json",
+        "document_field": "document",
+        "total_requests": 5500,
+        "completed_requests": 5500,
+        "successful_requests": 5500,
+        "failed_requests": 0,
+        "id": "e0c651a5edbd418497a5198466a8a1da",
+        "resumed_at": "2026-10-10T20:57:44.411859+00:00",
+        "finished_at": "2026-10-11T02:55:05.040329+00:00"
+      },
+      "new_run_meta": {
+        "provider": "openrouter",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "status": "completed",
+        "started_at": "2026-11-25T01:42:28.950933+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "prompt_filename": "prompts_group_p.json",
+        "document_field": "document",
+        "request_settings": {
+          "temperature": 0.0,
+          "max_tokens": 16384,
+          "extra_body": {
+            "reasoning": {
+              "enabled": true
+            },
+            "provider": {
+              "order": [
+                "deepinfra/fp8/flex",
+                "DeepInfra",
+                "CoreWeave",
+                "Novita"
+              ],
+              "allow_fallbacks": true
+            }
+          }
+        },
+        "total_requests": 2000,
+        "completed_requests": 2000,
+        "successful_requests": 2000,
+        "failed_requests": 0,
+        "finished_at": "2026-11-25T05:31:50.688052+00:00",
+        "resumed_at": "2026-11-25T04:54:29.978327+00:00",
+        "total_cost": 2.770592
+      },
+      "total_requests": 6000,
+      "successful_requests": 6000,
+      "failed_requests": 0,
+      "d50_d100_replace_meta": {
+        "provider": "openrouter",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "status": "completed",
+        "started_at": "2026-11-27T10:20:21.163939+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "entity_filename": "dansachthucthe.json",
+        "prompt_filename": "prompts_d50_d100.json",
+        "document_field": "document",
+        "request_settings": {
+          "temperature": 0.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "low"
+          },
+          "provider": {
+            "order": [
+              "deepinfra/fp8/flex",
+              "DeepInfra",
+              "CoreWeave",
+              "Novita"
+            ],
+            "allow_fallbacks": true
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "total_requests": 1000,
+        "completed_requests": 1000,
+        "successful_requests": 1000,
+        "failed_requests": 0,
+        "total_cost": 2.700612,
+        "finished_at": "2026-11-27T11:26:15.798233+00:00",
+        "resumed_at": "2026-11-27T10:28:55.832043+00:00"
+      },
+      "baseline_patch_meta": {
+        "provider": "openrouter",
+        "model": "deepseek/deepseek-v4.1-flash",
+        "status": "completed",
+        "patched_prompt": "Baseline",
+        "patched_count": 352,
+        "patched_guids_range": "149..501",
+        "started_at": "2026-11-27T12:48:30.289504+00:00",
+        "finished_at": "2026-11-27T13:05:11.853955+00:00",
+        "request_settings": {
+          "temperature": 0.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "enabled": true
+          },
+          "provider": {
+            "order": [
+              "deepinfra/fp8/flex",
+              "DeepInfra",
+              "CoreWeave",
+              "Novita"
+            ],
+            "allow_fallbacks": true
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "providers_used": {
+          "DeepInfra": 352
+        },
+        "retries_triggered": 0,
+        "total_cost": 0.236912
+      }
+    },
+    "GPT": {
+      "provider_old": "openai",
+      "provider_new": "openrouter",
+      "model": "openai/gpt-6-luna",
+      "document_field": "document",
+      "old_run_meta": {
+        "provider": "openai",
+        "model": "ChatGPT 6 Luna",
+        "status": "completed_with_errors",
+        "started_at": "2026-10-10T15:25:25.149080+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "prompt_filename": "prompts_cuoi_cung.json",
+        "document_field": "document",
+        "total_requests": 5500,
+        "completed_requests": 5500,
+        "successful_requests": 5498,
+        "failed_requests": 2,
+        "id": "64e7a3c0f05642a6bab920a23dc416d7",
+        "resumed_at": "2026-10-11T16:25:38.857140+00:00",
+        "routing_history": [
+          {
+            "provider": "openai",
+            "model": "gpt-6-luna",
+            "successful_requests": 5429,
+            "switched_at": "2026-10-11T15:57:20.817058+00:00",
+            "next_provider": "openrouter",
+            "next_model": "openai/gpt-6-luna"
+          }
+        ],
+        "finished_at": "2026-10-11T16:31:01.133351+00:00"
+      },
+      "new_run_meta": {
+        "provider": "openrouter",
+        "model": "openai/gpt-6-luna",
+        "status": "completed",
+        "started_at": "2026-11-27T09:20:05.004653+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "prompt_filename": "prompts_group_p.json",
+        "document_field": "document",
+        "request_settings": {
+          "temperature": 0.0,
+          "max_tokens": 16384
+        },
+        "total_requests": 2000,
+        "completed_requests": 2000,
+        "successful_requests": 2000,
+        "failed_requests": 0,
+        "total_cost": 0.583104,
+        "finished_at": "2026-11-27T09:45:56.337331+00:00",
+        "resumed_at": "2026-11-27T09:29:34.322818+00:00",
+        "retried_glitch_entries": [
+          {
+            "guid": "205",
+            "prompt_name": "Baseline",
+            "temperature": 0.0
+          },
+          {
+            "guid": "363",
+            "prompt_name": "P2_FactCore",
+            "temperature": 0.1
+          },
+          {
+            "guid": "493",
+            "prompt_name": "Baseline",
+            "temperature": 0.0
+          }
+        ]
+      },
+      "total_requests": 6000,
+      "successful_requests": 6000,
+      "failed_requests": 0,
+      "patched_old_entries": [
+        {
+          "guid": "499",
+          "prompt_name": "O1"
+        },
+        {
+          "guid": "501",
+          "prompt_name": "S1"
+        }
+      ],
+      "d50_d100_replace_meta": {
+        "provider": "openrouter",
+        "model": "openai/gpt-6-luna",
+        "status": "completed",
+        "started_at": "2026-11-27T12:10:27.254727+00:00",
+        "data_filename": "VietNews-Abs-Sum_first500_clean_Excel_UTF8_BOM.csv",
+        "entity_filename": "dansachthucthe.json",
+        "prompt_filename": "prompts_d50_d100.json",
+        "document_field": "document",
+        "request_settings": {
+          "temperature": 0.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "low"
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "total_requests": 1000,
+        "completed_requests": 1000,
+        "successful_requests": 1000,
+        "failed_requests": 0,
+        "total_cost": 0.689664,
+        "finished_at": "2026-11-27T12:29:26.914048+00:00",
+        "resumed_at": "2026-11-27T12:29:18.886598+00:00"
+      }
+    }
+  },
+  "provenance_table": [
+    {
+      "model": "Claude",
+      "prompt_name": "Baseline",
+      "exec_date_utc": "2026-11-24 (13 patched 2026-11-28)",
+      "provider": "anthropic",
+      "max_tokens": "16384",
+      "temperature": "omitted",
+      "thinking_reasoning_mode": "standard_api_no_explicit_thinking_flag",
+      "n_records": 500,
+      "completion_tokens_mean": 878.5,
+      "completion_tokens_median": 804.5,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "No explicit thinking flag passed; however P2_FactCore/P3_LostInMiddle show high output_tokens (median 3,345 / 2,367). 13 entries patched via claude_13_patch_meta."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "D50",
+      "exec_date_utc": "2026-11-26",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "adaptive (effort=low)",
+      "n_records": 500,
+      "completion_tokens_mean": 7756.9,
+      "completion_tokens_median": 6930.5,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Replaced Oct run via d50_d100_replace_meta (5 batches; 1 length retry)."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "D100",
+      "exec_date_utc": "2026-11-26",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "adaptive (effort=low)",
+      "n_records": 500,
+      "completion_tokens_mean": 10657.7,
+      "completion_tokens_median": 9498.0,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Replaced Oct run via d50_d100_replace_meta (5 batches; 1 length retry)."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "S1",
+      "exec_date_utc": "2026-11-24",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "default_adaptive",
+      "n_records": 500,
+      "completion_tokens_mean": 10097.6,
+      "completion_tokens_median": 9324.5,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Batch API re-run; 4 pilot docs (3 in O2) seeded from earlier run."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "S2",
+      "exec_date_utc": "2026-11-24",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "default_adaptive",
+      "n_records": 500,
+      "completion_tokens_mean": 9501.6,
+      "completion_tokens_median": 8758.5,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Batch API re-run; 4 pilot docs (3 in O2) seeded from earlier run."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "P1_CoD",
+      "exec_date_utc": "2026-11-24 (13 patched 2026-11-28)",
+      "provider": "anthropic",
+      "max_tokens": "16384",
+      "temperature": "omitted",
+      "thinking_reasoning_mode": "standard_api_no_explicit_thinking_flag",
+      "n_records": 500,
+      "completion_tokens_mean": 607.9,
+      "completion_tokens_median": 357.0,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "No explicit thinking flag passed; however P2_FactCore/P3_LostInMiddle show high output_tokens (median 3,345 / 2,367). 13 entries patched via claude_13_patch_meta."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "P2_FactCore",
+      "exec_date_utc": "2026-11-24 (13 patched 2026-11-28)",
+      "provider": "anthropic",
+      "max_tokens": "16384",
+      "temperature": "omitted",
+      "thinking_reasoning_mode": "standard_api_no_explicit_thinking_flag",
+      "n_records": 500,
+      "completion_tokens_mean": 3270.8,
+      "completion_tokens_median": 3343.0,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "No explicit thinking flag passed; however P2_FactCore/P3_LostInMiddle show high output_tokens (median 3,345 / 2,367). 13 entries patched via claude_13_patch_meta."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "P3_LostInMiddle",
+      "exec_date_utc": "2026-11-24 (13 patched 2026-11-28)",
+      "provider": "anthropic",
+      "max_tokens": "16384",
+      "temperature": "omitted",
+      "thinking_reasoning_mode": "standard_api_no_explicit_thinking_flag",
+      "n_records": 500,
+      "completion_tokens_mean": 2632.2,
+      "completion_tokens_median": 2348.5,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "No explicit thinking flag passed; however P2_FactCore/P3_LostInMiddle show high output_tokens (median 3,345 / 2,367). 13 entries patched via claude_13_patch_meta."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "L50",
+      "exec_date_utc": "2026-11-24",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "default_adaptive",
+      "n_records": 500,
+      "completion_tokens_mean": 4087.5,
+      "completion_tokens_median": 3871.0,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Batch API re-run; 4 pilot docs (3 in O2) seeded from earlier run."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "L150",
+      "exec_date_utc": "2026-11-24",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "default_adaptive",
+      "n_records": 500,
+      "completion_tokens_mean": 3675.9,
+      "completion_tokens_median": 3175.0,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Batch API re-run; 4 pilot docs (3 in O2) seeded from earlier run."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "O1",
+      "exec_date_utc": "2026-11-24",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "default_adaptive",
+      "n_records": 500,
+      "completion_tokens_mean": 10027.4,
+      "completion_tokens_median": 9312.5,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Batch API re-run; 4 pilot docs (3 in O2) seeded from earlier run."
+    },
+    {
+      "model": "Claude",
+      "prompt_name": "O2",
+      "exec_date_utc": "2026-11-24",
+      "provider": "anthropic_batch",
+      "max_tokens": "32768",
+      "temperature": "omitted (adaptive thinking)",
+      "thinking_reasoning_mode": "default_adaptive",
+      "n_records": 500,
+      "completion_tokens_mean": 8915.9,
+      "completion_tokens_median": 8507.5,
+      "reasoning_tokens_logged_n": 0,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": null,
+      "reasoning_tokens_median": null,
+      "total_cost_usd": null,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Batch API re-run; 4 pilot docs (3 in O2) seeded from earlier run."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "Baseline",
+      "exec_date_utc": "2026-11-25 (Baseline 352 patched 2026-11-27)",
+      "provider": "openrouter (DeepInfra)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: enabled=true",
+      "n_records": 500,
+      "completion_tokens_mean": 1644.0,
+      "completion_tokens_median": 1441.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 1039.0,
+      "reasoning_tokens_median": 892.5,
+      "total_cost_usd": 0.368,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Baseline guids 149..501 (352 items) patched via baseline_patch_meta."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "D50",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter (DeepInfra)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: effort=low",
+      "n_records": 500,
+      "completion_tokens_mean": 7071.2,
+      "completion_tokens_median": 6248.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 6775.2,
+      "reasoning_tokens_median": 5946.0,
+      "total_cost_usd": 1.2645,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Replaced Oct run via d50_d100_replace_meta."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "D100",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter (DeepInfra)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: effort=low",
+      "n_records": 500,
+      "completion_tokens_mean": 8194.1,
+      "completion_tokens_median": 7374.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 7874.4,
+      "reasoning_tokens_median": 7038.0,
+      "total_cost_usd": 1.4362,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Replaced Oct run via d50_d100_replace_meta."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "S1",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "deepseek",
+      "max_tokens": "4096",
+      "temperature": "unlogged (stream=true)",
+      "thinking_reasoning_mode": "reasoning: enabled=false",
+      "n_records": 500,
+      "completion_tokens_mean": 344.3,
+      "completion_tokens_median": 333.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": 0.0,
+      "reasoning_tokens_median": 0.0,
+      "total_cost_usd": 0.0891,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Retained from Oct run; reasoning explicitly disabled."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "S2",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "deepseek",
+      "max_tokens": "4096",
+      "temperature": "unlogged (stream=true)",
+      "thinking_reasoning_mode": "reasoning: enabled=false",
+      "n_records": 500,
+      "completion_tokens_mean": 331.5,
+      "completion_tokens_median": 321.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": 0.0,
+      "reasoning_tokens_median": 0.0,
+      "total_cost_usd": 0.0906,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Retained from Oct run; reasoning explicitly disabled."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "P1_CoD",
+      "exec_date_utc": "2026-11-25 (Baseline 352 patched 2026-11-27)",
+      "provider": "openrouter (DeepInfra)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: enabled=true",
+      "n_records": 500,
+      "completion_tokens_mean": 3733.1,
+      "completion_tokens_median": 3302.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 3483.7,
+      "reasoning_tokens_median": 3051.5,
+      "total_cost_usd": 0.7391,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Baseline guids 149..501 (352 items) patched via baseline_patch_meta."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "P2_FactCore",
+      "exec_date_utc": "2026-11-25 (Baseline 352 patched 2026-11-27)",
+      "provider": "openrouter (DeepInfra)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: enabled=true",
+      "n_records": 500,
+      "completion_tokens_mean": 4445.7,
+      "completion_tokens_median": 3888.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 4194.4,
+      "reasoning_tokens_median": 3626.5,
+      "total_cost_usd": 0.8661,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Baseline guids 149..501 (352 items) patched via baseline_patch_meta."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "P3_LostInMiddle",
+      "exec_date_utc": "2026-11-25 (Baseline 352 patched 2026-11-27)",
+      "provider": "openrouter (DeepInfra)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: enabled=true",
+      "n_records": 500,
+      "completion_tokens_mean": 4768.0,
+      "completion_tokens_median": 4125.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 4507.9,
+      "reasoning_tokens_median": 3879.5,
+      "total_cost_usd": 0.9228,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Baseline guids 149..501 (352 items) patched via baseline_patch_meta."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "L50",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "deepseek",
+      "max_tokens": "4096",
+      "temperature": "unlogged (stream=true)",
+      "thinking_reasoning_mode": "reasoning: enabled=false",
+      "n_records": 500,
+      "completion_tokens_mean": 103.0,
+      "completion_tokens_median": 98.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": 0.0,
+      "reasoning_tokens_median": 0.0,
+      "total_cost_usd": 0.0681,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Retained from Oct run; reasoning explicitly disabled."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "L150",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "deepseek",
+      "max_tokens": "4096",
+      "temperature": "unlogged (stream=true)",
+      "thinking_reasoning_mode": "reasoning: enabled=false",
+      "n_records": 500,
+      "completion_tokens_mean": 386.3,
+      "completion_tokens_median": 370.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": 0.0,
+      "reasoning_tokens_median": 0.0,
+      "total_cost_usd": 0.0944,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Retained from Oct run; reasoning explicitly disabled."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "O1",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "deepseek",
+      "max_tokens": "4096",
+      "temperature": "unlogged (stream=true)",
+      "thinking_reasoning_mode": "reasoning: enabled=false",
+      "n_records": 500,
+      "completion_tokens_mean": 345.5,
+      "completion_tokens_median": 330.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": 0.0,
+      "reasoning_tokens_median": 0.0,
+      "total_cost_usd": 0.0861,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Retained from Oct run; reasoning explicitly disabled."
+    },
+    {
+      "model": "DeepSeek",
+      "prompt_name": "O2",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "deepseek",
+      "max_tokens": "4096",
+      "temperature": "unlogged (stream=true)",
+      "thinking_reasoning_mode": "reasoning: enabled=false",
+      "n_records": 500,
+      "completion_tokens_mean": 383.8,
+      "completion_tokens_median": 367.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 0,
+      "reasoning_tokens_mean": 0.0,
+      "reasoning_tokens_median": 0.0,
+      "total_cost_usd": 0.0903,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Retained from Oct run; reasoning explicitly disabled."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "Baseline",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter",
+      "max_tokens": "16384",
+      "temperature": "0.0 (guid 363 P2 at 0.1)",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 238.0,
+      "completion_tokens_median": 225.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 408,
+      "reasoning_tokens_mean": 35.9,
+      "reasoning_tokens_median": 34.0,
+      "total_cost_usd": 0.1034,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "3 retried glitch entries (guid 205 Baseline, 363 P2_FactCore temp=0.1, 493 Baseline)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "D50",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter (OpenAI)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: effort=low",
+      "n_records": 500,
+      "completion_tokens_mean": 1031.8,
+      "completion_tokens_median": 1082.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 831.4,
+      "reasoning_tokens_median": 881.5,
+      "total_cost_usd": 0.3452,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Replaced Oct run via d50_d100_replace_meta."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "D100",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter (OpenAI)",
+      "max_tokens": "16384",
+      "temperature": "0.0",
+      "thinking_reasoning_mode": "reasoning: effort=low",
+      "n_records": 500,
+      "completion_tokens_mean": 1050.2,
+      "completion_tokens_median": 1094.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 829.8,
+      "reasoning_tokens_median": 879.0,
+      "total_cost_usd": 0.3444,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "Replaced Oct run via d50_d100_replace_meta."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "S1",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "openai (5429) / openrouter (71)",
+      "max_tokens": "unlogged (5429) / 4096 or 16384 (71)",
+      "temperature": "unlogged",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 3042.8,
+      "completion_tokens_median": 2752.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 2849.7,
+      "reasoning_tokens_median": 2560.0,
+      "total_cost_usd": 0.0077,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "2 unfinished entries patched later (guid 499 O1, guid 501 S1)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "S2",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "openai (5429) / openrouter (71)",
+      "max_tokens": "unlogged (5429) / 4096 or 16384 (71)",
+      "temperature": "unlogged",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 2507.8,
+      "completion_tokens_median": 2300.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 2323.1,
+      "reasoning_tokens_median": 2115.5,
+      "total_cost_usd": 0.0082,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "2 unfinished entries patched later (guid 499 O1, guid 501 S1)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "P1_CoD",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter",
+      "max_tokens": "16384",
+      "temperature": "0.0 (guid 363 P2 at 0.1)",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 287.2,
+      "completion_tokens_median": 258.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 434,
+      "reasoning_tokens_mean": 116.2,
+      "reasoning_tokens_median": 85.5,
+      "total_cost_usd": 0.1437,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "3 retried glitch entries (guid 205 Baseline, 363 P2_FactCore temp=0.1, 493 Baseline)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "P2_FactCore",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter",
+      "max_tokens": "16384",
+      "temperature": "0.0 (guid 363 P2 at 0.1)",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 248.2,
+      "completion_tokens_median": 231.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 376,
+      "reasoning_tokens_mean": 94.9,
+      "reasoning_tokens_median": 78.5,
+      "total_cost_usd": 0.1528,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "3 retried glitch entries (guid 205 Baseline, 363 P2_FactCore temp=0.1, 493 Baseline)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "P3_LostInMiddle",
+      "exec_date_utc": "2026-11-27",
+      "provider": "openrouter",
+      "max_tokens": "16384",
+      "temperature": "0.0 (guid 363 P2 at 0.1)",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 343.2,
+      "completion_tokens_median": 260.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 490,
+      "reasoning_tokens_mean": 183.3,
+      "reasoning_tokens_median": 100.0,
+      "total_cost_usd": 0.1832,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "3 retried glitch entries (guid 205 Baseline, 363 P2_FactCore temp=0.1, 493 Baseline)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "L50",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "openai (5429) / openrouter (71)",
+      "max_tokens": "unlogged (5429) / 4096 or 16384 (71)",
+      "temperature": "unlogged",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 879.4,
+      "completion_tokens_median": 831.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 787.9,
+      "reasoning_tokens_median": 742.5,
+      "total_cost_usd": 0.0046,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "2 unfinished entries patched later (guid 499 O1, guid 501 S1)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "L150",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "openai (5429) / openrouter (71)",
+      "max_tokens": "unlogged (5429) / 4096 or 16384 (71)",
+      "temperature": "unlogged",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 289.0,
+      "completion_tokens_median": 283.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 91.5,
+      "reasoning_tokens_median": 81.5,
+      "total_cost_usd": 0.0022,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "2 unfinished entries patched later (guid 499 O1, guid 501 S1)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "O1",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "openai (5429) / openrouter (71)",
+      "max_tokens": "unlogged (5429) / 4096 or 16384 (71)",
+      "temperature": "unlogged",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 3427.0,
+      "completion_tokens_median": 3149.0,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 3229.0,
+      "reasoning_tokens_median": 2951.5,
+      "total_cost_usd": 0.0099,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "2 unfinished entries patched later (guid 499 O1, guid 501 S1)."
+    },
+    {
+      "model": "GPT",
+      "prompt_name": "O2",
+      "exec_date_utc": "2026-10-10..11",
+      "provider": "openai (5429) / openrouter (71)",
+      "max_tokens": "unlogged (5429) / 4096 or 16384 (71)",
+      "temperature": "unlogged",
+      "thinking_reasoning_mode": "default_model_reasoning (reasoning_tokens logged)",
+      "n_records": 500,
+      "completion_tokens_mean": 2817.2,
+      "completion_tokens_median": 2602.5,
+      "reasoning_tokens_logged_n": 500,
+      "reasoning_tokens_nonzero_n": 500,
+      "reasoning_tokens_mean": 2625.3,
+      "reasoning_tokens_median": 2423.5,
+      "total_cost_usd": 0.0098,
+      "finish_reasons": {
+        "stop": 500
+      },
+      "notes": "2 unfinished entries patched later (guid 499 O1, guid 501 S1)."
+    }
+  ]
+}

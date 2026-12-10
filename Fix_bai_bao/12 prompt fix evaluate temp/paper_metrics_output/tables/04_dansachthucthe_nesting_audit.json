@@ -1,0 +1,388 @@
+{
+  "n_docs": 500,
+  "total_entity_items": 7931,
+  "mean_entities_per_doc": 15.86,
+  "median_entities_per_doc": 14.0,
+  "min_entities_per_doc": 2,
+  "max_entities_per_doc": 55,
+  "nested_entity_items": 1757,
+  "nested_entity_pct": 22.15,
+  "docs_with_nesting": 478,
+  "docs_with_nesting_pct": 95.6,
+  "sample_docs": [
+    {
+      "guid": "1",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "tỉnh Hưng Yên",
+          "parents": [
+            "TAND tỉnh Hưng Yên"
+          ]
+        },
+        {
+          "child": "TP. Hưng Yên",
+          "parents": [
+            "Công an TP. Hưng Yên"
+          ]
+        },
+        {
+          "child": "Thương",
+          "parents": [
+            "Mai Văn Thương"
+          ]
+        },
+        {
+          "child": "Thịnh",
+          "parents": [
+            "Mai Văn Thịnh"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "2",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "huyện Mỏ Cày Bắc",
+          "parents": [
+            "Công an huyện Mỏ Cày Bắc"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "3",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "TP. Biên Hoà",
+          "parents": [
+            "Công an TP. Biên Hoà"
+          ]
+        },
+        {
+          "child": "Nhật",
+          "parents": [
+            "Trần Phước Nhật"
+          ]
+        },
+        {
+          "child": "Đơ",
+          "parents": [
+            "Phạm Xuân Lê Đơ"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "4",
+      "n_entities": 14,
+      "nested_pairs": [
+        {
+          "child": "TP. Buôn Ma Thuột",
+          "parents": [
+            "Công an TP. Buôn Ma Thuột"
+          ]
+        },
+        {
+          "child": "tỉnh Đắk Lắk",
+          "parents": [
+            "Công an tỉnh Đắk Lắk"
+          ]
+        },
+        {
+          "child": "Hậu",
+          "parents": [
+            "Trịnh Thị Thi Hậu"
+          ]
+        },
+        {
+          "child": "Buôn Ma Thuột",
+          "parents": [
+            "TP. Buôn Ma Thuột",
+            "Công an TP. Buôn Ma Thuột"
+          ]
+        },
+        {
+          "child": "Hoàng",
+          "parents": [
+            "chung cư Hoàng Anh Gia Lai",
+            "Nguyễn Văn Hoàng",
+            "Hoàng A"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "5",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "quận Gò Vấp",
+          "parents": [
+            "Công an quận Gò Vấp"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "6",
+      "n_entities": 18,
+      "nested_pairs": [
+        {
+          "child": "huyện Tuần Giáo",
+          "parents": [
+            "Công an huyện Tuần Giáo"
+          ]
+        },
+        {
+          "child": "Mái",
+          "parents": [
+            "Cà Văn Mái"
+          ]
+        },
+        {
+          "child": "Quân",
+          "parents": [
+            "Cà Văn Quân"
+          ]
+        },
+        {
+          "child": "khu công nghiệp Vsip Hải Phòng",
+          "parents": [
+            "Công an khu công nghiệp Vsip Hải Phòng Công an huyện Thuỷ Nguyên"
+          ]
+        },
+        {
+          "child": "đồn",
+          "parents": [
+            "Đồn Công an KCN Vsip"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "7",
+      "n_entities": 24,
+      "nested_pairs": [
+        {
+          "child": "xã Nghi Thạch",
+          "parents": [
+            "Công an xã Nghi Thạch"
+          ]
+        },
+        {
+          "child": "huyện Nghi Lộc",
+          "parents": [
+            "Công an huyện Nghi Lộc"
+          ]
+        },
+        {
+          "child": "Tuấn",
+          "parents": [
+            "Trương Mạnh Tuấn"
+          ]
+        },
+        {
+          "child": "bệnh viện",
+          "parents": [
+            "bệnh viện Đa khoa Nghệ An",
+            "bệnh viện Hữu nghị Đa khoa Nghệ An"
+          ]
+        },
+        {
+          "child": "Đa khoa",
+          "parents": [
+            "bệnh viện Đa khoa Nghệ An",
+            "bệnh viện Hữu nghị Đa khoa Nghệ An"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "8",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "phòng Cảnh sát",
+          "parents": [
+            "phòng Cảnh sát điều tra tội phạm về ma tuý",
+            "phòng Cảnh sát hình sự"
+          ]
+        },
+        {
+          "child": "tỉnh Đắk Lắk",
+          "parents": [
+            "Công an tỉnh Đắk Lắk"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "9",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "Thắng",
+          "parents": [
+            "Võ Đức Thắng"
+          ]
+        },
+        {
+          "child": "Thy",
+          "parents": [
+            "Nguyễn Quỳnh Thy"
+          ]
+        },
+        {
+          "child": "quận Hải Châu",
+          "parents": [
+            "Công an quận Hải Châu"
+          ]
+        },
+        {
+          "child": "Quang Trung",
+          "parents": [
+            "đường Quang Trung"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "10",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "Chương Mỹ",
+          "parents": [
+            "Công an huyện Chương Mỹ",
+            "huyện Chương Mỹ"
+          ]
+        },
+        {
+          "child": "huyện Chương Mỹ",
+          "parents": [
+            "Công an huyện Chương Mỹ"
+          ]
+        },
+        {
+          "child": "Thịnh",
+          "parents": [
+            "Đặng Thị Vân Thịnh"
+          ]
+        },
+        {
+          "child": "Trình",
+          "parents": [
+            "Nguyễn Trọng Trình"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "11",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "tỉnh Bình Dương",
+          "parents": [
+            "Công an tỉnh Bình Dương"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "12",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "Cầu",
+          "parents": [
+            "Thân Cầu"
+          ]
+        },
+        {
+          "child": "Búp",
+          "parents": [
+            "Đỗ Búp"
+          ]
+        },
+        {
+          "child": "Bình",
+          "parents": [
+            "Ngô Hải Bình"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "13",
+      "n_entities": 15,
+      "nested_pairs": [
+        {
+          "child": "tỉnh Gia Lai",
+          "parents": [
+            "Công an tỉnh Gia Lai",
+            "bệnh viện Đa khoa tỉnh Gia Lai"
+          ]
+        },
+        {
+          "child": "Ph",
+          "parents": [
+            "Lê Đình Hữu Ph"
+          ]
+        },
+        {
+          "child": "Lắm",
+          "parents": [
+            "Đỗ Ngọc Lắm"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "14",
+      "n_entities": 19,
+      "nested_pairs": [
+        {
+          "child": "Nghĩa",
+          "parents": [
+            "Hoàng Đình Nghĩa"
+          ]
+        },
+        {
+          "child": "thị trấn Yên Thành",
+          "parents": [
+            "UBND thị trấn Yên Thành"
+          ]
+        },
+        {
+          "child": "Đoàn",
+          "parents": [
+            "Hồ Đình Đoàn"
+          ]
+        },
+        {
+          "child": "Hường",
+          "parents": [
+            "Nguyễn Thị Hường"
+          ]
+        }
+      ]
+    },
+    {
+      "guid": "15",
+      "n_entities": 11,
+      "nested_pairs": [
+        {
+          "child": "N.A",
+          "parents": [
+            "N.A."
+          ]
+        }
+      ]
+    }
+  ]
+}

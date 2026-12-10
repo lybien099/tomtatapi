@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tóm tắt văn bản · API Studio</title><meta name="description" content="Tóm tắt dữ liệu JSON bằng OpenAI, DeepSeek và Gemini."><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><div class="brand"><span class="logo">T</span><span>API Studio <small>TÓM TẮT VĂN BẢN</small></span></div><span class="local"><i></i> Chạy trên máy của bạn</span></header>
+<main>
+<div class="heading"><div><span class="eyebrow">KHÔNG GIAN LÀM VIỆC</span><h1>Từ văn bản đến bản tóm tắt.</h1><p>Chọn model, tải dữ liệu và prompt. Kết quả sẵn sàng dưới dạng JSON.</p></div><button id="sample" class="secondary">Dùng mẫu D50/D100</button></div>
+<div id="notice" class="notice" role="status" hidden></div>
+<div class="workspace">
+<section class="card config"><div class="section-title"><span class="step">01</span><h2>Kết nối model</h2></div>
+<label for="provider">Nhà cung cấp</label><select id="provider"><option value="openai">OpenAI</option><option value="deepseek">DeepSeek</option><option value="gemini">Gemini</option><option value="openrouter">OpenRouter</option></select>
+<div id="provider-status" class="privacy" role="status">Đang đọc cấu hình .env…</div>
+<label for="model">Model đã cấu hình</label><select id="model" disabled><option value="">Chưa có model để chọn</option></select>
+<p class="help">Danh sách model và API key được đọc từ file <code>.env</code>. Mỗi nhà cung cấp dùng key riêng cho các model của mình.</p>
+<button id="refresh-config" class="secondary full">Nạp lại cấu hình .env</button>
+<p class="help">Sau khi sửa và lưu .env, bấm nạp lại. Kiểm tra này xác nhận đã điền key; quyền dùng model được kiểm tra khi gọi API.</p>
+<div class="section-title below"><span class="step">02</span><h2>Dữ liệu & prompt</h2></div>
+<div class="uploads"><label class="upload" for="data-file"><span class="upload-icon">↑</span><strong>Data JSON / CSV</strong><span id="data-label">Chọn file văn bản</span><input id="data-file" type="file" accept=".json,.csv,application/json,text/csv"></label><label class="upload" for="prompt-file"><span class="upload-icon">↑</span><strong>Prompt JSON / CSV</strong><span id="prompt-label">Chọn file prompt</span><input id="prompt-file" type="file" accept=".json,.csv,application/json,text/csv"></label></div>
+<p class="help">CSV dữ liệu cần cột document; CSV prompt cần cột text và có thể kèm name. Lưu file ở dạng UTF-8.</p>
+<label for="field">Trường chứa văn bản</label><input id="field" value="document"><p class="help">Chèn văn bản bằng <code>{document}</code> hoặc <code>{VAN_BAN_NGUON}</code>.</p>
+<div><button id="choose-entities" class="secondary" type="button">Tải danh sách thực thể</button>
+<input id="entity-file" type="file" accept=".json,.csv,application/json,text/csv" hidden>
+<button id="clear-entities" class="secondary" type="button" hidden>Bỏ tệp</button></div>
+<p id="entity-label" class="help" aria-live="polite" hidden></p>
+<p class="help">Có thể tải tệp thực thể riêng hoặc dùng danh sách có sẵn trong tệp văn bản. Tệp riêng được ghép theo <code>guid</code> hoặc <code>id</code> và cung cấp <code>reference_entities</code>, ví dụ <code>["PTIT", "Hà Nội"]</code>. Với CSV, lưu mảng JSON trong một ô.</p>
+<button id="validate" class="secondary full">Kiểm tra dữ liệu</button>
+</section>
+<div class="right-column">
+<section class="card"><div class="section-title"><span class="step">03</span><h2>Kiểm tra & chạy</h2><span id="state" class="badge">Chưa chạy</span></div>
+<div class="stats"><div><strong id="doc-count">—</strong><span>Văn bản</span></div><div><strong id="prompt-count">—</strong><span>Prompt</span></div><div><strong id="request-count">—</strong><span>Lượt gọi dự kiến</span></div></div>
+<details id="preview"><summary>Xem dữ liệu & prompt đầu vào</summary><div id="preview-content" class="preview-content">Tải file và kiểm tra dữ liệu để xem trước.</div></details>
+<div class="run-actions"><button id="run" class="primary" disabled>▶ Chạy tóm tắt</button><button id="cancel" class="secondary" disabled>Dừng</button></div><p class="help">Bấm chạy sẽ gửi văn bản và prompt tới nhà cung cấp đã chọn. API có thể tính phí; retry có thể tăng số request.</p>
+<progress id="progress" value="0" max="1"></progress><div class="progress-label"><span id="progress-text">Sẵn sàng khi bạn tải dữ liệu</span><span id="progress-percent">0%</span></div>
+</section>
+<section class="card result-card"><div class="section-title"><span class="step">04</span><h2>Kết quả tóm tắt</h2><a id="download" class="download" hidden>Tải JSON ↓</a></div><div class="result-meta"><span id="success-count">0 thành công</span><span id="error-count">0 lỗi / chưa đầy đủ</span></div><div id="results" class="results"><div class="empty"><span>≡</span><h3>Bản tóm tắt sẽ xuất hiện tại đây</h3><p>Theo dõi từng kết quả khi API đang chạy.<br>Tiến trình được lưu sau mỗi lượt gọi.</p></div></div></section>
+</div></div>
+<footer>Mỗi lượt chạy dùng một model · File kết quả lưu trong <code>outputs_api</code> · Không cần notebook</footer>
+</main></body></html>

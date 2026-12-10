@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pandoc-word": {
+      "command": "uvx",
+      "args": [
+        "mcp-pandoc"
+      ]
+    }
+  }
+}

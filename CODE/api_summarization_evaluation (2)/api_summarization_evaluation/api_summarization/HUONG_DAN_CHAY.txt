@@ -1,0 +1,30 @@
+HUONG DAN CHAY LAN DAU TREN WINDOWS
+
+1. Cai Python 3.10 hoac moi hon neu may chua co Python.
+   Trang chinh thuc: https://www.python.org/downloads/windows/
+   Khi cai, chon Add Python to PATH.
+
+2. Giai nen ZIP ra mot thu muc tren may. Khong chay trong cua so xem ZIP.
+
+3. Mo file .env trong thu muc vua giai nen bang Notepad hoac VS Code.
+   Dien API key va ten model cua nha cung cap muon dung. Cac nha cung cap
+   chua dung co the de trong. Luu dung ten .env, khong phai .env.txt.
+
+4. Nhan dup start_web.cmd. Ung dung tu tao thu muc .venv va cai thu vien.
+   Lan dau can Internet va co the mat vai phut. Khong can notebook hay IDE.
+   Trinh duyet se tu mo. Giu cua so khoi dong mo trong khi su dung.
+
+5. Tren web: chon nha cung cap/model -> tai data JSON/CSV va prompt JSON/CSV
+   -> kiem tra du lieu -> chay tom tat -> tai JSON ket qua.
+
+6. Ket qua nam trong outputs_api. Nhan Dung tren web de dung luot chay;
+   Ctrl+C trong cua so khoi dong de tat ung dung.
+
+NHUNG LAN SAU: chi can nhan dup start_web.cmd.
+Neu thay doi .env, luu file roi bam Nap lai cau hinh .env tren web.
+Neu cong 8765 ban, ung dung se chon cong khac va tu mo dung dia chi.
+
+KHI GUI CHO NGUOI KHAC:
+Chay python share_zip.py de tao api_summarization_share.zip o thu muc cha.
+ZIP nay khong chua API key that, .venv, cache hoac ket qua chay cua ban.
+Nguoi nhan dien API key rieng vao .env. Khong nen nen nguyen thu muc dang dung.

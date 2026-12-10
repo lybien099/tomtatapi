@@ -1,0 +1,7 @@
+﻿model,prompt_name,n,ref_retained_exact_mean_pct,ref_retained_exact_sd_pct,ref_retained_norm_mean_pct,ref_retained_norm_sd_pct,threshold_pass_exact_n,threshold_pass_exact_pct,threshold_pass_norm_n,threshold_pass_norm_pct,mech_strict_pass_n,mech_strict_pass_pct,joint_strict_exact_n,joint_strict_exact_pct,joint_strict_norm_n,joint_strict_norm_pct,joint_tol10_norm_n,joint_tol10_norm_pct,posthoc_ner_entity_density_mean,posthoc_ner_entity_prec_src_mean,paren_mean,paren_ge_3_n
+Claude,D50,500,77.76,13.32,77.99,13.23,498,99.6,498,99.6,372,74.4,371,74.2,371,74.2,459,91.8,0.1361,0.9897,0.4,13
+Claude,D100,500,95.02,11.02,95.15,10.97,343,68.6,349,69.8,344,68.8,247,49.4,251,50.2,325,65.0,0.1782,0.9904,0.93,58
+DeepSeek,D50,500,83.36,13.1,83.53,13.05,497,99.4,497,99.4,490,98.0,487,97.4,487,97.4,497,99.4,0.1593,0.989,0.57,32
+DeepSeek,D100,500,95.75,12.59,96.0,12.41,381,76.2,391,78.2,487,97.4,370,74.0,380,76.0,391,78.2,0.2022,0.9775,1.3,92
+GPT,D50,500,85.24,13.0,85.48,12.84,497,99.4,497,99.4,20,4.0,20,4.0,20,4.0,50,10.0,0.1227,0.989,0.08,1
+GPT,D100,500,97.75,8.52,97.81,8.49,406,81.2,409,81.8,11,2.2,10,2.0,10,2.0,26,5.2,0.1427,0.9851,0.36,17

@@ -1,0 +1,5 @@
+{
+  "name": "pandoc-word",
+  "displayName": "Pandoc Word MCP",
+  "description": "Pandoc MCP server for processing documents in this workspace."
+}

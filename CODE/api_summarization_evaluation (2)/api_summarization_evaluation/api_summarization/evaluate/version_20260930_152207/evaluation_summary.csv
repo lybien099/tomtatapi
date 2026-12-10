@@ -1,0 +1,5 @@
+﻿Prompt,Số mẫu đánh giá,ROUGE-1 (F1),ROUGE-2 (F1),ROUGE-L (F1),BLEU,BERTScore-F1
+basic_summary,20,48.65,22.17,28.26,5.27,85.65
+chain_of_density,20,44.2,21.13,26.32,4.83,84.84
+factcore_v2,20,46.16,22.17,28.31,5.97,85.31
+lost_in_middle,20,47.16,22.36,28.14,5.88,85.67

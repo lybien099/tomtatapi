@@ -1,0 +1,12 @@
+{
+  "prompts": [
+    {
+      "name": "ngan_gon",
+      "text": "Tóm tắt văn bản sau bằng tiếng Việt trong 2–3 câu, giữ các ý chính và không thêm thông tin ngoài văn bản:\n\n{document}"
+    },
+    {
+      "name": "gach_dau_dong",
+      "text": "Tóm tắt văn bản sau thành tối đa 3 gạch đầu dòng bằng tiếng Việt. Giữ các lợi ích, hạn chế và lưu ý quan trọng; không suy diễn:\n\n{document}"
+    }
+  ]
+}

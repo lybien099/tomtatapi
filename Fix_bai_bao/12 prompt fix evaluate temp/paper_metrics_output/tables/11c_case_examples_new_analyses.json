@@ -1,0 +1,446 @@
+{
+  "p1_vs_d_high_entity_examples": [
+    {
+      "guid": "141",
+      "n_ref_entities": 39,
+      "src_wc": 808,
+      "models": {
+        "Claude": {
+          "O1": {
+            "word_count": 104,
+            "ref_pct_norm": 35.9,
+            "slor": 4.399,
+            "semicolon_count": 0,
+            "paren_count": 0,
+            "summary": "Tin tổng hợp ba vụ việc hình sự ngày 27/12. Công an quận 7, TP. HCM củng cố hồ sơ xử lý Nguyễn Thị Thuý Hằng về hành vi môi giới mại dâm. Công an TP. Vinh tạm giữ nhóm cho vay nặng lãi do Nguyễn Văn Vương cầm đầu, nhóm này ném chất bẩn năm lần vào nhà anh Nguyễn Văn L. nhằm ép trả nợ thay. TAND Cấp cao TP. HCM xét xử phúc thẩm Thạch Sươl về tội hiếp dâm bé gái 4 tuổi, giảm án từ 18 năm tù xuống 16 năm tù do bị cáo thành khẩn khai báo."
+          },
+          "P1_CoD": {
+            "word_count": 126,
+            "ref_pct_norm": 43.59,
+            "slor": 4.47,
+            "semicolon_count": 1,
+            "paren_count": 2,
+            "summary": "Ngày 27/12, Công an quận 7 (TP. HCM) củng cố hồ sơ xử lý Nguyễn Thị Thuý Hằng (SN 1990, quê Tiền Giang) về hành vi môi giới mại dâm; Hằng điều 3 gái bán dâm đến khách sạn Amura, phường Phú Mỹ, bị bắt, hai người dương tính ma tuý. Cùng ngày, Công an TP. Vinh bắt nhóm Nguyễn Văn Vương cầm đầu, cho vay nặng lãi và 5 lần ném chất bẩn vào nhà con nợ, nhằm ép trả nợ thay. Tại Sóc Trăng, TAND Cấp cao TP. HCM phúc thẩm, giảm án Thạch Sươl từ 18 xuống 16 năm tù về tội hiếp dâm bé gái 4 tuổi, do bị cáo thành khẩn khai báo và gia đình bị hại xin giảm nhẹ."
+          },
+          "D50": {
+            "word_count": 101,
+            "ref_pct_norm": 71.79,
+            "slor": 4.581,
+            "semicolon_count": 0,
+            "paren_count": 4,
+            "summary": "Công an quận 7 (TP. HCM) đang xử lý Nguyễn Thị Thuý Hằng (tỉnh Tiền Giang) về hành vi môi giới mại dâm tại khách sạn Amura, phường Phú Mỹ. Công an TP. Vinh bắt nhóm Nguyễn Văn Vương, Hoàng Tuấn Dũng, Nguyễn Văn Ngọc (xã Hưng Tây, huyện Hưng Nguyên) và Nguyễn Văn Thắng (huyện Nam Đàn), tỉnh Nghệ An, vì ném chất bẩn vào nhà một con nợ ở phường Hưng Bình, TP. Vinh. TAND Cấp cao xét xử phúc thẩm bị cáo Thạch Sươl ở huyện Cù Lao Dung, tỉnh Sóc Trăng, giảm án xuống 16 năm tù."
+          },
+          "D100": {
+            "word_count": 101,
+            "ref_pct_norm": 56.41,
+            "slor": 3.849,
+            "semicolon_count": 1,
+            "paren_count": 0,
+            "summary": "Công an quận 7 đang xử lý Nguyễn Thị Thuý Hằng về hành vi môi giới mại dâm; Hằng điều gái bán dâm đến khách sạn Amura, phường Phú Mỹ, quận 7, thu hoa hồng. Công an TP. Vinh bắt nhóm Nguyễn Văn Vương, Hoàng Tuấn Dũng, Nguyễn Văn Ngọc và Nguyễn Văn Thắng, tỉnh Nghệ An, vì ném chất bẩn vào nhà anh Nguyễn Văn L. năm lần để đòi nợ. TAND Cấp cao giảm án Thạch Sươl từ 18 xuống 16 năm tù trong vụ hiếp dâm bé T.T. H.T. Tin đăng trên báo điện tử Người Đưa Tin."
+          }
+        },
+        "DeepSeek": {
+          "O1": {
+            "word_count": 200,
+            "ref_pct_norm": 43.59,
+            "slor": 4.511,
+            "semicolon_count": 2,
+            "paren_count": 1,
+            "summary": "Công an quận 7, TP. HCM đang củng cố hồ sơ xử lý Nguyễn Thị Thuý Hằng (SN 1990, quê Tiền Giang) về hành vi môi giới mại dâm. Từ Tiền Giang lên TP. HCM làm việc tại quán bar ở quận 5, Hằng sa ngã, quen nhiều thành phần và nhập đường dây chăn dắt gái, môi giới tiếp viên bán dâm để thu hoa hồng. Ngày 25/12, Hằng điều ba gái bán dâm đến khách sạn Amura, quận 7, giá 3 triệu, 2,5 triệu và 2 triệu đồng mỗi lần; Hằng lấy chênh lệch và thêm 20% của gái bán dâm. Công an bắt giữ, xác định hai người dương tính ma tuý. Tại TP. Vinh, Công an bắt Nguyễn Văn Vương cùng đồng phạm để điều tra hành vi gây rối trật tự công cộng; nhóm năm lần ném chất bẩn vào nhà anh Nguyễn Văn L. ở phường Hưng Bình để ép trả nợ thay, bị bắt khi sử dụng ma tuý tập thể. Tại Sóc Trăng, TAND Cấp cao tại TP. HCM xét xử phúc thẩm Thạch Sươl, giảm án từ 18 năm xuống 16 năm tù về tội hiếp dâm người dưới 16 tuổi."
+          },
+          "P1_CoD": {
+            "word_count": 100,
+            "ref_pct_norm": 41.03,
+            "slor": 4.126,
+            "semicolon_count": 1,
+            "paren_count": 2,
+            "summary": "Ngày 27/12, Công an quận 7, TP.HCM xử lý Nguyễn Thị Thuý Hằng (SN 1990, Tiền Giang) về môi giới mại dâm; Hằng điều 3 gái đến khách sạn Amura, quận 7, giá 2-3 triệu đồng/lần, thu chênh lệch và 20%, bị bắt, 2 người dương tính ma tuý. Công an TP.Vinh bắt Nguyễn Văn Vương cùng đồng phạm cho vay nặng lãi, 5 lần ném chất bẩn vào nhà anh L. đòi nợ. TAND Cấp cao tại TP.HCM giảm án Thạch Sươl (59 tuổi, Sóc Trăng) từ 18 xuống 16 năm tù tội hiếp dâm bé gái 4 tuổi."
+          },
+          "D50": {
+            "word_count": 105,
+            "ref_pct_norm": 61.54,
+            "slor": 4.034,
+            "semicolon_count": 0,
+            "paren_count": 4,
+            "summary": "Công an quận 7, TP. HCM xử lý Nguyễn Thị Thuý Hằng (Tiền Giang) về môi giới mại dâm. Hằng làm ở đường Hùng Vương, quận 5, rồi môi giới. Hằng điều gái bán dâm đến khách sạn Amura, phường Phú Mỹ, quận 7. Công an TP. Vinh bắt nhóm cho vay nặng lãi Nguyễn Văn Vương, Hoàng Tuấn Dũng, Nguyễn Văn Ngọc (Hưng Tây, Hưng Nguyên, Nghệ An) và Nguyễn Văn Thắng (Nam Giang, Nam Đàn). TAND Cấp cao xử phúc thẩm Thạch Sươl tại Sóc Trăng (Võ Thành Văn, Cù Lao Dung) tội hiếp dâm, giảm án. Nguồn: Người Đưa Tin, Mộc Miên."
+          },
+          "D100": {
+            "word_count": 105,
+            "ref_pct_norm": 48.72,
+            "slor": 4.666,
+            "semicolon_count": 3,
+            "paren_count": 3,
+            "summary": "Ngày 27/12, Công an quận 7, TP. HCM xử lý Nguyễn Thị Thuý Hằng (Hằng, tỉnh Tiền Giang) về môi giới mại dâm; Hằng làm quán bar đường Hùng Vương, quận 5. Tại khách sạn Amura, phường Phú Mỹ, quận 7, Hằng điều Nguyễn Thị Thu Th., Phan Thị H., Nguyễn Thị L. bán dâm. Công-an-TP.-Vinh bắt Nguyễn-Văn-Vương (Vương), Hoàng-Tuấn-Dũng, Nguyễn-Văn-Ngọc, Nguyễn-Văn-Thắng, trú xã-Hưng-Tây, huyện-Hưng-Nguyên, tỉnh-Nghệ-An; Nam-Giang, huyện-Nam-Đàn, tỉnh-Nghệ-An; vì ném chất bẩn vào nhà Nguyễn-Văn-L. ở phường-Hưng-Bình, TP.-Vinh. TAND-Cấp-cao xử phúc thẩm Thạch-Sươl (Sươl, ngụ ấp-Võ-Thành-Văn, huyện-Cù-Lao-Dung, tỉnh-Sóc-Trăng), giảm án hiếp dâm bé T.T.-H.T. từ 18 xuống 16 năm tù. Báo-điện-tử-Người-Đưa-Tin, Mộc-Miên tổng hợp."
+          }
+        },
+        "GPT": {
+          "O1": {
+            "word_count": 105,
+            "ref_pct_norm": 20.51,
+            "slor": 4.779,
+            "semicolon_count": 1,
+            "paren_count": 0,
+            "summary": "Ba vụ án. Tại TP.HCM, Công an quận 7 củng cố hồ sơ xử lý Nguyễn Thị Thuý Hằng về môi giới mại dâm. Hằng môi giới ba phụ nữ bán dâm, hưởng hoa hồng; hai người dương tính với ma túy. Ở Nghệ An, công an bắt nhóm bốn người cho vay nặng lãi, bị cáo buộc năm lần ném chất bẩn vào nhà con nợ để ép người này trả nợ thay thân nhân. Tại Sóc Trăng, tòa phúc thẩm giảm án Thạch Sươl từ 18 xuống 16 năm tù về tội hiếp dâm người dưới 16 tuổi do tình tiết giảm nhẹ."
+          },
+          "P1_CoD": {
+            "word_count": 134,
+            "ref_pct_norm": 23.08,
+            "slor": 4.543,
+            "semicolon_count": 2,
+            "paren_count": 1,
+            "summary": "Ngày 27/12, Công an quận 7 củng cố hồ sơ xử lý Nguyễn Thị Thuý Hằng (SN 1990, Tiền Giang) về môi giới mại dâm: ngày 25/12, Hằng đưa ba phụ nữ đến khách sạn Amura bán dâm với giá 2–3 triệu đồng/lượt, hưởng tiền chênh lệch và 20% hoa hồng; hai người dương tính với ma túy. Tại Nghệ An, bốn người bị điều tra gây rối trật tự công cộng sau năm lần ném chất bẩn vào nhà con nợ để ép trả khoản vay của người thân; nhóm bị bắt khi sử dụng ma túy. Ở Sóc Trăng, Thạch Sươl bị giảm án hiếp dâm bé gái 4 tuổi từ 18 xuống 16 năm tù sau khi gia đình nạn nhân xin giảm nhẹ và bị cáo thành khẩn khai báo."
+          },
+          "D50": {
+            "word_count": 118,
+            "ref_pct_norm": 69.23,
+            "slor": 4.085,
+            "semicolon_count": 1,
+            "paren_count": 0,
+            "summary": "Công an quận 7, TP. HCM, củng cố hồ sơ xử lý Nguyễn Thị Thuý Hằng, quê Tiền Giang, về môi giới mại dâm. Hằng từng làm tại quán bar đường Hùng Vương, quận 5, rồi điều ba phụ nữ đến khách sạn Amura, phường Phú Mỹ, quận 7; hai người dương tính với ma túy. Công an TP. Vinh bắt Nguyễn Văn Vương, Hoàng Tuấn Dũng, Nguyễn Văn Ngọc ở xã Hưng Tây, huyện Hưng Nguyên, tỉnh Nghệ An, cùng Nguyễn Văn Thắng ở Nam Giang, huyện Nam Đàn, do nhóm này ném chất bẩn đòi nợ. TAND Cấp cao giảm án Thạch Sươl từ 18 xuống 16 năm tù vì hiếp dâm bé gái 4 tuổi."
+          },
+          "D100": {
+            "word_count": 196,
+            "ref_pct_norm": 100.0,
+            "slor": 4.34,
+            "semicolon_count": 2,
+            "paren_count": 0,
+            "summary": "Công an quận 7, TP. HCM củng cố hồ sơ xử lý Nguyễn Thị Thuý Hằng, quê tỉnh Tiền Giang. Từ Tiền Giang lên TP. HCM, Hằng làm ở đường Hùng Vương, quận 5, rồi môi giới mại dâm. Ngày 25/12, Hằng đưa Nguyễn Thị Thu Th., Phan Thị H. và Nguyễn Thị L. đến khách sạn Amura, phường Phú Mỹ, quận 7; công an bắt giữ, xác định Phan Thị H. và Nguyễn Thị L. dương tính ma túy. Công an TP. Vinh bắt Nguyễn Văn Vương, Hoàng Tuấn Dũng, Nguyễn Văn Ngọc ở xã Hưng Tây, huyện Hưng Nguyên, tỉnh Nghệ An, và Nguyễn Văn Thắng ở Nam Giang, huyện Nam Đàn, tỉnh Nghệ An. Vương cầm đầu nhóm cho vay nặng lãi, ném chất bẩn năm lần vào nhà người ở phường Hưng Bình, TP. Vinh. Tại tỉnh Sóc Trăng, TAND Cấp cao xét xử Thạch Sươl, ở ấp Võ Thành Văn, huyện Cù Lao Dung, về tội hiếp dâm người dưới 16 tuổi. Bé T.T. H.T. là nạn nhân; Sươl được giảm án từ 18 xuống 16 năm tù. Báo điện tử Người Đưa Tin đăng tin tổng hợp của Mộc Miên."
+          }
+        }
+      }
+    },
+    {
+      "guid": "231",
+      "n_ref_entities": 43,
+      "src_wc": 906,
+      "models": {
+        "Claude": {
+          "O1": {
+            "word_count": 104,
+            "ref_pct_norm": 18.6,
+            "slor": 4.413,
+            "semicolon_count": 0,
+            "paren_count": 1,
+            "summary": "Bản tin tổng hợp nhiều vụ việc an ninh hình sự gần đây. Tại Krông Năng (Đắk Lắk), công an khám nghiệm thi thể ông Thẩm Văn Đ., nguyên nhân nghi do nổ mìn và đang được làm rõ. Trên sông Đồng Nai, công an nổ súng chỉ thiên bắt giữ 5 người vận hành tàu hút cát trái phép. Tại Vĩnh Phúc, hỗn chiến ở xã Vĩnh Thịnh khiến ít nhất 2 người thương vong, công an đang điều tra. Tại Thái Bình, công an ra lệnh bắt khẩn cấp Nguyễn Duy Đạt để điều tra hành vi cố ý gây thương tích."
+          },
+          "P1_CoD": {
+            "word_count": 131,
+            "ref_pct_norm": 32.56,
+            "slor": 4.503,
+            "semicolon_count": 0,
+            "paren_count": 1,
+            "summary": "Ngày 19/11, công an huyện Krông Năng (Đắk Lắk) khám nghiệm hiện trường vụ phát hiện thi thể ông Thẩm Văn Đ. tại thôn Bình Minh, xã Phú Xuân, sau tiếng nổ lớn khoảng 10h30, nghi do nổ mìn. Rạng sáng 19/11, công an truy bắt 5 người vận hành 2 tàu hút cát trái phép trên sông Đồng Nai, phường Bửu Long, TP. Biên Hoà, sau khi nổ súng chỉ thiên. Ở Vĩnh Phúc, khoảng 23h ngày 18/11, một đối tượng trên ô tô nổ súng vào đám đông hơn 20 người tại xã Vĩnh Thịnh, khiến ít nhất 2 người thương vong. Tại Thái Bình, Nguyễn Duy Đạt bị bắt khẩn cấp sau khi đâm 2 công an CSGT đang xử lý tai nạn giao thông ở Đông Hưng."
+          },
+          "D50": {
+            "word_count": 119,
+            "ref_pct_norm": 58.14,
+            "slor": 4.447,
+            "semicolon_count": 1,
+            "paren_count": 2,
+            "summary": "Bản tin ghi nhận nhiều vụ việc an ninh xảy ra ngày 18 và 19/11. Tại Đắk Lắk, Công an huyện Krông Năng đang làm rõ cái chết của Thẩm Văn Đ. ở xóm 1, thôn Bình Minh, xã Phú Xuân, huyện Krông Năng, nghi do nổ mìn. Trên sông Đồng Nai, công an bắt nhóm khai thác cát trái phép tại phường Bửu Long, TP. Biên Hoà. Tại Thái Bình, Công an huyện Đông Hưng bắt khẩn cấp Nguyễn Duy Đạt, nghi đâm hai cán bộ CSGT là Phạm Huy Hà và Hà Đức Tài trên QL10, thôn Trung, xã Đông Sơn; Nguyễn Thế Duy (xã Đông Cường) và Tô Thế Hải (xã Đông Hoàng) đến gây rối."
+          },
+          "D100": {
+            "word_count": 104,
+            "ref_pct_norm": 48.84,
+            "slor": 4.721,
+            "semicolon_count": 0,
+            "paren_count": 0,
+            "summary": "Tại Đắk Lắk, Công an huyện Krông Năng điều tra cái chết của ông Thẩm Văn Đ. ở thôn Bình Minh, xã Phú Xuân, huyện Krông Năng, nghi do nổ mìn. Trên sông Đồng Nai, công an bắt nhóm hút cát trái phép tại phường Bửu Long, TP. Biên Hoà. Tại Vĩnh Phúc, Công an tỉnh Vĩnh Phúc cùng Công an huyện Vĩnh Tường truy bắt nhóm gây hỗn chiến ở xã Vĩnh Thịnh. Tại Thái Bình, Công an huyện Đông Hưng bắt khẩn cấp Nguyễn Duy Đạt để điều tra hành vi cố ý gây thương tích tại thôn Trung, xã Đông Sơn."
+          }
+        },
+        "DeepSeek": {
+          "O1": {
+            "word_count": 151,
+            "ref_pct_norm": 27.91,
+            "slor": 4.667,
+            "semicolon_count": 1,
+            "paren_count": 3,
+            "summary": "Trưa 19/11, tại thôn Bình Minh, xã Phú Xuân, huyện Krông Năng (Đắk Lắk), người dân nghe tiếng nổ lớn và phát hiện thi thể không nguyên vẹn của ông Thẩm Văn Đ.; công an đang khám nghiệm hiện trường, lấy lời khai để làm rõ nguyên nhân nghi do nổ mìn. Rạng sáng cùng ngày, trên sông Đồng Nai, công an phát hiện 5 người vận hành 2 tàu hút cát trái phép, truy đuổi, nổ súng bắn chỉ thiên và bắt giữ. Tối 18/11, tại xã Vĩnh Thịnh (Vĩnh Phúc), nhóm hơn 20 người hỗn chiến, một ô tô lao tới và một đối tượng dùng súng bắn vào đám đông khiến ít nhất 2 người thương vong. Cùng tối, tại huyện Đông Hưng (Thái Bình), khi công an xử lý tai nạn giao thông, Nguyễn Duy Đạt đâm trọng thương hai công an và bị bắt khẩn cấp."
+          },
+          "P1_CoD": {
+            "word_count": 100,
+            "ref_pct_norm": 23.26,
+            "slor": 4.545,
+            "semicolon_count": 1,
+            "paren_count": 3,
+            "summary": "Trưa 19/11, tại Krông Năng (Đắk Lắk), sau tiếng nổ lớn, phát hiện thi thể không nguyên vẹn ông Thẩm Văn Đ., nghi nổ mìn. Rạng sáng 19/11, công an nổ súng bắt 5 người dùng 2 tàu hút cát trái phép trên sông Đồng Nai. Đêm 18/11, tại Vĩnh Thịnh (Vĩnh Phúc), hơn 20 đối tượng hỗn chiến; một người trên ô tô bắn nhiều phát, ít nhất 2 người thương vong. Tối 18/11, tại Đông Hưng (Thái Bình), Nguyễn Duy Đạt bị bắt khẩn cấp vì đâm trọng thương hai công an Phạm Huy Hà, Hà Đức Tài."
+          },
+          "D50": {
+            "word_count": 105,
+            "ref_pct_norm": 58.14,
+            "slor": 4.581,
+            "semicolon_count": 1,
+            "paren_count": 3,
+            "summary": "Công an huyện Krông Năng (Đắk Lắk) điều tra Thẩm Văn Đ. (xóm 1, thị trấn Krông Năng) tử vong ở thôn Bình Minh, xã Phú Xuân, huyện Krông Năng. Trên sông Đồng Nai, công an bắt người hút cát ở phường Bửu Long, TP. Biên Hoà, về thị xã Dĩ An (Bình Dương); nhóm khai chở cát về miền Tây. Tại Vĩnh Phúc, Phòng Cảnh sát hình sự Công an tỉnh Vĩnh Phúc phối hợp Công an huyện Vĩnh Tường điều tra vụ nổ súng ở xã Vĩnh Thịnh, huyện Vĩnh Tường. Tại Thái Bình, Công an huyện Đông Hưng bắt Nguyễn Duy Đạt."
+          },
+          "D100": {
+            "word_count": 95,
+            "ref_pct_norm": 6.98,
+            "slor": 5.173,
+            "semicolon_count": 5,
+            "paren_count": 0,
+            "summary": "Trưa ngày 19/11, Công-an-huyện-Krông-Năng, Đắk-Lắk khám-nghiệm vụ nổ tại thôn-Bình-Minh, xã-Phú-Xuân, huyện-Krông-Năng; nạn nhân Thẩm-Văn-Đ., xóm-1, thị-trấn-Krông-Năng. Công-an tuần tra sông-Đồng-Nai, phường-Bửu-Long, TP.-Biên-Hoà, bắt 5 người hút cát trái phép chạy về thị-xã-Dĩ-An, Bình-Dương; họ khai chở cát về miền-Tây. Phòng-Cảnh-sát-hình-sự, Công-an-tỉnh-Vĩnh-Phúc, Công-an-huyện-Vĩnh-Tường điều tra vụ nổ súng ở xã-Vĩnh-Thịnh, huyện-Vĩnh-Tường, Vĩnh-Phúc; Nguyễn-Văn-Trường, UBND-xã-Vĩnh-Thịnh, nói vụ việc tại Môn-Trì, thôn-Môn-Trì. Công-an-huyện-Đông-Hưng, Thái-Bình bắt Nguyễn-Duy-Đạt, xã-Đông-Cường, huyện-Đông-Hưng, vì đâm Phạm-Huy-Hà, Hà-Đức-Tài, Lê-Khắc-Khương khi xử lý tai nạn QL10, thôn-Trung, xã-Đông-Sơn; Công-an-xã-Đông-Sơn phối hợp. Nguyễn-Thế-Duy, Tô-Thế-Hải, xã-Đông-Hoàng, gây rối; Đạt đâm Tài, Hà. Báo-điện-tử-Người-Đưa-Tin, Mộc-Miên tổng hợp."
+          }
+        },
+        "GPT": {
+          "O1": {
+            "word_count": 105,
+            "ref_pct_norm": 16.28,
+            "slor": 3.929,
+            "semicolon_count": 3,
+            "paren_count": 0,
+            "summary": "Ở Krông Năng, sau tiếng nổ lớn, người dân phát hiện thi thể ông Thẩm Văn Đ.; công an điều tra nguyên nhân, nghi do nổ mìn. Trên sông Đồng Nai, công an bắt năm người hút cát trái phép bằng hai tàu sau truy đuổi, bắn chỉ thiên; họ khai chở cát về miền Tây tiêu thụ. Ở Vĩnh Phúc, người trên ô tô bắn vào nhóm hỗn chiến, làm ít nhất hai người thương vong; công an truy bắt. Tại Thái Bình, Nguyễn Duy Đạt bị bắt khẩn cấp vì dùng dao đâm trọng thương hai công an tại hiện trường tai nạn."
+          },
+          "P1_CoD": {
+            "word_count": 119,
+            "ref_pct_norm": 18.6,
+            "slor": 4.194,
+            "semicolon_count": 3,
+            "paren_count": 3,
+            "summary": "Ngày 19/11, tại Krông Năng (Đắk Lắk), ông Thẩm Văn Đ. tử vong, thi thể không nguyên vẹn sau tiếng nổ lúc khoảng 10h30; công an điều tra, nghi nổ mìn. Rạng sáng cùng ngày trên sông Đồng Nai, công an nổ súng chỉ thiên, bắt 5 người hút cát trái phép bằng 2 tàu; nhóm khai chở cát về miền Tây. Đêm 18/11 ở Vĩnh Tường (Vĩnh Phúc), nhóm hơn 20 người hỗn chiến, một người trên ô tô nổ súng, khiến ít nhất 2 người thương vong; công an truy bắt. Tại Đông Hưng (Thái Bình), Nguyễn Duy Đạt bị bắt khẩn cấp vì dùng dao đâm trọng thương hai công an đang xử lý tai nạn."
+          },
+          "D50": {
+            "word_count": 128,
+            "ref_pct_norm": 55.81,
+            "slor": 4.109,
+            "semicolon_count": 2,
+            "paren_count": 0,
+            "summary": "Ở Đắk Lắk, Công an huyện Krông Năng điều tra vụ người đàn ông tử vong nghi do nổ mìn sau tiếng nổ tại thôn Bình Minh, xã Phú Xuân, huyện Krông Năng. Nạn nhân Thẩm Văn Đ. trú ở xóm 1, thôn Bình Minh, thị trấn Krông Năng. Trên sông Đồng Nai, tại phường Bửu Long, TP. Biên Hoà, công an bắt năm người hút cát trái phép sau khi truy đuổi về hướng thị xã Dĩ An, Bình Dương; nhóm khai chở cát về miền Tây. Ở Thái Bình, Nguyễn Duy Đạt, trú xã Đông Cường, huyện Đông Hưng, bị bắt khẩn cấp sau khi đâm hai công an tại hiện trường tai nạn trên QL10, thôn Trung, xã Đông Sơn; Hà Đức Tài bị thương."
+          },
+          "D100": {
+            "word_count": 142,
+            "ref_pct_norm": 6.98,
+            "slor": 5.949,
+            "semicolon_count": 4,
+            "paren_count": 0,
+            "summary": "Ngày 19/11, Công_an_huyện_Krông_Năng ở Đắk_Lắk điều tra vụ nổ tại thôn_Bình_Minh, xã_Phú_Xuân, huyện_Krông_Năng, khiến Thẩm_Văn tử vong; nạn nhân ở xóm_1, thôn_Bình_Minh, thị_trấn_Krông_Năng. Trên sông_Đồng_Nai, công an bắt năm người hút cát trái phép gần phường_Bửu_Long, TP._Biên_Hoà; nhóm chạy về thị_xã_Dĩ_An, Bình_Dương, khai chở cát về miền_Tây. Ở Vĩnh_Phúc, Phòng_Cảnh_sát_hình_sự và Công_an_tỉnh_Vĩnh_Phúc phối hợp Công_an_huyện_Vĩnh_Tường điều tra vụ nổ súng tại xã_Vĩnh_Thịnh, huyện_Vĩnh_Tường. Nguyễn_Văn_Trường, Phó Chủ tịch UBND_xã_Vĩnh_Thịnh, cho biết vụ việc xảy ra tại ngã tư Môn_Trì, thôn_Môn_Trì. Tại Thái_Bình, Công_an_huyện_Đông_Hưng bắt Nguyễn_Duy_Đạt, ở xã_Đông_Cường, huyện_Đông_Hưng, sau vụ hai công an bị đâm khi xử lý tai nạn trên đường tránh QL10, thôn_Trung, xã_Đông_Sơn. Phạm_Huy_Hà, Hà_Đức_Tài và Lê_Khắc_Khương làm nhiệm vụ; Công_an_xã_Đông_Sơn được đề nghị phối hợp. Đạt cùng Nguyễn_Thế_Duy, ở xã_Đông_Cường, và Tô_Thế_Hải, ở xã_Đông_Hoàng, đến gây rối; Đạt đâm Tài và Hà. Báo_điện_tử_Người_Đưa_Tin đăng tin tổng hợp của Mộc_Miên."
+          }
+        }
+      }
+    }
+  ],
+  "p3_vs_p2_long_article_examples": [
+    {
+      "guid": "374",
+      "title": "Vụ khởi tố nhiều lãnh đạo DongA Bank: Vì sao VKSND Tối cao trả hồ sơ về bộ Công an?",
+      "src_wc": 915,
+      "mid_first_entities": [
+        "PNJ",
+        "Nguyễn Hồng Ánh",
+        "Công an TP. HCM"
+      ],
+      "mid_source_excerpt": "xác định đúng tội danh của các bị can, cũng như làm rõ hành vi của một số đối tượng liên quan đến vụ xảy ra tại ngân hàng này, nếu đủ cơ sở thì xử lý hình sự. Theo nội dung vụ án, DongA Bank có vốn điều lệ là 5.000 tỷ đồng. Trong đó nhóm cổ đông do ông Trần Phương Bình đại diện nắm giữ 10,25% vốn điều lệ và nhóm cổ đông PNJ (do vợ ông Bình làm chủ tịch HĐQT) nắm giữ 7,7% vốn điều lệ ngân hàng. Trong thời gian giữ các chức vụ cao tại DongA Bank, bị can Bình đã tổ chức, chỉ đạo các hoạt động ngân quỹ và đầu tư",
+      "models": {
+        "Claude": {
+          "P2_FactCore": {
+            "word_count": 99,
+            "lead_exc": 40.48,
+            "mid_exc": 50.0,
+            "tail_exc": 9.52,
+            "mid_first_ent_ret": 0.0,
+            "slor": 5.157,
+            "semicolon_count": 2,
+            "summary": "Ngày 31/7, VKSND Tối cao trả hồ sơ vụ án DongA Bank cho Bộ Công an điều tra lại, làm rõ tội danh bị can và hành vi một số đối tượng liên quan. Trước đó, 21 bị can bị đề nghị truy tố; riêng ông Trần Phương Bình và bà Nguyễn Thị Kim Xuyến bị đề nghị khởi tố về hai tội danh. Theo nội dung vụ án, ông Bình gây thiệt hại hơn 3.405 tỷ đồng cho DongA Bank; đến 31/12/2015, ngân hàng lỗ luỹ kế 31.076 tỷ đồng, vốn chủ sở hữu âm 25.451 tỷ đồng."
+          },
+          "P3_LostInMiddle": {
+            "word_count": 98,
+            "lead_exc": 60.42,
+            "mid_exc": 29.17,
+            "tail_exc": 10.42,
+            "mid_first_ent_ret": 0.0,
+            "slor": 5.324,
+            "semicolon_count": 0,
+            "summary": "VKSND Tối cao trả hồ sơ vụ án DongA Bank để Bộ Công an điều tra lại, làm rõ tội danh. Ông Trần Phương Bình và bà Nguyễn Thị Kim Xuyến, trong 21 bị can, bị đề nghị khởi tố về tội Cố ý làm trái quy định của Nhà nước về quản lý kinh tế và Lạm dụng tín nhiệm chiếm đoạt tài sản. Ông Bình gây thiệt hại hơn 3.405 tỷ đồng, là nguyên nhân chính khiến DongA Bank lỗ luỹ kế 31.076 tỷ đồng tại 31/12/2015. Bà Xuyến đồng phạm chiếm đoạt 467 tỷ đồng."
+          },
+          "Baseline": {
+            "word_count": 618,
+            "lead_exc": 21.23,
+            "mid_exc": 48.29,
+            "tail_exc": 30.48,
+            "mid_first_ent_ret": 100.0,
+            "slor": 5.524,
+            "semicolon_count": 2,
+            "summary": "Ngày 31/7, theo nguồn tin của báo Người Đưa Tin, Viện kiểm sát nhân dân Tối cao đã trả toàn bộ hồ sơ vụ án tại Ngân hàng TMCP Đông Á (DongA Bank) cho Cơ quan Cảnh sát điều tra Bộ Công an để điều tra lại. Vụ án liên quan đến hai tội danh: cố ý làm trái quy định của Nhà nước về quản lý kinh tế gây hậu quả nghiêm trọng và lạm dụng tín nhiệm chiếm đoạt tài sản. Trước đó, cơ quan điều tra đã kết luận và đề nghị truy tố 21 bị can, là lãnh đạo và nhân viên nguyên thuộc ngân hàng. Trong đó, ông Trần Phương Bình và bà Nguyễn Thị Kim Xuyến bị đề nghị khởi tố cả hai tội danh, còn 19 bị can khác bị đề nghị truy tố tội cố ý làm trái quy định. Sau khi nghiên cứu hồ sơ, Viện kiểm sát yêu cầu điều tra, làm rõ để xác định đúng tội danh và xem xét hành vi của một số đối tượng liên quan, nếu đủ căn cứ thì xử lý hình sự.\n\nTheo nội dung vụ án, DongA Bank có vốn điều lệ 5.000 tỷ đồng, trong đó nhóm cổ đông do ông Bình đại diện nắm 10,25% và nhóm cổ đông PNJ, do vợ ông Bình làm chủ tịch Hội đồng quản trị, nắm 7,7%. Trong thời gian giữ các chức vụ cao tại ngân hàng, ông Bình bị cho là đã chỉ đạo hoạt động ngân quỹ và đầu tư, lạm dụng tín nhiệm chiếm đoạt tài sản, gây thiệt hại hơn 3.405 tỷ đồng. Các hành vi cụ thể gồm mua hơn 74.000 cổ phần DongA Bank với 1.160 tỷ đồng, chi lãi ngoài 437 tỷ đồng và 650 lượng vàng, cùng hơn 24 triệu USD và hơn 15.000 lượng vàng trong hoạt động kinh doanh ngoại hối và vàng tài khoản trái phép. Ngoài ra, ông Bình dùng gần 65 tỷ đồng để tất toán khoản vay của ông Nguyễn Hồng Ánh, nguyên cán bộ điều tra Công an TP. Hồ Chí Minh; ông Ánh cũng bị đề nghị truy tố trong vụ án này vì bị cáo buộc làm tất toán khống 1.900 lượng vàng, gây thiệt hại hơn 53 tỷ đồng. Cơ quan điều tra xác định hành vi của ông Bình là nguyên nhân chính khiến ngân hàng tại thời điểm 31/12/2015 lỗ luỹ kế 31.076 tỷ đồng, vốn chủ sở hữu âm 25.451 tỷ đồng và tổng tài sản thực chỉ còn 47.011 tỷ đồng.\n\nBà Xuyến được xác định là đồng phạm của ông Bình với nhiều sai phạm. Theo kết luận điều tra, bà đã dùng công ty TNHH Ninh Thịnh, công ty TNHH TMTP Sao VN và 5 cá nhân để lập hồ sơ rút 467 tỷ đồng, chuyển cho ông Bình mua cổ phần ngân hàng; số tiền này sau đó được chi ra theo chỉ đạo của ông Bình, trong đó có khoản chi sai nguyên tắc hơn 10 tỷ đồng. Bà Xuyến còn chiếm đoạt 40 tỷ đồng thuộc khoản vay 270 tỷ đồng của ông Cao Ngọc Huy và có hành vi kinh doanh vàng tài khoản trái phép, chi lãi suất sai nguyên tắc, gây thiệt hại hơn 1.000 tỷ đồng. Cơ quan điều tra xác định bà Xuyến phải chịu trách nhiệm về 40 tỷ đồng đã chiếm đoạt và tổng thiệt hại 1.574 tỷ đồng. Đối với 19 bị can còn lại, cơ quan điều tra xác định họ có vai trò giúp sức cho ông Bình và bà Xuyến, nên phải chịu trách nhiệm liên đới cùng hai bị can này."
+          }
+        },
+        "DeepSeek": {
+          "P2_FactCore": {
+            "word_count": 100,
+            "lead_exc": 73.81,
+            "mid_exc": 4.76,
+            "tail_exc": 21.43,
+            "mid_first_ent_ret": 0.0,
+            "slor": 5.247,
+            "semicolon_count": 2,
+            "summary": "31/7, VKSND Tối cao trả hồ sơ DongA Bank cho CSĐT Bộ Công an điều tra lại. CSĐT đề nghị truy tố 21 bị can về Cố ý làm trái quy định của Nhà nước về quản lý kinh tế gây hậu quả nghiêm trọng và Lạm dụng tín nhiệm chiếm đoạt tài sản. Trần Phương Bình và Nguyễn Thị Kim Xuyến bị đề nghị hai tội; 19 người còn lại bị đề nghị tội Cố ý làm trái. Bình gây thiệt hại hơn 3.405 tỷ; Xuyến phải chịu trách nhiệm 40 tỷ chiếm đoạt và 1.574 tỷ thiệt hại."
+          },
+          "P3_LostInMiddle": {
+            "word_count": 99,
+            "lead_exc": 31.82,
+            "mid_exc": 56.82,
+            "tail_exc": 11.36,
+            "mid_first_ent_ret": 33.33,
+            "slor": 5.1,
+            "semicolon_count": 4,
+            "summary": "VKSND Tối cao trả hồ sơ DongA Bank cho CSĐT Bộ Công an điều tra lại; đề nghị truy tố 21 bị can về Cố ý làm trái... Lạm dụng tín nhiệm.... Trần Phương Bình, Nguyễn Thị Kim Xuyến bị hai tội. Bình gây thiệt hại hơn 3.405 tỷ; mua hơn 74.000 cổ phần với 1.160 tỷ; chi lãi ngoài 437 tỷ, 650 lượng vàng; dùng gần 65 tỷ tất toán vay Nguyễn Hồng Ánh. Xuyến chiếm đoạt 40 tỷ, thiệt hại 1.574 tỷ. 31/12/2015, DongA Bank lỗ lũy kế 31.076 tỷ, vốn chủ sở hữu âm 25.451 tỷ."
+          },
+          "Baseline": {
+            "word_count": 762,
+            "lead_exc": 27.41,
+            "mid_exc": 36.62,
+            "tail_exc": 35.97,
+            "mid_first_ent_ret": 100.0,
+            "slor": 6.123,
+            "semicolon_count": 4,
+            "summary": "Ngày 31/7, một nguồn tin xác nhận VKSND Tối cao đã trả toàn bộ hồ sơ cho cơ quan CSĐT Bộ Công an để điều tra lại vụ án Cố ý làm trái quy định của Nhà nước về quản lý kinh tế gây hậu quả nghiêm trọng và Lạm dụng tín nhiệm chiếm đoạt tài sản xảy ra tại ngân hàng TMCP Đông Á (DongA Bank). Trước đó, cơ quan CSĐT Bộ Công an đã hoàn tất kết luận điều tra, chuyển hồ sơ sang VKSND Tối cao đề nghị truy tố 21 bị can nguyên là lãnh đạo, nhân viên DongA Bank. Trong đó, ông Trần Phương Bình, nguyên Tổng Giám đốc kiêm Phó Chủ tịch HĐQT và Chủ tịch Hội đồng Tín dụng DongA Bank, và bà Nguyễn Thị Kim Xuyến, nguyên Phó Tổng Giám đốc DongA Bank, bị đề nghị khởi tố về hai tội danh nêu trên. 19 bị can còn lại, gồm nguyên Phó Tổng Giám đốc Nguyễn Thị Ngọc Vân, Nguyễn Đức Vinh, Đỗ Thanh Hùng, Lê Kiên Giang và một số cá nhân liên quan, bị đề nghị truy tố về tội Cố ý làm trái quy định của Nhà nước về quản lý kinh tế gây hậu quả nghiêm trọng. VKSND Tối cao sau đó quyết định trả hồ sơ để điều tra, làm rõ nhằm xác định đúng tội danh của các bị can và làm rõ hành vi của một số đối tượng liên quan, nếu đủ cơ sở thì xử lý hình sự.\n\nTheo nội dung vụ án, DongA Bank có vốn điều lệ 5.000 tỷ đồng; nhóm cổ đông do ông Trần Phương Bình đại diện nắm giữ 10,25% vốn điều lệ và nhóm cổ đông PNJ nắm giữ 7,7% vốn điều lệ. Trong thời gian giữ các chức vụ cao tại DongA Bank, bị can Bình đã tổ chức, chỉ đạo các hoạt động ngân quỹ và đầu tư, lạm dụng tín nhiệm chiếm đoạt tài sản, gây thiệt hại cho DongA Bank hơn 3.405 tỷ đồng. Cụ thể, bị can Bình mua hơn 74.000 cổ phần DongA Bank với số tiền 1.160 tỷ đồng; chi lãi ngoài 437 tỷ đồng và 650 lượng vàng; hơn 24 triệu USD và hơn 15.000 lượng vàng trong việc kinh doanh ngoại hối và kinh doanh vàng tài khoản trái phép. Bị can Bình còn dùng gần 65 tỷ đồng để tất toán cho khoản vay của Nguyễn Hồng Ánh, nguyên cán bộ điều tra Công an TP.HCM; ông Nguyễn Hồng Ánh bị cáo buộc đã vay 2.000 lượng vàng rồi làm tất toán khống 1.900 lượng vàng, gây thiệt hại cho DongA Bank hơn 53 tỷ đồng và cũng bị đề nghị truy tố trong vụ án này. Hành vi của bị can Bình được xác định là nguyên nhân chính dẫn đến thực trạng DongA Bank tại thời điểm 31/12/2015 lỗ lũy kế 31.076 tỷ đồng, vốn chủ sở hữu âm 25.451 tỷ đồng và tổng tài sản thực chỉ còn 47.011 tỷ đồng.\n\nBị can Nguyễn Thị Kim Xuyến, đồng phạm của bị can Bình, cũng được xác định có hàng loạt sai phạm, gây thiệt hại hàng ngàn tỷ đồng của DongA Bank. Bị can Xuyến đã sử dụng công ty TNHH Ninh Thịnh, công ty TNHH TMTP Sao VN và 5 cá nhân lập hồ sơ rút 467 tỷ đồng của DongA Bank, chuyển cho Trần Phương Bình mua cổ phần DongA Bank. Khoản tiền này sau đó được bị can Bình chỉ đạo thuộc cấp xuất quỹ chi hơn 475 tỷ đồng, xuất quỹ chi sai nguyên tắc hơn 10 tỷ đồng để tất toán cho DongA Bank. Bị can Xuyến còn chiếm đoạt của DongA Bank 40 tỷ đồng, là số tiền nằm trong khoản vay 270 tỷ đồng tại DongA Bank của Cao Ngọc Huy. Cơ quan điều tra xác định bị can Xuyến là đồng phạm với Trần Phương Bình chiếm đoạt 467 tỷ đồng của DongA Bank. Bị can Xuyến cũng xuất khẩu và kinh doanh vàng tài khoản trái phép, chi lãi suất ngoài sai nguyên tắc gây thiệt hại cho DongA Bank hơn 1.000 tỷ đồng. Do đó, bị can Xuyến phải chịu trách nhiệm về số tiền 40 tỷ đồng đã chiếm đoạt và 1.574 tỷ đồng thiệt hại tại DongA Bank. 19 bị can còn lại được xác định có vai trò giúp sức cho bị can Bình và Xuyến nên phải chịu trách nhiệm liên đới, trách nhiệm hình sự cùng với hai bị can này."
+          }
+        },
+        "GPT": {
+          "P2_FactCore": {
+            "word_count": 113,
+            "lead_exc": 52.38,
+            "mid_exc": 19.05,
+            "tail_exc": 28.57,
+            "mid_first_ent_ret": 0.0,
+            "slor": 4.976,
+            "semicolon_count": 1,
+            "summary": "Ngày 31/7, VKSND Tối cao trả hồ sơ vụ án tại DongA Bank cho Cơ quan CSĐT Bộ Công an để điều tra lại, làm rõ tội danh của các bị can và hành vi của một số người liên quan. Trước đó, cơ quan điều tra đề nghị truy tố 21 bị can, gồm Trần Phương Bình và Nguyễn Thị Kim Xuyến về hai tội danh, cùng 19 người khác về tội cố ý làm trái. Theo kết luận điều tra, hành vi của Bình gây thiệt hại cho ngân hàng hơn 3.405 tỷ đồng; Xuyến phải chịu trách nhiệm về 40 tỷ đồng chiếm đoạt và 1.574 tỷ đồng thiệt hại."
+          },
+          "P3_LostInMiddle": {
+            "word_count": 122,
+            "lead_exc": 33.33,
+            "mid_exc": 33.33,
+            "tail_exc": 33.33,
+            "mid_first_ent_ret": 0.0,
+            "slor": 5.126,
+            "semicolon_count": 2,
+            "summary": "Ngày 31/7, VKSND Tối cao trả hồ sơ vụ án DongA Bank cho Bộ Công an điều tra bổ sung, làm rõ tội danh và hành vi của người liên quan, sau khi nhận đề nghị truy tố 21 bị can. Trần Phương Bình và Nguyễn Thị Kim Xuyến bị đề nghị xử lý về hai tội danh; 19 người khác về tội cố ý làm trái. Bình bị xác định gây thiệt hại hơn 3.405 tỷ đồng; Xuyến chịu trách nhiệm về 40 tỷ đồng chiếm đoạt và 1.574 tỷ đồng thiệt hại. Sai phạm của Bình là nguyên nhân chính khiến cuối năm 2015 ngân hàng lỗ lũy kế 31.076 tỷ đồng, vốn chủ sở hữu âm 25.451 tỷ đồng."
+          },
+          "Baseline": {
+            "word_count": 259,
+            "lead_exc": 49.44,
+            "mid_exc": 26.97,
+            "tail_exc": 23.6,
+            "mid_first_ent_ret": 0.0,
+            "slor": 5.576,
+            "semicolon_count": 1,
+            "summary": "Ngày 31/7, VKSND Tối cao trả hồ sơ vụ án xảy ra tại DongA Bank cho Cơ quan CSĐT Bộ Công an để điều tra bổ sung, làm rõ tội danh của các bị can và hành vi của một số người liên quan. Trước đó, cơ quan điều tra đề nghị truy tố 21 người, gồm cựu lãnh đạo và nhân viên ngân hàng.\n\nHai bị can Trần Phương Bình, cựu Tổng Giám đốc, và Nguyễn Thị Kim Xuyến, cựu Phó Tổng Giám đốc, bị đề nghị truy tố về tội cố ý làm trái quy định của Nhà nước về quản lý kinh tế gây hậu quả nghiêm trọng và lạm dụng tín nhiệm chiếm đoạt tài sản. Theo kết luận điều tra, ông Bình bị xác định đã chỉ đạo các hoạt động ngân quỹ, đầu tư và gây thiệt hại cho DongA Bank hơn 3.405 tỷ đồng; bà Xuyến bị cáo buộc cùng ông Bình chiếm đoạt 467 tỷ đồng, chiếm đoạt thêm 40 tỷ đồng và gây thiệt hại tổng cộng 1.574 tỷ đồng. Mười chín bị can còn lại bị cho là có vai trò giúp sức và bị đề nghị truy tố về tội cố ý làm trái.\n\nVăn bản cho biết các sai phạm bị cáo buộc góp phần dẫn đến tình trạng tài chính nghiêm trọng của DongA Bank: đến cuối năm 2015, ngân hàng lỗ lũy kế hơn 31.076 tỷ đồng, vốn chủ sở hữu âm hơn 25.451 tỷ đồng và tổng tài sản thực còn 47.011 tỷ đồng."
+          }
+        }
+      }
+    },
+    {
+      "guid": "82",
+      "title": "Vụ doanh nghiệp tố cán bộ \"vòi\" 100 triệu: Cử nhân Luật làm Trưởng BQL dự án",
+      "src_wc": 1057,
+      "mid_first_entities": [
+        "Huyện đoàn Hà Trung",
+        "Huyện uỷ Hà Trung",
+        "xã Hà Giang",
+        "Nguyễn Thị Hương",
+        "Tổ chức Huyện uỷ Hà Trung",
+        "Hương",
+        "Thường vụ"
+      ],
+      "mid_source_excerpt": "bộ việc từ lúc ông Tuyên gọi điện ép buộc cho đến lúc nhận tiền đều được ông Minh ghi âm lại làm bằng chứng, rồi tố cáo và cung cấp cho cơ quan chức năng. Trước đó, trao đổi với PV, ông Tuyên phủ nhận nội dung tố cáo của ông Minh và cho biết thêm mình \"đang chờ kết luận của công an\". Theo nguồn tin của PV, quá trình cất nhắc, đề bạt và bổ nhiệm ông Lê Văn Tuyên vào vị trí Trưởng BQL các dự án huyện Hà Trung có nhiều điểm bất cập, khó hiểu và có phần trái với các quy định của pháp luật. Cụ thể, ông Lê Văn Tuyên có trình",
+      "models": {
+        "Claude": {
+          "P2_FactCore": {
+            "word_count": 120,
+            "lead_exc": 55.32,
+            "mid_exc": 23.4,
+            "tail_exc": 21.28,
+            "mid_first_ent_ret": 0.0,
+            "slor": 4.543,
+            "semicolon_count": 0,
+            "summary": "Ông Hoàng Chí Minh tố cáo ông Lê Văn Tuyên, Giám đốc Ban Quản lý các dự án huyện Hà Trung, ép đưa 100 triệu đồng để chấm trúng thầu dự án hội trường nhà văn hóa xã Hà Thái. Theo đơn, ngày 4/6/2018, ông Minh đã nhờ nhân viên mang 100 triệu đồng đến cho ông Tuyên và ghi âm toàn bộ quá trình làm bằng chứng. Ông Tuyên phủ nhận, nói đang chờ kết luận của công an. Ông Tuyên chỉ có bằng cử nhân Luật, không có chuyên môn xây dựng, nhưng Huyện ủy vẫn thống nhất bổ nhiệm do khó khăn trong công tác cán bộ. Công an tỉnh Thanh Hóa đang điều tra vụ việc."
+          },
+          "P3_LostInMiddle": {
+            "word_count": 104,
+            "lead_exc": 75.0,
+            "mid_exc": 15.91,
+            "tail_exc": 9.09,
+            "mid_first_ent_ret": 0.0,
+            "slor": 4.27,
+            "semicolon_count": 1,
+            "summary": "Ông Hoàng Chí Minh, Giám đốc Công ty Cổ phần Xây dựng Thương mại Mạnh Phú, tố cáo ông Lê Văn Tuyên, Giám đốc Ban Quản lý các dự án huyện Hà Trung, ép đưa 100 triệu đồng để trúng thầu dự án hội trường nhà văn hoá xã Hà Thái. Ngày 4/6, ông Minh đưa tiền; quá trình được ghi âm làm bằng chứng. Ông Tuyên phủ nhận, chờ kết luận công an. Ông chỉ có cử nhân Luật, không chuyên môn xây dựng, nhưng được bổ nhiệm do khó khăn công tác cán bộ. Công an tỉnh đang điều tra vụ việc."
+          },
+          "Baseline": {
+            "word_count": 458,
+            "lead_exc": 40.94,
+            "mid_exc": 25.15,
+            "tail_exc": 33.92,
+            "mid_first_ent_ret": 57.14,
+            "slor": 5.016,
+            "semicolon_count": 1,
+            "summary": "Bài báo đưa tin về việc ông Hoàng Chí Minh, Giám đốc Công ty Cổ phần Xây dựng Thương mại Mạnh Phú ở huyện Hà Trung, Thanh Hóa, tố cáo ông Lê Văn Tuyên, Giám đốc Ban Quản lý các dự án đầu tư xây dựng huyện, đã gọi điện ép buộc đưa 100 triệu đồng để công ty được chấm trúng thầu một dự án xây dựng hội trường nhà văn hóa xã Hà Thái, tổng mức đầu tư 3,7 tỷ đồng. Theo đơn tố cáo, ngày 1/6/2018, ông Tuyên gọi cho ông Minh, nói rằng ngân sách 1 tỷ đồng của dự án đã được cấp về tỉnh và yêu cầu 100 triệu đồng để công ty trúng thầu; sau đó ông Tuyên nhiều lần thúc giục và cảnh báo sẽ giao dự án cho đơn vị khác nếu không \"chốt\" sớm. Ngày 4/6, nhân viên của ông Minh đã mang 100 triệu đồng đến phòng làm việc của ông Tuyên, và ông Minh có ghi âm toàn bộ quá trình để làm bằng chứng, sau đó gửi cho cơ quan chức năng. Ông Tuyên phủ nhận cáo buộc và cho biết đang chờ kết luận của cơ quan công an.\n\nBài báo cũng nêu những băn khoăn về việc bổ nhiệm ông Tuyên. Ông có trình độ chuyên môn là cử nhân Luật, không có chuyên môn về xây dựng hay giao thông, trong khi trước đó đã công tác ở nhiều vị trí liên quan đến Đảng và văn phòng cấp huyện, gần nhất là Bí thư Đảng ủy xã Hà Giang. Ông Tuyên cho biết mình được dự kiến bổ nhiệm làm Chánh Thanh tra hoặc Trưởng Ban Quản lý dự án, và tổ chức quyết định giao vị trí Trưởng Ban vì ông được đánh giá là năng động và có quan hệ tốt trong việc thu hút dự án. Bà Nguyễn Thị Hương, Trưởng Ban Tổ chức Huyện ủy, xác nhận ông Tuyên học cử nhân Luật và có bằng Thạc sĩ Xây dựng Đảng và chính quyền, đồng thời thừa nhận huyện biết ông không có chuyên môn xây dựng nhưng vẫn thống nhất bổ nhiệm do khó khăn trong công tác cán bộ.\n\nÔng Trần Duy Bình, Bí thư Huyện ủy Hà Trung, cho biết đơn tố cáo được gửi trực tiếp đến Công an tỉnh và Tỉnh ủy, và Huyện ủy đã nhận được chỉ đạo giao đơn vị kiểm tra, xác minh và xử lý theo quy định. Hiện vụ việc đang được Công an tỉnh điều tra, nên huyện sẽ chờ kết luận trước khi tiến hành các bước xử lý đối với đảng viên và cán bộ liên quan nếu tố cáo đúng sự thật."
+          }
+        },
+        "DeepSeek": {
+          "P2_FactCore": {
+            "word_count": 99,
+            "lead_exc": 75.0,
+            "mid_exc": 25.0,
+            "tail_exc": 0.0,
+            "mid_first_ent_ret": 0.0,
+            "slor": 4.214,
+            "semicolon_count": 2,
+            "summary": "Ông Hoàng Chí Minh tố cáo ông Lê Văn Tuyên, Trưởng BQL dự án huyện Hà Trung, ép đưa 100 triệu đồng để trúng thầu dự án hội trường nhà văn hóa xã Hà Thái, tổng đầu tư 3,7 tỷ đồng. Tháng 5/2018 công ty nhận thư mời thầu; ngày 1/6 Tuyên gọi đề nghị đưa tiền; ngày 4/6 Minh cho nhân viên đưa 100 triệu. Minh ghi âm, tố cáo. Tuyên phủ nhận, chờ kết luận công an. Hồ sơ bổ nhiệm Tuyên bị nêu bất cập: cử nhân Luật, không có chuyên môn xây dựng giao thông."
+          },
+          "P3_LostInMiddle": {
+            "word_count": 104,
+            "lead_exc": 41.67,
+            "mid_exc": 58.33,
+            "tail_exc": 0.0,
+            "mid_first_ent_ret": 14.29,
+            "slor": 3.699,
+            "semicolon_count": 4,
+            "summary": "Ông Hoàng Chí Minh tố cáo ông Lê Văn Tuyên, Trưởng BQL dự án huyện Hà Trung, đòi 100 triệu để công ty Mạnh Phú trúng thầu hội trường xã Hà Thái (3,7 tỷ). Ngày 1/6, Tuyên gọi đòi tiền; ngày 4/6, Minh cho đưa tiền, ghi âm; Tuyên phủ nhận. Việc bổ nhiệm Tuyên bất cập: chỉ có cử nhân Luật, không chuyên môn xây dựng; từng làm Bí thư xã Hà Giang, đề xuất Chánh thanh tra nhưng bị chọn Trưởng BQL vì \"năng động\", \"quan hệ tốt\". Huyện uỷ biết thiếu chuyên môn vẫn bổ nhiệm; chờ công an kết luận."
+          },
+          "Baseline": {
+            "word_count": 698,
+            "lead_exc": 38.16,
+            "mid_exc": 30.53,
+            "tail_exc": 31.32,
+            "mid_first_ent_ret": 100.0,
+            "slor": 5.23,
+            "semicolon_count": 6,
+            "summary": "Ông Hoàng Chí Minh, Giám đốc Công ty Cổ phần Xây dựng Thương mại Mạnh Phú, Phó Chủ tịch Hội Doanh nghiệp huyện Hà Trung, tố cáo ông Lê Văn Tuyên, Giám đốc Ban Quản lý các dự án đầu tư xây dựng huyện Hà Trung, có hành vi gọi điện “làm giá”, vòi vĩnh, ép buộc ông đưa 100 triệu đồng để công ty trúng thầu. Theo đơn tố cáo, tháng 5/2018, công ty ông Minh nhận thư mời thầu dự án xây dựng hội trường nhà văn hóa xã Hà Thái, huyện Hà Trung, tổng mức đầu tư 3,7 tỷ đồng, và đã làm hồ sơ dự thầu. Ngày 1/6, ông Tuyên gọi điện thông báo Trung ương đã cấp ngân sách 1 tỷ của dự án về tỉnh và đề nghị phải đưa 100 triệu đồng thì sẽ để công ty trúng thầu. Sau đó, ông Tuyên liên tục gọi điện hối thúc, ép buộc với lý do để gửi cho lãnh đạo và các sở ngành của tỉnh, và “chốt” rằng nếu ông Minh không chốt sớm thì sẽ để người khác làm dự án. Ngày 4/6, ông Minh đã cho nhân viên cầm 100 triệu đồng lên đưa cho ông Tuyên tại phòng làm việc; sau khi nhận tiền, ông Tuyên gọi điện lại thông báo đã nhận đủ. Ông Minh ghi âm toàn bộ việc từ lúc bị ép buộc đến lúc giao tiền, rồi tố cáo và cung cấp cho cơ quan chức năng. Ông Tuyên phủ nhận nội dung tố cáo và cho biết đang chờ kết luận của công an.\n\nThông tin về quá trình bổ nhiệm cho thấy việc cất nhắc, đề bạt, bổ nhiệm ông Lê Văn Tuyên vào vị trí Trưởng Ban Quản lý các dự án huyện Hà Trung có nhiều điểm bất cập, khó hiểu và có phần trái quy định. Ông Tuyên có trình độ chuyên môn là cử nhân Luật, từng công tác ở Thường vụ Huyện đoàn Hà Trung, nhân viên văn phòng rồi Phó Chánh văn phòng, Chánh văn phòng Huyện ủy Hà Trung, và gần đây nhất là Bí thư Đảng ủy xã Hà Giang. Sau 2 năm tăng cường về xã, ông được điều động luân chuyển về huyện và dự kiến bổ nhiệm vào hai vị trí Chánh thanh tra hoặc Trưởng Ban Quản lý các dự án huyện. Ông Tuyên cho biết mình chỉ có trình độ cử nhân Luật, không có chuyên môn và lĩnh vực xây dựng giao thông; ông đề xuất nguyện vọng làm Chánh thanh tra huyện sẽ phù hợp với bằng cấp, nhưng tổ chức quyết định để ông giữ chức Trưởng Ban Quản lý các dự án huyện vì “năng động” và “quan hệ tốt”. Bà Nguyễn Thị Hương, Trưởng ban Tổ chức Huyện ủy Hà Trung, cho biết hồ sơ lưu thể hiện ông Tuyên có trình độ cử nhân Luật và Thạc sĩ Xây dựng Đảng và chính quyền Nhà nước; tiêu chuẩn, điều kiện để bổ nhiệm Trưởng Ban Quản lý các dự án huyện ngoài các tiêu chuẩn chung thì phải có trình độ chuyên môn phù hợp với vị trí được bổ nhiệm. Ban Tổ chức và Thường vụ Huyện ủy Hà Trung biết ông Tuyên chỉ có trình độ cử nhân Luật, nhưng do khó khăn trong công tác cán bộ nên thống nhất bổ nhiệm; bà Hương nói nếu người có trình độ xây dựng, giao thông hay thủy lợi thì tốt hơn, và sự việc là bài học kinh nghiệm trong công tác tổ chức cán bộ. Ông Trần Duy Bình, Bí thư Huyện ủy Hà Trung, cho biết người tố cáo không gửi đơn trực tiếp đến huyện mà gửi cho Công an tỉnh và Tỉnh ủy Thanh Hóa; Huyện ủy đã nhận văn bản chỉ đạo của Bí thư Tỉnh ủy giao kiểm tra, xác minh và xử lý theo quy định, nhưng sự việc đang được Công an tỉnh điều tra nên đơn vị chờ kết luận; nếu tố cáo đúng sự thật thì huyện mới tiến hành quy trình xử lý Đảng viên và cán bộ tiếp theo."
+          }
+        },
+        "GPT": {
+          "P2_FactCore": {
+            "word_count": 114,
+            "lead_exc": 70.59,
+            "mid_exc": 14.71,
+            "tail_exc": 14.71,
+            "mid_first_ent_ret": 0.0,
+            "slor": 4.562,
+            "semicolon_count": 1,
+            "summary": "Ông Hoàng Chí Minh tố cáo ông Lê Văn Tuyên, Giám đốc Ban Quản lý dự án huyện Hà Trung, ép đưa 100 triệu đồng để công ty ông Minh trúng thầu dự án nhà văn hóa xã Hà Thái, vốn đầu tư 3,7 tỷ đồng. Theo đơn, ông Minh đã cho nhân viên giao tiền ngày 4/6 và ghi âm sự việc; ông Tuyên phủ nhận tố cáo. Công an tỉnh Thanh Hóa đang điều tra, huyện chờ kết luận để xử lý nếu tố cáo đúng. Việc bổ nhiệm ông Tuyên cũng gây băn khoăn vì ông có bằng cử nhân luật, trong khi vị trí yêu cầu chuyên môn phù hợp."
+          },
+          "P3_LostInMiddle": {
+            "word_count": 117,
+            "lead_exc": 48.28,
+            "mid_exc": 24.14,
+            "tail_exc": 27.59,
+            "mid_first_ent_ret": 0.0,
+            "slor": 4.258,
+            "semicolon_count": 3,
+            "summary": "Ông Hoàng Chí Minh tố cáo Giám đốc BQL dự án Hà Trung Lê Văn Tuyên ép đưa 100 triệu đồng để công ty trúng thầu xây hội trường, dự án tổng vốn 3,7 tỷ đồng. Ông Minh nói nhân viên đã giao tiền ngày 4/6 và ông ghi âm làm bằng chứng; ông Tuyên phủ nhận, chờ kết luận công an. Việc bổ nhiệm ông Tuyên làm trưởng ban gây băn khoăn vì ông nói chỉ có bằng cử nhân Luật, không chuyên môn xây dựng-giao thông; hồ sơ huyện ghi thêm bằng thạc sĩ Xây dựng Đảng và chính quyền Nhà nước. Huyện thừa nhận chuyên môn chưa phù hợp; công an đang điều tra."
+          },
+          "Baseline": {
+            "word_count": 286,
+            "lead_exc": 48.51,
+            "mid_exc": 27.72,
+            "tail_exc": 23.76,
+            "mid_first_ent_ret": 0.0,
+            "slor": 5.162,
+            "semicolon_count": 2,
+            "summary": "Ông Hoàng Chí Minh, Giám đốc Công ty Cổ phần Xây dựng Thương mại Mạnh Phú, tố cáo ông Lê Văn Tuyên, Giám đốc Ban Quản lý các dự án đầu tư xây dựng huyện Hà Trung, gọi điện yêu cầu 100 triệu đồng để công ty được trúng thầu dự án xây hội trường nhà văn hóa xã Hà Thái, tổng mức đầu tư 3,7 tỷ đồng. Theo ông Minh, sau nhiều lần thúc ép, ngày 4/6 ông đã cho nhân viên mang tiền đến phòng làm việc của ông Tuyên; ông Minh cho biết đã ghi âm các cuộc gọi và cung cấp cho cơ quan chức năng. Ông Tuyên phủ nhận nội dung tố cáo và nói đang chờ kết luận của công an.\n\nBài viết cũng nêu những băn khoăn về việc bổ nhiệm ông Tuyên làm trưởng ban quản lý dự án. Ông Tuyên có bằng cử nhân Luật, từng công tác ở Huyện đoàn, Văn phòng Huyện ủy và làm Bí thư Đảng ủy xã; ông cho biết không có chuyên môn về xây dựng, giao thông. Trưởng ban Tổ chức Huyện ủy xác nhận hồ sơ của ông có bằng cử nhân Luật và thạc sĩ Xây dựng Đảng và chính quyền Nhà nước, đồng thời cho biết quy định yêu cầu chuyên môn phù hợp với vị trí. Dù biết ông Tuyên không có chuyên môn xây dựng, huyện vẫn thống nhất bổ nhiệm do khó khăn về công tác cán bộ. Huyện ủy cho biết đang chờ kết quả điều tra của Công an tỉnh Thanh Hóa trước khi xem xét các bước xử lý cán bộ, đảng viên nếu tố cáo được xác định là đúng."
+          }
+        }
+      }
+    }
+  ]
+}

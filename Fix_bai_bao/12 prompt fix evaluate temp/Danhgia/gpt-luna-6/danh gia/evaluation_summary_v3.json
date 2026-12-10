@@ -1,0 +1,4734 @@
+{
+  "human_summary": {
+    "sample_count": 500,
+    "single_sentence_count": 348,
+    "single_sentence_pct": 69.6,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 8.87,
+    "corpus_ppl_scored_tokens": 21232,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-1_R": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-1": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-2_P": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-2_R": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-2": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-L_P": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-L_R": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-L": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-Lsum_P": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-Lsum_R": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-Lsum": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-L_Syllable": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "BERTScore-P": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "BERTScore-R": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "BERTScore-F1": {
+        "mean": null,
+        "std": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "iqr": null,
+        "n_valid": 0
+      },
+      "Extractive_Coverage": {
+        "mean": 0.826,
+        "std": 0.135,
+        "median": 0.853,
+        "q25": 0.75,
+        "q75": 0.927,
+        "iqr": 0.177,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 3.77,
+        "std": 4.42,
+        "median": 2.188,
+        "q25": 1.535,
+        "q75": 3.804,
+        "iqr": 2.269,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 54.03,
+        "std": 21.86,
+        "median": 57.14,
+        "q25": 40.91,
+        "q75": 70.0,
+        "iqr": 29.09,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.696,
+        "std": 0.125,
+        "median": 0.691,
+        "q25": 0.611,
+        "q75": 0.781,
+        "iqr": 0.17,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 38.66,
+        "std": 11.22,
+        "median": 37.0,
+        "q25": 30.0,
+        "q75": 45.25,
+        "iqr": 15.25,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.095,
+        "std": 0.042,
+        "median": 0.084,
+        "q25": 0.065,
+        "q75": 0.116,
+        "iqr": 0.051,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.944,
+        "std": 0.057,
+        "median": 0.958,
+        "q25": 0.909,
+        "q75": 1.0,
+        "iqr": 0.091,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.992,
+        "std": 0.02,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.957,
+        "std": 0.048,
+        "median": 0.96,
+        "q25": 0.927,
+        "q75": 1.0,
+        "iqr": 0.073,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 1.32,
+        "std": 0.5,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.25,
+        "std": 0.54,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.02,
+        "std": 0.13,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 0.05,
+        "std": 0.33,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.06,
+        "std": 0.051,
+        "median": 0.048,
+        "q25": 0.027,
+        "q75": 0.091,
+        "iqr": 0.064,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.951,
+        "std": 0.165,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 401
+      },
+      "Perplexity": {
+        "mean": 10.79,
+        "std": 7.41,
+        "median": 9.19,
+        "q25": 6.22,
+        "q75": 12.58,
+        "iqr": 6.36,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.723,
+        "std": 0.524,
+        "median": 4.742,
+        "q25": 4.427,
+        "q75": 5.077,
+        "iqr": 0.65,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 13.92,
+        "std": 5.72,
+        "median": 13.04,
+        "q25": 9.83,
+        "q75": 16.94,
+        "iqr": 7.11,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 7.5,
+        "std": 4.72,
+        "median": 6.64,
+        "q25": 4.28,
+        "q75": 9.49,
+        "iqr": 5.21,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 10.37,
+        "std": 4.94,
+        "median": 9.37,
+        "q25": 6.99,
+        "q75": 12.8,
+        "iqr": 5.81,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.359,
+        "std": 0.146,
+        "median": 0.357,
+        "q25": 0.259,
+        "q75": 0.462,
+        "iqr": 0.203,
+        "n_valid": 152
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.061,
+        "std": 0.051,
+        "median": 0.048,
+        "q25": 0.027,
+        "q75": 0.091,
+        "iqr": 0.064,
+        "n_valid": 500
+      }
+    }
+  },
+  "Baseline": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 7.85,
+    "corpus_ppl_scored_tokens": 81597,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 15.18,
+        "std": 5.69,
+        "median": 14.54,
+        "q25": 10.97,
+        "q75": 18.77,
+        "iqr": 7.79,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 54.32,
+        "std": 14.26,
+        "median": 54.42,
+        "q25": 44.44,
+        "q75": 64.46,
+        "iqr": 20.02,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 23.26,
+        "std": 7.49,
+        "median": 22.76,
+        "q25": 17.54,
+        "q75": 28.57,
+        "iqr": 11.03,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.19,
+        "std": 3.56,
+        "median": 4.65,
+        "q25": 2.44,
+        "q75": 7.03,
+        "iqr": 4.59,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 19.09,
+        "std": 12.1,
+        "median": 17.32,
+        "q25": 10.0,
+        "q75": 25.97,
+        "iqr": 15.97,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 8.0,
+        "std": 5.23,
+        "median": 7.33,
+        "q25": 3.89,
+        "q75": 10.68,
+        "iqr": 6.79,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 9.91,
+        "std": 4.19,
+        "median": 9.17,
+        "q25": 6.83,
+        "q75": 12.2,
+        "iqr": 5.37,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 35.79,
+        "std": 12.6,
+        "median": 34.83,
+        "q25": 26.67,
+        "q75": 42.86,
+        "iqr": 16.19,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 15.21,
+        "std": 5.77,
+        "median": 14.38,
+        "q25": 10.8,
+        "q75": 18.84,
+        "iqr": 8.04,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 12.76,
+        "std": 4.94,
+        "median": 12.12,
+        "q25": 9.24,
+        "q75": 15.59,
+        "iqr": 6.35,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 45.89,
+        "std": 13.54,
+        "median": 45.16,
+        "q25": 36.16,
+        "q75": 55.34,
+        "iqr": 19.18,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 19.57,
+        "std": 6.62,
+        "median": 18.82,
+        "q25": 14.76,
+        "q75": 23.88,
+        "iqr": 9.11,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 16.41,
+        "std": 5.83,
+        "median": 15.67,
+        "q25": 12.36,
+        "q75": 19.62,
+        "iqr": 7.26,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 21.22,
+        "std": 6.57,
+        "median": 20.61,
+        "q25": 16.46,
+        "q75": 25.41,
+        "iqr": 8.96,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.3,
+        "std": 1.62,
+        "median": 82.27,
+        "q25": 81.15,
+        "q75": 83.35,
+        "iqr": 2.2,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 88.36,
+        "std": 2.22,
+        "median": 88.47,
+        "q25": 86.88,
+        "q75": 89.76,
+        "iqr": 2.89,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.21,
+        "std": 1.65,
+        "median": 85.21,
+        "q25": 84.17,
+        "q75": 86.3,
+        "iqr": 2.14,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.876,
+        "std": 0.043,
+        "median": 0.88,
+        "q25": 0.851,
+        "q75": 0.906,
+        "iqr": 0.055,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.478,
+        "std": 0.628,
+        "median": 2.351,
+        "q25": 2.095,
+        "q75": 2.778,
+        "iqr": 0.683,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 59.01,
+        "std": 7.51,
+        "median": 59.01,
+        "q25": 54.13,
+        "q75": 63.91,
+        "iqr": 9.78,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.737,
+        "std": 0.06,
+        "median": 0.737,
+        "q25": 0.698,
+        "q75": 0.776,
+        "iqr": 0.078,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 143.79,
+        "std": 46.38,
+        "median": 134.5,
+        "q25": 108.0,
+        "q75": 169.5,
+        "iqr": 61.5,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.334,
+        "std": 0.092,
+        "median": 0.324,
+        "q25": 0.264,
+        "q75": 0.397,
+        "iqr": 0.133,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.788,
+        "std": 0.071,
+        "median": 0.79,
+        "q25": 0.744,
+        "q75": 0.838,
+        "iqr": 0.094,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.974,
+        "std": 0.024,
+        "median": 0.979,
+        "q25": 0.962,
+        "q75": 0.99,
+        "iqr": 0.028,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.947,
+        "std": 0.024,
+        "median": 0.949,
+        "q25": 0.934,
+        "q75": 0.963,
+        "iqr": 0.03,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 5.15,
+        "std": 1.47,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 6.0,
+        "iqr": 2.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.6,
+        "std": 0.97,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.12,
+        "std": 0.35,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.06,
+        "std": 0.75,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.057,
+        "std": 0.025,
+        "median": 0.055,
+        "q25": 0.04,
+        "q75": 0.071,
+        "iqr": 0.031,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.991,
+        "std": 0.04,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 497
+      },
+      "Perplexity": {
+        "mean": 8.1,
+        "std": 2.36,
+        "median": 7.58,
+        "q25": 6.54,
+        "q75": 9.32,
+        "iqr": 2.79,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.811,
+        "std": 0.294,
+        "median": 4.813,
+        "q25": 4.594,
+        "q75": 5.013,
+        "iqr": 0.419,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 42.14,
+        "std": 8.73,
+        "median": 41.73,
+        "q25": 35.64,
+        "q75": 48.68,
+        "iqr": 13.05,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 20.26,
+        "std": 6.65,
+        "median": 19.27,
+        "q25": 15.11,
+        "q75": 25.0,
+        "iqr": 9.89,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 30.47,
+        "std": 8.96,
+        "median": 29.21,
+        "q25": 23.81,
+        "q75": 37.03,
+        "iqr": 13.21,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.327,
+        "std": 0.09,
+        "median": 0.319,
+        "q25": 0.267,
+        "q75": 0.387,
+        "iqr": 0.119,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.06,
+        "std": 0.025,
+        "median": 0.057,
+        "q25": 0.043,
+        "q75": 0.074,
+        "iqr": 0.031,
+        "n_valid": 500
+      }
+    }
+  },
+  "D50": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 9.76,
+    "corpus_ppl_scored_tokens": 77162,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 14.83,
+        "std": 5.46,
+        "median": 14.43,
+        "q25": 11.11,
+        "q75": 18.09,
+        "iqr": 6.97,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 50.18,
+        "std": 14.56,
+        "median": 50.0,
+        "q25": 40.0,
+        "q75": 60.0,
+        "iqr": 20.0,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 22.54,
+        "std": 7.35,
+        "median": 22.39,
+        "q25": 17.78,
+        "q75": 27.13,
+        "iqr": 9.35,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.03,
+        "std": 3.53,
+        "median": 4.4,
+        "q25": 2.34,
+        "q75": 6.91,
+        "iqr": 4.57,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 17.46,
+        "std": 11.78,
+        "median": 15.85,
+        "q25": 8.7,
+        "q75": 24.16,
+        "iqr": 15.47,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.68,
+        "std": 5.23,
+        "median": 6.84,
+        "q25": 3.7,
+        "q75": 10.63,
+        "iqr": 6.94,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 9.87,
+        "std": 4.14,
+        "median": 9.29,
+        "q25": 6.96,
+        "q75": 12.17,
+        "iqr": 5.21,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 33.69,
+        "std": 12.55,
+        "median": 32.47,
+        "q25": 25.0,
+        "q75": 41.06,
+        "iqr": 16.06,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 15.03,
+        "std": 5.79,
+        "median": 14.4,
+        "q25": 10.84,
+        "q75": 18.84,
+        "iqr": 8.0,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 12.7,
+        "std": 4.85,
+        "median": 12.04,
+        "q25": 9.26,
+        "q75": 15.64,
+        "iqr": 6.38,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 43.06,
+        "std": 13.29,
+        "median": 42.86,
+        "q25": 33.33,
+        "q75": 50.0,
+        "iqr": 16.67,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 19.31,
+        "std": 6.58,
+        "median": 18.62,
+        "q25": 14.75,
+        "q75": 23.66,
+        "iqr": 8.91,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 16.03,
+        "std": 5.84,
+        "median": 15.14,
+        "q25": 11.94,
+        "q75": 19.58,
+        "iqr": 7.64,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 20.77,
+        "std": 6.69,
+        "median": 20.32,
+        "q25": 16.26,
+        "q75": 24.75,
+        "iqr": 8.49,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 81.59,
+        "std": 1.76,
+        "median": 81.58,
+        "q25": 80.28,
+        "q75": 82.81,
+        "iqr": 2.53,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.74,
+        "std": 2.47,
+        "median": 87.8,
+        "q25": 85.99,
+        "q75": 89.44,
+        "iqr": 3.45,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 84.54,
+        "std": 1.88,
+        "median": 84.61,
+        "q25": 83.27,
+        "q75": 85.81,
+        "iqr": 2.54,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.912,
+        "std": 0.036,
+        "median": 0.915,
+        "q25": 0.892,
+        "q75": 0.938,
+        "iqr": 0.046,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 3.116,
+        "std": 0.882,
+        "median": 2.946,
+        "q25": 2.5,
+        "q75": 3.547,
+        "iqr": 1.047,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 52.41,
+        "std": 8.05,
+        "median": 52.36,
+        "q25": 47.37,
+        "q75": 57.62,
+        "iqr": 10.25,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.753,
+        "std": 0.07,
+        "median": 0.752,
+        "q25": 0.708,
+        "q75": 0.799,
+        "iqr": 0.092,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 132.15,
+        "std": 16.97,
+        "median": 131.0,
+        "q25": 120.0,
+        "q75": 142.0,
+        "iqr": 22.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.335,
+        "std": 0.137,
+        "median": 0.314,
+        "q25": 0.228,
+        "q75": 0.425,
+        "iqr": 0.197,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.806,
+        "std": 0.047,
+        "median": 0.81,
+        "q25": 0.774,
+        "q75": 0.837,
+        "iqr": 0.063,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.973,
+        "std": 0.019,
+        "median": 0.977,
+        "q25": 0.962,
+        "q75": 0.988,
+        "iqr": 0.026,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.946,
+        "std": 0.024,
+        "median": 0.949,
+        "q25": 0.931,
+        "q75": 0.963,
+        "iqr": 0.033,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 5.39,
+        "std": 0.99,
+        "median": 5.0,
+        "q25": 5.0,
+        "q75": 6.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 1.24,
+        "std": 1.39,
+        "median": 1.0,
+        "q25": 0.0,
+        "q75": 2.0,
+        "iqr": 2.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.0,
+        "std": 0.04,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.23,
+        "std": 0.82,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.124,
+        "std": 0.046,
+        "median": 0.12,
+        "q25": 0.093,
+        "q75": 0.149,
+        "iqr": 0.056,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.996,
+        "std": 0.022,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Perplexity": {
+        "mean": 10.42,
+        "std": 4.14,
+        "median": 9.55,
+        "q25": 7.7,
+        "q75": 12.25,
+        "iqr": 4.55,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.623,
+        "std": 0.349,
+        "median": 4.633,
+        "q25": 4.397,
+        "q75": 4.847,
+        "iqr": 0.45,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 43.15,
+        "std": 13.45,
+        "median": 42.38,
+        "q25": 32.74,
+        "q75": 53.4,
+        "iqr": 20.66,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 23.25,
+        "std": 10.01,
+        "median": 21.57,
+        "q25": 15.81,
+        "q75": 29.62,
+        "iqr": 13.81,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 35.43,
+        "std": 13.24,
+        "median": 33.88,
+        "q25": 25.18,
+        "q75": 45.13,
+        "iqr": 19.95,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.305,
+        "std": 0.09,
+        "median": 0.306,
+        "q25": 0.248,
+        "q75": 0.361,
+        "iqr": 0.113,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.126,
+        "std": 0.046,
+        "median": 0.122,
+        "q25": 0.094,
+        "q75": 0.152,
+        "iqr": 0.058,
+        "n_valid": 500
+      }
+    }
+  },
+  "D100": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 1,
+    "near_verbatim_pct": 0.2,
+    "corpus_ppl": 11.11,
+    "corpus_ppl_scored_tokens": 84421,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 13.7,
+        "std": 5.09,
+        "median": 13.45,
+        "q25": 10.0,
+        "q75": 16.84,
+        "iqr": 6.84,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 49.01,
+        "std": 14.4,
+        "median": 48.33,
+        "q25": 38.89,
+        "q75": 58.13,
+        "iqr": 19.24,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 21.09,
+        "std": 7.05,
+        "median": 20.8,
+        "q25": 16.18,
+        "q75": 25.56,
+        "iqr": 9.38,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 4.58,
+        "std": 3.36,
+        "median": 3.86,
+        "q25": 2.13,
+        "q75": 6.53,
+        "iqr": 4.4,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 16.83,
+        "std": 11.99,
+        "median": 14.81,
+        "q25": 8.0,
+        "q75": 23.53,
+        "iqr": 15.53,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.1,
+        "std": 5.07,
+        "median": 6.09,
+        "q25": 3.39,
+        "q75": 10.37,
+        "iqr": 6.98,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 9.1,
+        "std": 3.9,
+        "median": 8.42,
+        "q25": 6.38,
+        "q75": 11.11,
+        "iqr": 4.73,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 32.92,
+        "std": 12.7,
+        "median": 31.14,
+        "q25": 24.32,
+        "q75": 40.0,
+        "iqr": 15.68,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 14.04,
+        "std": 5.59,
+        "median": 13.3,
+        "q25": 10.05,
+        "q75": 16.95,
+        "iqr": 6.9,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 11.88,
+        "std": 4.6,
+        "median": 11.39,
+        "q25": 8.6,
+        "q75": 14.71,
+        "iqr": 6.11,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 42.62,
+        "std": 13.65,
+        "median": 42.11,
+        "q25": 33.33,
+        "q75": 51.79,
+        "iqr": 18.46,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 18.3,
+        "std": 6.42,
+        "median": 18.02,
+        "q25": 13.91,
+        "q75": 22.46,
+        "iqr": 8.55,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 14.99,
+        "std": 5.79,
+        "median": 14.01,
+        "q25": 11.15,
+        "q75": 18.18,
+        "iqr": 7.03,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 19.63,
+        "std": 6.55,
+        "median": 19.05,
+        "q25": 15.29,
+        "q75": 23.69,
+        "iqr": 8.4,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 81.02,
+        "std": 1.97,
+        "median": 81.07,
+        "q25": 79.7,
+        "q75": 82.37,
+        "iqr": 2.67,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.46,
+        "std": 2.49,
+        "median": 87.28,
+        "q25": 85.8,
+        "q75": 89.14,
+        "iqr": 3.34,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 84.1,
+        "std": 1.98,
+        "median": 84.08,
+        "q25": 82.85,
+        "q75": 85.48,
+        "iqr": 2.63,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.913,
+        "std": 0.042,
+        "median": 0.919,
+        "q25": 0.891,
+        "q75": 0.942,
+        "iqr": 0.051,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 3.286,
+        "std": 0.98,
+        "median": 3.108,
+        "q25": 2.659,
+        "q75": 3.696,
+        "iqr": 1.038,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 51.72,
+        "std": 8.05,
+        "median": 51.67,
+        "q25": 46.34,
+        "q75": 57.04,
+        "iqr": 10.71,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.739,
+        "std": 0.072,
+        "median": 0.741,
+        "q25": 0.693,
+        "q75": 0.789,
+        "iqr": 0.096,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 141.64,
+        "std": 23.04,
+        "median": 137.0,
+        "q25": 127.0,
+        "q75": 152.0,
+        "iqr": 25.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.355,
+        "std": 0.138,
+        "median": 0.333,
+        "q25": 0.251,
+        "q75": 0.443,
+        "iqr": 0.192,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.788,
+        "std": 0.053,
+        "median": 0.79,
+        "q25": 0.755,
+        "q75": 0.824,
+        "iqr": 0.069,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.965,
+        "std": 0.022,
+        "median": 0.968,
+        "q25": 0.95,
+        "q75": 0.981,
+        "iqr": 0.031,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.939,
+        "std": 0.027,
+        "median": 0.943,
+        "q25": 0.923,
+        "q75": 0.956,
+        "iqr": 0.033,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 5.95,
+        "std": 1.17,
+        "median": 6.0,
+        "q25": 5.0,
+        "q75": 7.0,
+        "iqr": 2.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 1.51,
+        "std": 1.65,
+        "median": 1.0,
+        "q25": 0.0,
+        "q75": 2.0,
+        "iqr": 2.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.71,
+        "std": 1.21,
+        "median": 2.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.142,
+        "std": 0.054,
+        "median": 0.136,
+        "q25": 0.103,
+        "q75": 0.172,
+        "iqr": 0.069,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.994,
+        "std": 0.022,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Perplexity": {
+        "mean": 11.81,
+        "std": 5.11,
+        "median": 10.75,
+        "q25": 8.39,
+        "q75": 13.98,
+        "iqr": 5.59,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.557,
+        "std": 0.375,
+        "median": 4.559,
+        "q25": 4.328,
+        "q75": 4.799,
+        "iqr": 0.471,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 44.92,
+        "std": 13.21,
+        "median": 44.35,
+        "q25": 35.29,
+        "q75": 54.43,
+        "iqr": 19.14,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 24.47,
+        "std": 9.93,
+        "median": 22.91,
+        "q25": 17.2,
+        "q75": 30.6,
+        "iqr": 13.4,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 37.2,
+        "std": 13.16,
+        "median": 36.25,
+        "q25": 27.15,
+        "q75": 45.97,
+        "iqr": 18.82,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.302,
+        "std": 0.085,
+        "median": 0.295,
+        "q25": 0.239,
+        "q75": 0.36,
+        "iqr": 0.121,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.146,
+        "std": 0.055,
+        "median": 0.138,
+        "q25": 0.107,
+        "q75": 0.175,
+        "iqr": 0.067,
+        "n_valid": 500
+      }
+    }
+  },
+  "S1": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 11.53,
+    "corpus_ppl_scored_tokens": 62087,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 16.5,
+        "std": 6.19,
+        "median": 15.82,
+        "q25": 12.2,
+        "q75": 20.29,
+        "iqr": 8.09,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 46.35,
+        "std": 14.24,
+        "median": 46.43,
+        "q25": 36.08,
+        "q75": 56.67,
+        "iqr": 20.58,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 23.94,
+        "std": 7.99,
+        "median": 23.64,
+        "q25": 18.37,
+        "q75": 29.11,
+        "iqr": 10.74,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.07,
+        "std": 4.02,
+        "median": 4.11,
+        "q25": 2.4,
+        "q75": 7.14,
+        "iqr": 4.74,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 14.57,
+        "std": 11.04,
+        "median": 12.06,
+        "q25": 5.88,
+        "q75": 20.83,
+        "iqr": 14.95,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.39,
+        "std": 5.68,
+        "median": 6.06,
+        "q25": 3.45,
+        "q75": 10.38,
+        "iqr": 6.93,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 11.0,
+        "std": 4.73,
+        "median": 10.39,
+        "q25": 7.69,
+        "q75": 13.82,
+        "iqr": 6.12,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 31.29,
+        "std": 12.43,
+        "median": 29.63,
+        "q25": 21.71,
+        "q75": 39.31,
+        "iqr": 17.6,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 16.01,
+        "std": 6.38,
+        "median": 15.24,
+        "q25": 11.43,
+        "q75": 20.04,
+        "iqr": 8.61,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 14.11,
+        "std": 5.57,
+        "median": 13.51,
+        "q25": 9.97,
+        "q75": 17.59,
+        "iqr": 7.62,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 39.77,
+        "std": 13.54,
+        "median": 38.8,
+        "q25": 30.0,
+        "q75": 48.54,
+        "iqr": 18.54,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 20.49,
+        "std": 7.31,
+        "median": 19.8,
+        "q25": 15.21,
+        "q75": 25.45,
+        "iqr": 10.24,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 17.49,
+        "std": 6.35,
+        "median": 16.55,
+        "q25": 13.07,
+        "q75": 21.07,
+        "iqr": 8.0,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 22.5,
+        "std": 7.31,
+        "median": 21.92,
+        "q25": 17.33,
+        "q75": 27.1,
+        "iqr": 9.77,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.79,
+        "std": 1.6,
+        "median": 82.76,
+        "q25": 81.71,
+        "q75": 83.88,
+        "iqr": 2.17,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.71,
+        "std": 2.31,
+        "median": 87.74,
+        "q25": 86.04,
+        "q75": 89.05,
+        "iqr": 3.01,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.17,
+        "std": 1.72,
+        "median": 85.15,
+        "q25": 83.94,
+        "q75": 86.31,
+        "iqr": 2.37,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.887,
+        "std": 0.043,
+        "median": 0.892,
+        "q25": 0.86,
+        "q75": 0.918,
+        "iqr": 0.057,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.307,
+        "std": 0.737,
+        "median": 2.15,
+        "q25": 1.826,
+        "q75": 2.622,
+        "iqr": 0.796,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 61.14,
+        "std": 8.77,
+        "median": 61.45,
+        "q25": 55.0,
+        "q75": 67.42,
+        "iqr": 12.42,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.723,
+        "std": 0.07,
+        "median": 0.725,
+        "q25": 0.674,
+        "q75": 0.775,
+        "iqr": 0.101,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 105.54,
+        "std": 4.4,
+        "median": 105.0,
+        "q25": 104.0,
+        "q75": 107.0,
+        "iqr": 3.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.275,
+        "std": 0.129,
+        "median": 0.253,
+        "q25": 0.178,
+        "q75": 0.355,
+        "iqr": 0.177,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.829,
+        "std": 0.047,
+        "median": 0.829,
+        "q25": 0.797,
+        "q75": 0.861,
+        "iqr": 0.064,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.983,
+        "std": 0.018,
+        "median": 0.987,
+        "q25": 0.974,
+        "q75": 1.0,
+        "iqr": 0.026,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.939,
+        "std": 0.028,
+        "median": 0.942,
+        "q25": 0.923,
+        "q75": 0.96,
+        "iqr": 0.037,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 4.98,
+        "std": 0.92,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 6.0,
+        "iqr": 2.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.47,
+        "std": 0.75,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.09,
+        "std": 0.32,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.17,
+        "std": 0.79,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.07,
+        "std": 0.028,
+        "median": 0.068,
+        "q25": 0.049,
+        "q75": 0.088,
+        "iqr": 0.039,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.983,
+        "std": 0.076,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 497
+      },
+      "Perplexity": {
+        "mean": 12.51,
+        "std": 5.34,
+        "median": 11.18,
+        "q25": 8.97,
+        "q75": 15.15,
+        "iqr": 6.18,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.498,
+        "std": 0.372,
+        "median": 4.523,
+        "q25": 4.226,
+        "q75": 4.762,
+        "iqr": 0.536,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 36.63,
+        "std": 13.21,
+        "median": 35.57,
+        "q25": 26.5,
+        "q75": 45.79,
+        "iqr": 19.29,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 16.78,
+        "std": 8.99,
+        "median": 15.09,
+        "q25": 9.99,
+        "q75": 21.03,
+        "iqr": 11.04,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 28.98,
+        "std": 12.71,
+        "median": 26.93,
+        "q25": 18.6,
+        "q75": 36.74,
+        "iqr": 18.14,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.311,
+        "std": 0.095,
+        "median": 0.308,
+        "q25": 0.245,
+        "q75": 0.371,
+        "iqr": 0.126,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.071,
+        "std": 0.029,
+        "median": 0.07,
+        "q25": 0.051,
+        "q75": 0.09,
+        "iqr": 0.039,
+        "n_valid": 500
+      }
+    }
+  },
+  "S2": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 10.58,
+    "corpus_ppl_scored_tokens": 61355,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 16.79,
+        "std": 6.18,
+        "median": 16.22,
+        "q25": 12.16,
+        "q75": 20.79,
+        "iqr": 8.63,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 46.71,
+        "std": 14.61,
+        "median": 46.67,
+        "q25": 36.36,
+        "q75": 56.1,
+        "iqr": 19.73,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 24.29,
+        "std": 7.99,
+        "median": 24.0,
+        "q25": 18.63,
+        "q75": 30.0,
+        "iqr": 11.37,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.33,
+        "std": 3.97,
+        "median": 4.62,
+        "q25": 2.5,
+        "q75": 7.43,
+        "iqr": 4.93,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 15.25,
+        "std": 11.13,
+        "median": 12.5,
+        "q25": 7.1,
+        "q75": 21.43,
+        "iqr": 14.33,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.76,
+        "std": 5.64,
+        "median": 6.78,
+        "q25": 3.73,
+        "q75": 10.65,
+        "iqr": 6.92,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 11.17,
+        "std": 4.73,
+        "median": 10.64,
+        "q25": 7.59,
+        "q75": 13.92,
+        "iqr": 6.33,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 31.58,
+        "std": 12.84,
+        "median": 30.0,
+        "q25": 22.43,
+        "q75": 40.0,
+        "iqr": 17.57,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 16.23,
+        "std": 6.42,
+        "median": 15.53,
+        "q25": 11.42,
+        "q75": 20.18,
+        "iqr": 8.77,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 14.33,
+        "std": 5.49,
+        "median": 13.89,
+        "q25": 10.0,
+        "q75": 17.57,
+        "iqr": 7.57,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 39.97,
+        "std": 13.47,
+        "median": 39.13,
+        "q25": 30.3,
+        "q75": 48.33,
+        "iqr": 18.03,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 20.75,
+        "std": 7.2,
+        "median": 20.2,
+        "q25": 15.35,
+        "q75": 25.4,
+        "iqr": 10.06,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 17.66,
+        "std": 6.47,
+        "median": 16.67,
+        "q25": 12.95,
+        "q75": 21.49,
+        "iqr": 8.54,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 22.77,
+        "std": 7.18,
+        "median": 22.22,
+        "q25": 17.64,
+        "q75": 27.48,
+        "iqr": 9.85,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.88,
+        "std": 1.6,
+        "median": 82.87,
+        "q25": 81.83,
+        "q75": 83.92,
+        "iqr": 2.09,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.81,
+        "std": 2.36,
+        "median": 87.87,
+        "q25": 86.17,
+        "q75": 89.33,
+        "iqr": 3.16,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.26,
+        "std": 1.74,
+        "median": 85.34,
+        "q25": 84.05,
+        "q75": 86.41,
+        "iqr": 2.36,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.888,
+        "std": 0.046,
+        "median": 0.89,
+        "q25": 0.859,
+        "q75": 0.921,
+        "iqr": 0.062,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.366,
+        "std": 0.746,
+        "median": 2.219,
+        "q25": 1.904,
+        "q75": 2.671,
+        "iqr": 0.767,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 59.84,
+        "std": 9.15,
+        "median": 60.54,
+        "q25": 53.85,
+        "q75": 65.33,
+        "iqr": 11.49,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.73,
+        "std": 0.072,
+        "median": 0.733,
+        "q25": 0.684,
+        "q75": 0.778,
+        "iqr": 0.094,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 104.98,
+        "std": 4.6,
+        "median": 105.0,
+        "q25": 103.0,
+        "q75": 106.0,
+        "iqr": 3.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.273,
+        "std": 0.127,
+        "median": 0.251,
+        "q25": 0.179,
+        "q75": 0.348,
+        "iqr": 0.169,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.827,
+        "std": 0.051,
+        "median": 0.836,
+        "q25": 0.793,
+        "q75": 0.861,
+        "iqr": 0.069,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.982,
+        "std": 0.021,
+        "median": 0.987,
+        "q25": 0.974,
+        "q75": 1.0,
+        "iqr": 0.026,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.939,
+        "std": 0.031,
+        "median": 0.942,
+        "q25": 0.923,
+        "q75": 0.96,
+        "iqr": 0.037,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 4.79,
+        "std": 0.87,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 5.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.5,
+        "std": 0.8,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.1,
+        "std": 0.31,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.07,
+        "std": 0.81,
+        "median": 1.0,
+        "q25": 0.75,
+        "q75": 2.0,
+        "iqr": 1.25,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.069,
+        "std": 0.029,
+        "median": 0.066,
+        "q25": 0.049,
+        "q75": 0.087,
+        "iqr": 0.038,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.985,
+        "std": 0.054,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 498
+      },
+      "Perplexity": {
+        "mean": 11.47,
+        "std": 4.85,
+        "median": 10.45,
+        "q25": 8.05,
+        "q75": 13.85,
+        "iqr": 5.8,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.56,
+        "std": 0.374,
+        "median": 4.578,
+        "q25": 4.303,
+        "q75": 4.796,
+        "iqr": 0.493,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 36.32,
+        "std": 13.0,
+        "median": 35.59,
+        "q25": 26.05,
+        "q75": 44.93,
+        "iqr": 18.88,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 17.13,
+        "std": 8.98,
+        "median": 15.28,
+        "q25": 10.38,
+        "q75": 21.78,
+        "iqr": 11.39,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 28.48,
+        "std": 12.34,
+        "median": 26.42,
+        "q25": 18.28,
+        "q75": 36.42,
+        "iqr": 18.14,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.323,
+        "std": 0.093,
+        "median": 0.319,
+        "q25": 0.264,
+        "q75": 0.378,
+        "iqr": 0.113,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.071,
+        "std": 0.029,
+        "median": 0.068,
+        "q25": 0.05,
+        "q75": 0.09,
+        "iqr": 0.04,
+        "n_valid": 500
+      }
+    }
+  },
+  "P1_CoD": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 10.8,
+    "corpus_ppl_scored_tokens": 65708,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 16.13,
+        "std": 5.97,
+        "median": 15.95,
+        "q25": 11.92,
+        "q75": 20.0,
+        "iqr": 8.08,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 46.74,
+        "std": 14.29,
+        "median": 46.97,
+        "q25": 37.14,
+        "q75": 56.67,
+        "iqr": 19.52,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 23.59,
+        "std": 7.81,
+        "median": 23.93,
+        "q25": 18.03,
+        "q75": 28.87,
+        "iqr": 10.84,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.28,
+        "std": 3.91,
+        "median": 4.71,
+        "q25": 2.35,
+        "q75": 7.33,
+        "iqr": 4.98,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 15.59,
+        "std": 11.28,
+        "median": 13.57,
+        "q25": 7.08,
+        "q75": 21.43,
+        "iqr": 14.35,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.76,
+        "std": 5.61,
+        "median": 6.87,
+        "q25": 3.57,
+        "q75": 10.81,
+        "iqr": 7.24,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 10.85,
+        "std": 4.65,
+        "median": 10.37,
+        "q25": 7.5,
+        "q75": 13.59,
+        "iqr": 6.09,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 31.74,
+        "std": 12.53,
+        "median": 30.77,
+        "q25": 22.73,
+        "q75": 39.17,
+        "iqr": 16.44,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 15.91,
+        "std": 6.36,
+        "median": 15.51,
+        "q25": 11.31,
+        "q75": 19.82,
+        "iqr": 8.51,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 13.41,
+        "std": 5.24,
+        "median": 12.67,
+        "q25": 9.69,
+        "q75": 16.67,
+        "iqr": 6.98,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 39.04,
+        "std": 13.3,
+        "median": 38.83,
+        "q25": 29.03,
+        "q75": 47.22,
+        "iqr": 18.19,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 19.64,
+        "std": 6.98,
+        "median": 18.88,
+        "q25": 14.81,
+        "q75": 24.36,
+        "iqr": 9.54,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 17.31,
+        "std": 6.26,
+        "median": 16.67,
+        "q25": 12.59,
+        "q75": 21.25,
+        "iqr": 8.66,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 21.5,
+        "std": 6.79,
+        "median": 21.22,
+        "q25": 16.78,
+        "q75": 26.22,
+        "iqr": 9.44,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.08,
+        "std": 1.63,
+        "median": 82.13,
+        "q25": 80.89,
+        "q75": 83.2,
+        "iqr": 2.31,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.75,
+        "std": 2.27,
+        "median": 87.69,
+        "q25": 86.09,
+        "q75": 89.12,
+        "iqr": 3.02,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 84.81,
+        "std": 1.7,
+        "median": 84.72,
+        "q25": 83.66,
+        "q75": 86.0,
+        "iqr": 2.33,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.895,
+        "std": 0.043,
+        "median": 0.901,
+        "q25": 0.867,
+        "q75": 0.927,
+        "iqr": 0.059,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.527,
+        "std": 0.649,
+        "median": 2.442,
+        "q25": 2.081,
+        "q75": 2.886,
+        "iqr": 0.805,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 57.45,
+        "std": 8.4,
+        "median": 57.5,
+        "q25": 51.33,
+        "q75": 63.35,
+        "iqr": 12.03,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.739,
+        "std": 0.067,
+        "median": 0.745,
+        "q25": 0.695,
+        "q75": 0.786,
+        "iqr": 0.091,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 109.37,
+        "std": 12.83,
+        "median": 109.0,
+        "q25": 101.0,
+        "q75": 117.0,
+        "iqr": 16.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.277,
+        "std": 0.111,
+        "median": 0.255,
+        "q25": 0.191,
+        "q75": 0.358,
+        "iqr": 0.166,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.846,
+        "std": 0.048,
+        "median": 0.849,
+        "q25": 0.818,
+        "q75": 0.878,
+        "iqr": 0.06,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.985,
+        "std": 0.017,
+        "median": 0.988,
+        "q25": 0.976,
+        "q75": 1.0,
+        "iqr": 0.024,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.949,
+        "std": 0.027,
+        "median": 0.952,
+        "q25": 0.934,
+        "q75": 0.969,
+        "iqr": 0.035,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 3.87,
+        "std": 0.75,
+        "median": 4.0,
+        "q25": 3.0,
+        "q75": 4.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.6,
+        "std": 0.84,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.13,
+        "std": 0.37,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.52,
+        "std": 0.78,
+        "median": 1.5,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.086,
+        "std": 0.034,
+        "median": 0.083,
+        "q25": 0.063,
+        "q75": 0.106,
+        "iqr": 0.042,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.987,
+        "std": 0.052,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 499
+      },
+      "Perplexity": {
+        "mean": 11.47,
+        "std": 4.66,
+        "median": 10.46,
+        "q25": 8.34,
+        "q75": 13.79,
+        "iqr": 5.46,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.629,
+        "std": 0.35,
+        "median": 4.644,
+        "q25": 4.4,
+        "q75": 4.862,
+        "iqr": 0.463,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 37.71,
+        "std": 12.04,
+        "median": 37.23,
+        "q25": 28.2,
+        "q75": 46.31,
+        "iqr": 18.12,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 18.51,
+        "std": 8.31,
+        "median": 17.52,
+        "q25": 11.82,
+        "q75": 23.81,
+        "iqr": 11.99,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 28.73,
+        "std": 11.12,
+        "median": 27.48,
+        "q25": 19.24,
+        "q75": 36.67,
+        "iqr": 17.43,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.318,
+        "std": 0.102,
+        "median": 0.32,
+        "q25": 0.249,
+        "q75": 0.377,
+        "iqr": 0.128,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.088,
+        "std": 0.034,
+        "median": 0.085,
+        "q25": 0.066,
+        "q75": 0.107,
+        "iqr": 0.041,
+        "n_valid": 500
+      }
+    }
+  },
+  "P2_FactCore": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 8.96,
+    "corpus_ppl_scored_tokens": 59421,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 17.45,
+        "std": 6.57,
+        "median": 16.67,
+        "q25": 12.5,
+        "q75": 21.65,
+        "iqr": 9.15,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 46.9,
+        "std": 15.11,
+        "median": 46.43,
+        "q25": 36.0,
+        "q75": 57.69,
+        "iqr": 21.69,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 24.99,
+        "std": 8.41,
+        "median": 24.49,
+        "q25": 18.91,
+        "q75": 30.91,
+        "iqr": 12.01,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 6.13,
+        "std": 4.4,
+        "median": 5.33,
+        "q25": 2.78,
+        "q75": 8.52,
+        "iqr": 5.74,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 16.98,
+        "std": 11.99,
+        "median": 14.29,
+        "q25": 8.33,
+        "q75": 24.4,
+        "iqr": 16.07,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 8.84,
+        "std": 6.17,
+        "median": 7.62,
+        "q25": 4.16,
+        "q75": 12.39,
+        "iqr": 8.23,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 11.82,
+        "std": 5.09,
+        "median": 10.98,
+        "q25": 8.05,
+        "q75": 14.86,
+        "iqr": 6.82,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 32.03,
+        "std": 12.93,
+        "median": 31.07,
+        "q25": 21.93,
+        "q75": 40.0,
+        "iqr": 18.07,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 16.96,
+        "std": 6.77,
+        "median": 16.19,
+        "q25": 11.99,
+        "q75": 21.15,
+        "iqr": 9.17,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 14.71,
+        "std": 5.75,
+        "median": 13.92,
+        "q25": 10.34,
+        "q75": 18.42,
+        "iqr": 8.08,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 39.64,
+        "std": 13.71,
+        "median": 39.13,
+        "q25": 29.93,
+        "q75": 49.2,
+        "iqr": 19.27,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 21.09,
+        "std": 7.46,
+        "median": 20.51,
+        "q25": 15.69,
+        "q75": 25.88,
+        "iqr": 10.2,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 18.35,
+        "std": 6.92,
+        "median": 17.53,
+        "q25": 13.23,
+        "q75": 22.22,
+        "iqr": 8.99,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 22.98,
+        "std": 7.56,
+        "median": 22.08,
+        "q25": 17.68,
+        "q75": 27.49,
+        "iqr": 9.81,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.83,
+        "std": 1.7,
+        "median": 82.77,
+        "q25": 81.65,
+        "q75": 83.94,
+        "iqr": 2.28,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.9,
+        "std": 2.44,
+        "median": 87.87,
+        "q25": 86.37,
+        "q75": 89.43,
+        "iqr": 3.06,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.28,
+        "std": 1.81,
+        "median": 85.24,
+        "q25": 84.02,
+        "q75": 86.55,
+        "iqr": 2.53,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.919,
+        "std": 0.037,
+        "median": 0.922,
+        "q25": 0.893,
+        "q75": 0.947,
+        "iqr": 0.054,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.892,
+        "std": 0.805,
+        "median": 2.732,
+        "q25": 2.356,
+        "q75": 3.303,
+        "iqr": 0.947,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 52.25,
+        "std": 8.38,
+        "median": 52.17,
+        "q25": 46.96,
+        "q75": 57.75,
+        "iqr": 10.79,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.753,
+        "std": 0.065,
+        "median": 0.755,
+        "q25": 0.715,
+        "q75": 0.796,
+        "iqr": 0.082,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 101.49,
+        "std": 11.91,
+        "median": 102.0,
+        "q25": 94.0,
+        "q75": 109.0,
+        "iqr": 15.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.259,
+        "std": 0.11,
+        "median": 0.241,
+        "q25": 0.175,
+        "q75": 0.335,
+        "iqr": 0.16,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.839,
+        "std": 0.051,
+        "median": 0.842,
+        "q25": 0.807,
+        "q75": 0.875,
+        "iqr": 0.068,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.981,
+        "std": 0.02,
+        "median": 0.986,
+        "q25": 0.973,
+        "q75": 1.0,
+        "iqr": 0.027,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.941,
+        "std": 0.031,
+        "median": 0.944,
+        "q25": 0.926,
+        "q75": 0.962,
+        "iqr": 0.037,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 4.1,
+        "std": 0.76,
+        "median": 4.0,
+        "q25": 4.0,
+        "q75": 5.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.62,
+        "std": 0.88,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.11,
+        "std": 0.35,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.06,
+        "std": 0.74,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.078,
+        "std": 0.03,
+        "median": 0.075,
+        "q25": 0.057,
+        "q75": 0.097,
+        "iqr": 0.041,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.994,
+        "std": 0.033,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 497
+      },
+      "Perplexity": {
+        "mean": 9.5,
+        "std": 3.67,
+        "median": 8.76,
+        "q25": 6.78,
+        "q75": 11.18,
+        "iqr": 4.4,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.712,
+        "std": 0.35,
+        "median": 4.711,
+        "q25": 4.487,
+        "q75": 4.941,
+        "iqr": 0.455,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 36.45,
+        "std": 12.31,
+        "median": 35.08,
+        "q25": 27.0,
+        "q75": 45.31,
+        "iqr": 18.3,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 19.41,
+        "std": 8.66,
+        "median": 18.09,
+        "q25": 12.45,
+        "q75": 24.95,
+        "iqr": 12.5,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 28.56,
+        "std": 11.37,
+        "median": 26.82,
+        "q25": 19.49,
+        "q75": 36.38,
+        "iqr": 16.89,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.314,
+        "std": 0.097,
+        "median": 0.31,
+        "q25": 0.245,
+        "q75": 0.381,
+        "iqr": 0.135,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.08,
+        "std": 0.03,
+        "median": 0.078,
+        "q25": 0.059,
+        "q75": 0.1,
+        "iqr": 0.041,
+        "n_valid": 500
+      }
+    }
+  },
+  "P3_LostInMiddle": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 11.42,
+    "corpus_ppl_scored_tokens": 61683,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 16.59,
+        "std": 6.18,
+        "median": 15.82,
+        "q25": 11.99,
+        "q75": 20.49,
+        "iqr": 8.5,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 45.83,
+        "std": 14.2,
+        "median": 46.15,
+        "q25": 35.48,
+        "q75": 55.56,
+        "iqr": 20.07,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 23.97,
+        "std": 7.99,
+        "median": 23.48,
+        "q25": 18.02,
+        "q75": 29.63,
+        "iqr": 11.61,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.43,
+        "std": 4.05,
+        "median": 4.71,
+        "q25": 2.33,
+        "q75": 8.05,
+        "iqr": 5.73,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 15.28,
+        "std": 11.24,
+        "median": 13.04,
+        "q25": 6.45,
+        "q75": 21.77,
+        "iqr": 15.32,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.87,
+        "std": 5.73,
+        "median": 6.9,
+        "q25": 3.48,
+        "q75": 11.8,
+        "iqr": 8.32,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 11.06,
+        "std": 4.72,
+        "median": 10.26,
+        "q25": 7.59,
+        "q75": 13.75,
+        "iqr": 6.16,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 30.83,
+        "std": 12.04,
+        "median": 29.68,
+        "q25": 21.74,
+        "q75": 38.1,
+        "iqr": 16.36,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 16.02,
+        "std": 6.32,
+        "median": 15.24,
+        "q25": 11.3,
+        "q75": 19.81,
+        "iqr": 8.51,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 14.0,
+        "std": 5.43,
+        "median": 13.57,
+        "q25": 10.08,
+        "q75": 17.52,
+        "iqr": 7.43,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 38.82,
+        "std": 13.33,
+        "median": 38.01,
+        "q25": 29.73,
+        "q75": 47.67,
+        "iqr": 17.94,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 20.24,
+        "std": 7.12,
+        "median": 19.9,
+        "q25": 15.08,
+        "q75": 25.0,
+        "iqr": 9.92,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 17.54,
+        "std": 6.33,
+        "median": 16.67,
+        "q25": 12.93,
+        "q75": 21.15,
+        "iqr": 8.22,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 22.28,
+        "std": 7.09,
+        "median": 21.33,
+        "q25": 17.57,
+        "q75": 26.82,
+        "iqr": 9.26,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.54,
+        "std": 1.6,
+        "median": 82.49,
+        "q25": 81.43,
+        "q75": 83.64,
+        "iqr": 2.21,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.74,
+        "std": 2.3,
+        "median": 87.83,
+        "q25": 86.09,
+        "q75": 89.2,
+        "iqr": 3.11,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.05,
+        "std": 1.7,
+        "median": 85.04,
+        "q25": 83.92,
+        "q75": 86.21,
+        "iqr": 2.29,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.903,
+        "std": 0.041,
+        "median": 0.909,
+        "q25": 0.88,
+        "q75": 0.932,
+        "iqr": 0.052,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.546,
+        "std": 0.706,
+        "median": 2.412,
+        "q25": 2.079,
+        "q75": 2.84,
+        "iqr": 0.761,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 57.29,
+        "std": 8.23,
+        "median": 57.63,
+        "q25": 52.38,
+        "q75": 62.65,
+        "iqr": 10.27,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.731,
+        "std": 0.066,
+        "median": 0.737,
+        "q25": 0.686,
+        "q75": 0.777,
+        "iqr": 0.09,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 103.44,
+        "std": 11.88,
+        "median": 104.0,
+        "q25": 95.0,
+        "q75": 111.0,
+        "iqr": 16.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.261,
+        "std": 0.104,
+        "median": 0.249,
+        "q25": 0.18,
+        "q75": 0.336,
+        "iqr": 0.156,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.842,
+        "std": 0.051,
+        "median": 0.844,
+        "q25": 0.81,
+        "q75": 0.875,
+        "iqr": 0.065,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.983,
+        "std": 0.019,
+        "median": 0.987,
+        "q25": 0.975,
+        "q75": 1.0,
+        "iqr": 0.025,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.941,
+        "std": 0.031,
+        "median": 0.945,
+        "q25": 0.923,
+        "q75": 0.963,
+        "iqr": 0.04,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 4.2,
+        "std": 0.82,
+        "median": 4.0,
+        "q25": 4.0,
+        "q75": 5.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.47,
+        "std": 0.76,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.1,
+        "std": 0.33,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.44,
+        "std": 0.85,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.076,
+        "std": 0.033,
+        "median": 0.073,
+        "q25": 0.052,
+        "q75": 0.097,
+        "iqr": 0.044,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.985,
+        "std": 0.071,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 499
+      },
+      "Perplexity": {
+        "mean": 12.14,
+        "std": 5.09,
+        "median": 11.07,
+        "q25": 8.73,
+        "q75": 14.34,
+        "iqr": 5.61,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.553,
+        "std": 0.363,
+        "median": 4.561,
+        "q25": 4.307,
+        "q75": 4.797,
+        "iqr": 0.49,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 36.54,
+        "std": 11.62,
+        "median": 35.53,
+        "q25": 27.72,
+        "q75": 45.22,
+        "iqr": 17.5,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 17.84,
+        "std": 8.04,
+        "median": 16.41,
+        "q25": 11.65,
+        "q75": 23.02,
+        "iqr": 11.37,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 28.15,
+        "std": 10.78,
+        "median": 27.16,
+        "q25": 19.27,
+        "q75": 35.63,
+        "iqr": 16.37,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.308,
+        "std": 0.1,
+        "median": 0.305,
+        "q25": 0.237,
+        "q75": 0.372,
+        "iqr": 0.135,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.079,
+        "std": 0.033,
+        "median": 0.075,
+        "q25": 0.055,
+        "q75": 0.1,
+        "iqr": 0.046,
+        "n_valid": 500
+      }
+    }
+  },
+  "L50": {
+    "sample_count": 500,
+    "single_sentence_count": 11,
+    "single_sentence_pct": 2.2,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 14.32,
+    "corpus_ppl_scored_tokens": 30216,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 23.78,
+        "std": 10.18,
+        "median": 23.17,
+        "q25": 16.22,
+        "q75": 30.56,
+        "iqr": 14.34,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 33.25,
+        "std": 13.78,
+        "median": 32.5,
+        "q25": 23.31,
+        "q75": 41.98,
+        "iqr": 18.66,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 27.06,
+        "std": 10.65,
+        "median": 27.2,
+        "q25": 19.15,
+        "q75": 34.23,
+        "iqr": 15.08,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 7.05,
+        "std": 6.18,
+        "median": 5.71,
+        "q25": 2.63,
+        "q75": 10.0,
+        "iqr": 7.37,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 10.14,
+        "std": 9.28,
+        "median": 8.0,
+        "q25": 3.85,
+        "q75": 14.29,
+        "iqr": 10.44,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 8.11,
+        "std": 7.09,
+        "median": 6.45,
+        "q25": 3.12,
+        "q75": 11.76,
+        "iqr": 8.64,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 16.33,
+        "std": 8.04,
+        "median": 15.3,
+        "q25": 10.38,
+        "q75": 20.59,
+        "iqr": 10.21,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 23.1,
+        "std": 11.47,
+        "median": 21.43,
+        "q25": 14.97,
+        "q75": 29.63,
+        "iqr": 14.66,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 18.67,
+        "std": 8.72,
+        "median": 17.54,
+        "q25": 12.12,
+        "q75": 23.73,
+        "iqr": 11.61,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 19.09,
+        "std": 8.63,
+        "median": 17.9,
+        "q25": 12.81,
+        "q75": 24.24,
+        "iqr": 11.44,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 26.91,
+        "std": 12.36,
+        "median": 25.0,
+        "q25": 18.18,
+        "q75": 33.33,
+        "iqr": 15.15,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 21.79,
+        "std": 9.29,
+        "median": 21.25,
+        "q25": 15.14,
+        "q75": 27.13,
+        "iqr": 11.99,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 20.71,
+        "std": 8.79,
+        "median": 19.35,
+        "q25": 14.14,
+        "q75": 25.93,
+        "iqr": 11.8,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 24.3,
+        "std": 9.42,
+        "median": 23.53,
+        "q25": 17.26,
+        "q75": 30.11,
+        "iqr": 12.84,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 85.15,
+        "std": 1.97,
+        "median": 85.05,
+        "q25": 83.77,
+        "q75": 86.55,
+        "iqr": 2.78,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 86.97,
+        "std": 2.39,
+        "median": 87.01,
+        "q25": 85.27,
+        "q75": 88.52,
+        "iqr": 3.24,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 86.04,
+        "std": 1.95,
+        "median": 86.13,
+        "q25": 84.65,
+        "q75": 87.34,
+        "iqr": 2.69,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.881,
+        "std": 0.065,
+        "median": 0.886,
+        "q25": 0.846,
+        "q75": 0.925,
+        "iqr": 0.079,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.013,
+        "std": 0.59,
+        "median": 1.881,
+        "q25": 1.6,
+        "q75": 2.31,
+        "iqr": 0.71,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 64.23,
+        "std": 10.2,
+        "median": 64.71,
+        "q25": 56.73,
+        "q75": 71.43,
+        "iqr": 14.69,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.706,
+        "std": 0.077,
+        "median": 0.703,
+        "q25": 0.658,
+        "q75": 0.756,
+        "iqr": 0.098,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 53.34,
+        "std": 6.48,
+        "median": 51.0,
+        "q25": 49.0,
+        "q75": 56.25,
+        "iqr": 7.25,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.14,
+        "std": 0.069,
+        "median": 0.128,
+        "q25": 0.088,
+        "q75": 0.178,
+        "iqr": 0.09,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.92,
+        "std": 0.049,
+        "median": 0.923,
+        "q25": 0.891,
+        "q75": 0.952,
+        "iqr": 0.062,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.995,
+        "std": 0.012,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.947,
+        "std": 0.041,
+        "median": 0.953,
+        "q25": 0.923,
+        "q75": 0.976,
+        "iqr": 0.053,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 2.4,
+        "std": 0.57,
+        "median": 2.0,
+        "q25": 2.0,
+        "q75": 3.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.24,
+        "std": 0.5,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.05,
+        "std": 0.21,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 0.76,
+        "std": 0.58,
+        "median": 1.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.081,
+        "std": 0.038,
+        "median": 0.081,
+        "q25": 0.053,
+        "q75": 0.105,
+        "iqr": 0.052,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.986,
+        "std": 0.068,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 494
+      },
+      "Perplexity": {
+        "mean": 16.15,
+        "std": 8.42,
+        "median": 13.79,
+        "q25": 10.56,
+        "q75": 18.84,
+        "iqr": 8.29,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.27,
+        "std": 0.448,
+        "median": 4.288,
+        "q25": 3.989,
+        "q75": 4.567,
+        "iqr": 0.578,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 20.77,
+        "std": 9.0,
+        "median": 19.7,
+        "q25": 14.06,
+        "q75": 26.18,
+        "iqr": 12.12,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 8.54,
+        "std": 5.03,
+        "median": 7.56,
+        "q25": 4.87,
+        "q75": 11.05,
+        "iqr": 6.18,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 15.84,
+        "std": 7.59,
+        "median": 14.24,
+        "q25": 10.18,
+        "q75": 20.02,
+        "iqr": 9.83,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.333,
+        "std": 0.117,
+        "median": 0.323,
+        "q25": 0.253,
+        "q75": 0.419,
+        "iqr": 0.166,
+        "n_valid": 489
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.082,
+        "std": 0.038,
+        "median": 0.081,
+        "q25": 0.054,
+        "q75": 0.105,
+        "iqr": 0.051,
+        "n_valid": 500
+      }
+    }
+  },
+  "L150": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 8.42,
+    "corpus_ppl_scored_tokens": 77642,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 15.21,
+        "std": 5.43,
+        "median": 14.63,
+        "q25": 11.11,
+        "q75": 18.84,
+        "iqr": 7.73,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 53.91,
+        "std": 14.31,
+        "median": 53.85,
+        "q25": 44.0,
+        "q75": 64.0,
+        "iqr": 20.0,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 23.37,
+        "std": 7.33,
+        "median": 22.95,
+        "q25": 17.93,
+        "q75": 28.73,
+        "iqr": 10.8,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.2,
+        "std": 3.5,
+        "median": 4.42,
+        "q25": 2.61,
+        "q75": 7.21,
+        "iqr": 4.6,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 19.05,
+        "std": 12.43,
+        "median": 16.04,
+        "q25": 10.32,
+        "q75": 25.93,
+        "iqr": 15.6,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 8.04,
+        "std": 5.22,
+        "median": 6.9,
+        "q25": 4.22,
+        "q75": 11.13,
+        "iqr": 6.91,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 9.87,
+        "std": 3.93,
+        "median": 9.18,
+        "q25": 6.98,
+        "q75": 11.93,
+        "iqr": 4.95,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 35.51,
+        "std": 12.67,
+        "median": 34.62,
+        "q25": 26.32,
+        "q75": 43.24,
+        "iqr": 16.93,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 15.21,
+        "std": 5.58,
+        "median": 14.6,
+        "q25": 11.29,
+        "q75": 18.31,
+        "iqr": 7.02,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 12.8,
+        "std": 4.76,
+        "median": 12.17,
+        "q25": 9.32,
+        "q75": 15.75,
+        "iqr": 6.43,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 45.61,
+        "std": 13.74,
+        "median": 45.45,
+        "q25": 36.16,
+        "q75": 54.55,
+        "iqr": 18.39,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 19.69,
+        "std": 6.55,
+        "median": 19.51,
+        "q25": 14.72,
+        "q75": 24.02,
+        "iqr": 9.3,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 16.46,
+        "std": 5.61,
+        "median": 15.88,
+        "q25": 12.28,
+        "q75": 19.76,
+        "iqr": 7.48,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 21.4,
+        "std": 6.41,
+        "median": 20.94,
+        "q25": 16.96,
+        "q75": 25.4,
+        "iqr": 8.45,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.24,
+        "std": 1.5,
+        "median": 82.24,
+        "q25": 81.2,
+        "q75": 83.17,
+        "iqr": 1.97,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 88.34,
+        "std": 2.26,
+        "median": 88.35,
+        "q25": 86.83,
+        "q75": 89.78,
+        "iqr": 2.95,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.17,
+        "std": 1.62,
+        "median": 85.18,
+        "q25": 84.14,
+        "q75": 86.3,
+        "iqr": 2.16,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.893,
+        "std": 0.04,
+        "median": 0.895,
+        "q25": 0.87,
+        "q75": 0.92,
+        "iqr": 0.05,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.622,
+        "std": 0.698,
+        "median": 2.509,
+        "q25": 2.162,
+        "q75": 2.914,
+        "iqr": 0.752,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 56.75,
+        "std": 7.59,
+        "median": 56.64,
+        "q25": 51.89,
+        "q75": 61.77,
+        "iqr": 9.88,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.75,
+        "std": 0.064,
+        "median": 0.752,
+        "q25": 0.711,
+        "q75": 0.793,
+        "iqr": 0.081,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 136.18,
+        "std": 22.72,
+        "median": 136.5,
+        "q25": 120.0,
+        "q75": 152.25,
+        "iqr": 32.25,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.336,
+        "std": 0.118,
+        "median": 0.324,
+        "q25": 0.246,
+        "q75": 0.424,
+        "iqr": 0.178,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.793,
+        "std": 0.054,
+        "median": 0.79,
+        "q25": 0.757,
+        "q75": 0.831,
+        "iqr": 0.074,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.976,
+        "std": 0.02,
+        "median": 0.981,
+        "q25": 0.966,
+        "q75": 0.99,
+        "iqr": 0.024,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.944,
+        "std": 0.024,
+        "median": 0.946,
+        "q25": 0.93,
+        "q75": 0.961,
+        "iqr": 0.031,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 4.94,
+        "std": 0.93,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 5.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.58,
+        "std": 0.87,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.08,
+        "std": 0.3,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.15,
+        "std": 0.76,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.06,
+        "std": 0.024,
+        "median": 0.057,
+        "q25": 0.043,
+        "q75": 0.075,
+        "iqr": 0.032,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.988,
+        "std": 0.052,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 498
+      },
+      "Perplexity": {
+        "mean": 8.73,
+        "std": 2.91,
+        "median": 8.15,
+        "q25": 6.74,
+        "q75": 10.2,
+        "iqr": 3.46,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.75,
+        "std": 0.318,
+        "median": 4.757,
+        "q25": 4.517,
+        "q75": 4.969,
+        "iqr": 0.453,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 42.98,
+        "std": 11.3,
+        "median": 43.04,
+        "q25": 34.55,
+        "q75": 51.52,
+        "iqr": 16.97,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 21.49,
+        "std": 8.18,
+        "median": 20.88,
+        "q25": 15.04,
+        "q75": 27.03,
+        "iqr": 11.99,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 32.17,
+        "std": 11.06,
+        "median": 31.21,
+        "q25": 23.57,
+        "q75": 40.16,
+        "iqr": 16.59,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.333,
+        "std": 0.087,
+        "median": 0.329,
+        "q25": 0.277,
+        "q75": 0.388,
+        "iqr": 0.111,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.062,
+        "std": 0.025,
+        "median": 0.06,
+        "q25": 0.045,
+        "q75": 0.077,
+        "iqr": 0.032,
+        "n_valid": 500
+      }
+    }
+  },
+  "O1": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 1,
+    "near_verbatim_pct": 0.2,
+    "corpus_ppl": 12.01,
+    "corpus_ppl_scored_tokens": 62235,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 16.6,
+        "std": 6.23,
+        "median": 16.0,
+        "q25": 12.36,
+        "q75": 20.25,
+        "iqr": 7.9,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 46.67,
+        "std": 14.29,
+        "median": 46.77,
+        "q25": 36.36,
+        "q75": 56.52,
+        "iqr": 20.16,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 24.07,
+        "std": 8.0,
+        "median": 23.76,
+        "q25": 18.68,
+        "q75": 29.41,
+        "iqr": 10.73,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.22,
+        "std": 3.94,
+        "median": 4.57,
+        "q25": 2.49,
+        "q75": 6.95,
+        "iqr": 4.46,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 15.15,
+        "std": 11.01,
+        "median": 12.5,
+        "q25": 6.84,
+        "q75": 21.65,
+        "iqr": 14.81,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.63,
+        "std": 5.58,
+        "median": 6.54,
+        "q25": 3.66,
+        "q75": 10.36,
+        "iqr": 6.7,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 11.07,
+        "std": 4.69,
+        "median": 10.37,
+        "q25": 7.89,
+        "q75": 13.53,
+        "iqr": 5.64,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 31.5,
+        "std": 12.29,
+        "median": 30.43,
+        "q25": 22.5,
+        "q75": 38.89,
+        "iqr": 16.39,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 16.1,
+        "std": 6.27,
+        "median": 14.98,
+        "q25": 11.65,
+        "q75": 19.61,
+        "iqr": 7.96,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 14.19,
+        "std": 5.63,
+        "median": 13.24,
+        "q25": 10.25,
+        "q75": 17.35,
+        "iqr": 7.1,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 39.95,
+        "std": 13.44,
+        "median": 39.29,
+        "q25": 30.0,
+        "q75": 48.73,
+        "iqr": 18.73,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 20.58,
+        "std": 7.33,
+        "median": 19.8,
+        "q25": 15.35,
+        "q75": 25.0,
+        "iqr": 9.65,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 17.57,
+        "std": 6.36,
+        "median": 16.62,
+        "q25": 12.86,
+        "q75": 21.13,
+        "iqr": 8.27,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 22.57,
+        "std": 7.31,
+        "median": 21.77,
+        "q25": 17.39,
+        "q75": 27.26,
+        "iqr": 9.87,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.79,
+        "std": 1.6,
+        "median": 82.85,
+        "q25": 81.58,
+        "q75": 83.79,
+        "iqr": 2.21,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.77,
+        "std": 2.3,
+        "median": 87.74,
+        "q25": 86.18,
+        "q75": 89.33,
+        "iqr": 3.15,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.19,
+        "std": 1.7,
+        "median": 85.25,
+        "q25": 84.04,
+        "q75": 86.28,
+        "iqr": 2.23,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.887,
+        "std": 0.045,
+        "median": 0.891,
+        "q25": 0.859,
+        "q75": 0.921,
+        "iqr": 0.062,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.321,
+        "std": 0.715,
+        "median": 2.173,
+        "q25": 1.856,
+        "q75": 2.607,
+        "iqr": 0.751,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 60.71,
+        "std": 9.11,
+        "median": 61.33,
+        "q25": 54.55,
+        "q75": 66.67,
+        "iqr": 12.12,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.721,
+        "std": 0.07,
+        "median": 0.721,
+        "q25": 0.675,
+        "q75": 0.767,
+        "iqr": 0.092,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 105.56,
+        "std": 4.46,
+        "median": 105.0,
+        "q25": 104.0,
+        "q75": 106.0,
+        "iqr": 2.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.275,
+        "std": 0.129,
+        "median": 0.251,
+        "q25": 0.18,
+        "q75": 0.352,
+        "iqr": 0.172,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.83,
+        "std": 0.051,
+        "median": 0.833,
+        "q25": 0.798,
+        "q75": 0.865,
+        "iqr": 0.067,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.983,
+        "std": 0.018,
+        "median": 0.987,
+        "q25": 0.974,
+        "q75": 1.0,
+        "iqr": 0.026,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.939,
+        "std": 0.03,
+        "median": 0.942,
+        "q25": 0.922,
+        "q75": 0.96,
+        "iqr": 0.038,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 5.05,
+        "std": 0.96,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 6.0,
+        "iqr": 2.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.47,
+        "std": 0.75,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.07,
+        "std": 0.26,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.25,
+        "std": 0.79,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.07,
+        "std": 0.027,
+        "median": 0.07,
+        "q25": 0.051,
+        "q75": 0.087,
+        "iqr": 0.036,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.984,
+        "std": 0.081,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Perplexity": {
+        "mean": 13.1,
+        "std": 5.86,
+        "median": 12.01,
+        "q25": 9.09,
+        "q75": 15.58,
+        "iqr": 6.5,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.459,
+        "std": 0.37,
+        "median": 4.481,
+        "q25": 4.194,
+        "q75": 4.727,
+        "iqr": 0.532,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 36.73,
+        "std": 13.43,
+        "median": 35.49,
+        "q25": 26.77,
+        "q75": 45.33,
+        "iqr": 18.56,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 17.01,
+        "std": 9.25,
+        "median": 15.12,
+        "q25": 10.18,
+        "q75": 21.35,
+        "iqr": 11.18,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 29.5,
+        "std": 12.99,
+        "median": 27.57,
+        "q25": 19.58,
+        "q75": 37.0,
+        "iqr": 17.42,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.309,
+        "std": 0.09,
+        "median": 0.302,
+        "q25": 0.247,
+        "q75": 0.37,
+        "iqr": 0.123,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.072,
+        "std": 0.028,
+        "median": 0.072,
+        "q25": 0.052,
+        "q75": 0.09,
+        "iqr": 0.037,
+        "n_valid": 500
+      }
+    }
+  },
+  "O2": {
+    "sample_count": 500,
+    "single_sentence_count": 0,
+    "single_sentence_pct": 0.0,
+    "near_verbatim_count": 0,
+    "near_verbatim_pct": 0.0,
+    "corpus_ppl": 12.92,
+    "corpus_ppl_scored_tokens": 63642,
+    "metrics": {
+      "ROUGE-1_P": {
+        "mean": 16.21,
+        "std": 5.89,
+        "median": 15.82,
+        "q25": 11.84,
+        "q75": 20.0,
+        "iqr": 8.16,
+        "n_valid": 500
+      },
+      "ROUGE-1_R": {
+        "mean": 45.9,
+        "std": 14.02,
+        "median": 45.45,
+        "q25": 36.3,
+        "q75": 55.56,
+        "iqr": 19.26,
+        "n_valid": 500
+      },
+      "ROUGE-1": {
+        "mean": 23.55,
+        "std": 7.61,
+        "median": 23.41,
+        "q25": 18.45,
+        "q75": 28.57,
+        "iqr": 10.12,
+        "n_valid": 500
+      },
+      "ROUGE-2_P": {
+        "mean": 5.0,
+        "std": 3.77,
+        "median": 4.05,
+        "q25": 2.43,
+        "q75": 7.04,
+        "iqr": 4.61,
+        "n_valid": 500
+      },
+      "ROUGE-2_R": {
+        "mean": 14.55,
+        "std": 10.79,
+        "median": 12.0,
+        "q25": 6.25,
+        "q75": 21.09,
+        "iqr": 14.84,
+        "n_valid": 500
+      },
+      "ROUGE-2": {
+        "mean": 7.3,
+        "std": 5.35,
+        "median": 6.12,
+        "q25": 3.51,
+        "q75": 10.43,
+        "iqr": 6.93,
+        "n_valid": 500
+      },
+      "ROUGE-L_P": {
+        "mean": 10.82,
+        "std": 4.44,
+        "median": 10.12,
+        "q25": 7.59,
+        "q75": 13.41,
+        "iqr": 5.82,
+        "n_valid": 500
+      },
+      "ROUGE-L_R": {
+        "mean": 31.03,
+        "std": 11.98,
+        "median": 29.17,
+        "q25": 22.22,
+        "q75": 38.19,
+        "iqr": 15.96,
+        "n_valid": 500
+      },
+      "ROUGE-L": {
+        "mean": 15.77,
+        "std": 5.99,
+        "median": 14.68,
+        "q25": 11.32,
+        "q75": 19.49,
+        "iqr": 8.17,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_P": {
+        "mean": 13.75,
+        "std": 5.18,
+        "median": 13.37,
+        "q25": 9.89,
+        "q75": 16.72,
+        "iqr": 6.83,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_R": {
+        "mean": 39.08,
+        "std": 12.9,
+        "median": 38.46,
+        "q25": 30.0,
+        "q75": 46.43,
+        "iqr": 16.43,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum": {
+        "mean": 19.99,
+        "std": 6.79,
+        "median": 19.47,
+        "q25": 15.07,
+        "q75": 24.29,
+        "iqr": 9.22,
+        "n_valid": 500
+      },
+      "ROUGE-L_Syllable": {
+        "mean": 17.2,
+        "std": 5.99,
+        "median": 16.13,
+        "q25": 12.94,
+        "q75": 20.86,
+        "iqr": 7.92,
+        "n_valid": 500
+      },
+      "ROUGE-Lsum_Syllable": {
+        "mean": 22.09,
+        "std": 6.63,
+        "median": 21.88,
+        "q25": 17.64,
+        "q75": 26.09,
+        "iqr": 8.45,
+        "n_valid": 500
+      },
+      "BERTScore-P": {
+        "mean": 82.62,
+        "std": 1.54,
+        "median": 82.68,
+        "q25": 81.54,
+        "q75": 83.63,
+        "iqr": 2.09,
+        "n_valid": 500
+      },
+      "BERTScore-R": {
+        "mean": 87.67,
+        "std": 2.25,
+        "median": 87.66,
+        "q25": 86.13,
+        "q75": 89.15,
+        "iqr": 3.03,
+        "n_valid": 500
+      },
+      "BERTScore-F1": {
+        "mean": 85.06,
+        "std": 1.64,
+        "median": 85.08,
+        "q25": 83.98,
+        "q75": 86.22,
+        "iqr": 2.24,
+        "n_valid": 500
+      },
+      "Extractive_Coverage": {
+        "mean": 0.885,
+        "std": 0.046,
+        "median": 0.887,
+        "q25": 0.857,
+        "q75": 0.92,
+        "iqr": 0.063,
+        "n_valid": 500
+      },
+      "Extractive_Density": {
+        "mean": 2.319,
+        "std": 0.73,
+        "median": 2.172,
+        "q25": 1.875,
+        "q75": 2.612,
+        "iqr": 0.738,
+        "n_valid": 500
+      },
+      "Novel_2gram_Pct": {
+        "mean": 60.79,
+        "std": 8.82,
+        "median": 61.33,
+        "q25": 55.84,
+        "q75": 66.67,
+        "iqr": 10.83,
+        "n_valid": 500
+      },
+      "Source_Sem_Align": {
+        "mean": 0.726,
+        "std": 0.069,
+        "median": 0.728,
+        "q25": 0.682,
+        "q75": 0.768,
+        "iqr": 0.087,
+        "n_valid": 500
+      },
+      "Word_Count": {
+        "mean": 105.77,
+        "std": 5.91,
+        "median": 105.0,
+        "q25": 103.0,
+        "q75": 106.0,
+        "iqr": 3.0,
+        "n_valid": 500
+      },
+      "Compression_Ratio": {
+        "mean": 0.276,
+        "std": 0.13,
+        "median": 0.253,
+        "q25": 0.178,
+        "q75": 0.361,
+        "iqr": 0.183,
+        "n_valid": 500
+      },
+      "Distinct-1": {
+        "mean": 0.834,
+        "std": 0.047,
+        "median": 0.837,
+        "q25": 0.802,
+        "q75": 0.868,
+        "iqr": 0.066,
+        "n_valid": 500
+      },
+      "Distinct-2": {
+        "mean": 0.983,
+        "std": 0.018,
+        "median": 0.987,
+        "q25": 0.974,
+        "q75": 1.0,
+        "iqr": 0.026,
+        "n_valid": 500
+      },
+      "MATTR-25": {
+        "mean": 0.944,
+        "std": 0.027,
+        "median": 0.947,
+        "q25": 0.928,
+        "q75": 0.964,
+        "iqr": 0.036,
+        "n_valid": 500
+      },
+      "Sentence_Count": {
+        "mean": 4.76,
+        "std": 0.88,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 5.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Abbrev_Count": {
+        "mean": 0.52,
+        "std": 0.82,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Novel_Abbrev_Count": {
+        "mean": 0.1,
+        "std": 0.32,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "n_valid": 500
+      },
+      "Semicolon_Count": {
+        "mean": 1.53,
+        "std": 0.87,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 2.0,
+        "iqr": 1.0,
+        "n_valid": 500
+      },
+      "Entity_Density": {
+        "mean": 0.074,
+        "std": 0.029,
+        "median": 0.073,
+        "q25": 0.053,
+        "q75": 0.091,
+        "iqr": 0.038,
+        "n_valid": 500
+      },
+      "Entity_Precision_Src": {
+        "mean": 0.984,
+        "std": 0.075,
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0,
+        "iqr": 0.0,
+        "n_valid": 499
+      },
+      "Perplexity": {
+        "mean": 14.02,
+        "std": 5.95,
+        "median": 12.75,
+        "q25": 10.04,
+        "q75": 16.72,
+        "iqr": 6.68,
+        "n_valid": 500
+      },
+      "SLOR": {
+        "mean": 4.515,
+        "std": 0.368,
+        "median": 4.498,
+        "q25": 4.277,
+        "q75": 4.783,
+        "iqr": 0.505,
+        "n_valid": 500
+      }
+    },
+    "diagnostic_archive": {
+      "Src_ROUGE-1": {
+        "mean": 36.76,
+        "std": 13.41,
+        "median": 35.62,
+        "q25": 26.14,
+        "q75": 45.64,
+        "iqr": 19.5,
+        "n_valid": 500
+      },
+      "Src_ROUGE-2": {
+        "mean": 17.06,
+        "std": 9.3,
+        "median": 14.99,
+        "q25": 10.16,
+        "q75": 21.75,
+        "iqr": 11.59,
+        "n_valid": 500
+      },
+      "Src_ROUGE-L": {
+        "mean": 29.27,
+        "std": 12.86,
+        "median": 27.19,
+        "q25": 18.44,
+        "q75": 37.71,
+        "iqr": 19.27,
+        "n_valid": 500
+      },
+      "Adjacent_Sent_Sim": {
+        "mean": 0.307,
+        "std": 0.092,
+        "median": 0.301,
+        "q25": 0.242,
+        "q75": 0.368,
+        "iqr": 0.126,
+        "n_valid": 500
+      },
+      "Entity_Density_Raw": {
+        "mean": 0.076,
+        "std": 0.029,
+        "median": 0.074,
+        "q25": 0.054,
+        "q75": 0.092,
+        "iqr": 0.038,
+        "n_valid": 500
+      }
+    }
+  }
+}
